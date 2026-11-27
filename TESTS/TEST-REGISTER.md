@@ -20,6 +20,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-006 | “I will be his God, and he shall be my son” | L2 | Completed — reduced-prompt, context-aware | 18/20; traced Abrahamic/Mosaic covenant peoplehood, Davidic royal sonship, Christ's unique sonship, and adoption through Christ; speaker identity in Rev 21:5–7 retained as unresolved; L4 not demonstrated |
 | REGRESSION-007 | The heir, the inheritance, and the giver | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished divine ownership, the Father's appointment of the Son as heir, and believers' joint-heirship; traced Abrahamic, Davidic, apostolic, and Revelation routes; L4 not demonstrated |
 | REGRESSION-008 | The inheritance, the kingdom, and the new creation | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished land, kingdom, inheritance, all things, and new creation; traced Abrahamic, Davidic, prophetic, Gospel, apostolic, and Revelation routes; historical land fulfillment and Romans 4 scope remain open; L4 not demonstrated |
+| REGRESSION-009 | The promise, the land, and the question of fulfillment | L2 | Completed — reduced-prompt, context-aware | 18/20; retained Joshua's explicit fulfillment statements alongside remaining land, later covenant failure/exile, restoration promises, and apostolic development; final-rest relationship selected for follow-up; L4 not demonstrated |
 
 ## Test result vocabulary
 
@@ -31,4 +32,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-009: “The Promise, the Land, and the Question of Fulfillment.” Trace the land promise through Exodus, Deuteronomy, Joshua, Judges/Kings, exile and restoration prophets, Hebrews, Romans, Galatians, and Revelation. Distinguish explicit fulfillment, historical realization, covenant conditions, later promises, apostolic interpretation, and unresolved questions.
+Run REGRESSION-010: “The Rest That Remains: From Creation, through Canaan, to Christ and the New Creation.” Compare Genesis 2:1–3, Exodus 20:8–11, Deuteronomy 5:12–15, Joshua 21:43–45 and 23:1, 1 Kings 8:56, Psalm 95:7–11, Hebrews 3:7–4:11, Matthew 11:28–30, Revelation 14:13 and 21–22. Distinguish created completion, Sabbath, historical land rest, present participation, and final rest; identify explicit links and avoid assuming identical senses.

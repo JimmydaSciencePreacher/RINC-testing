@@ -167,3 +167,16 @@
 - REGRESSION-009 score: 18/20; L2; L4 not demonstrated.
 - No GUA-W architecture changes.
 - Selected REGRESSION-010 on the rest that remains.
+
+
+## 2026-11-27 — REGRESSION-010 and the rest that remains
+
+- Completed REGRESSION-010 from Genesis 2:1–3 and returned to Revelation 21–22.
+- Distinguished God's rest after completed Creation from Israel's weekly Sabbath, the historical land rest under Joshua, the divine rest in Psalm 95/Hebrews 3–4, Christ's invitation to soul-rest in Matthew 11, and the rest from labour in Revelation 14:13.
+- Verified Exodus 20's explicit Creation-grounded Sabbath and Deuteronomy 5's deliverance-grounded Sabbath.
+- Preserved Joshua's real historical rest while following Hebrews' explicit argument that Joshua did not provide the final rest.
+- Traced Hebrews 4 backward to Genesis 2 and Psalm 95; identified the later “Today” as the reason the promise remains open.
+- Returned to Revelation 21–22 and distinguished its new-creation description from an explicit lexical statement that it is “the rest.”
+- REGRESSION-010 score: 18/20; L2; L4 not demonstrated.
+- No GUA-W architecture changes.
+- Selected REGRESSION-011 on rest, resurrection, and inheritance, beginning with Daniel 12:13.

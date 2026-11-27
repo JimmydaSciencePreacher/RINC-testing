@@ -119,3 +119,18 @@
 - REGRESSION-006 score: 18/20; L2 in this active session; L4 not demonstrated.
 - No GUA-W architecture changes.
 - Selected REGRESSION-007 on the heir, inheritance, and giver.
+
+
+## 2026-11-27 — REGRESSION-007 and heir/inheritance/giver route
+
+- Completed REGRESSION-007 from Revelation 21:7, using Hebrews 1:2 as the principal bridge.
+- Traced divine ownership through Genesis 1, Genesis 14, and Psalm 24.
+- Traced the Abrahamic promise through Genesis 12, 15, 17, and 22.
+- Traced royal appointment and inheritance through 2 Samuel 7 and Psalms 2 and 89.
+- Distinguished the Father's appointment of the Son as heir of all things from believers' joint-heirship with Christ.
+- Compared John 3 and 17, Romans 8, Ephesians 1, Colossians 1, and Daniel 7.
+- Returned through Revelation 5 to Revelation 21–22.
+- Preserved the distinction between originating ownership, appointment, mediation, redemption, participation, and reception.
+- REGRESSION-007 score: 18/20; L2 in this active session; L4 not demonstrated.
+- No GUA-W architecture changes.
+- Selected REGRESSION-008 on the inheritance, the kingdom, and the new creation.

@@ -69,3 +69,13 @@
 - REGRESSION-001 score: 17/20 under the stated contaminated condition.
 - Added Claim Provenance Audit to the operating protocol.
 - Selected REGRESSION-002: reduced-prompt KJV navigation regression.
+
+## 2026-11-27 — REGRESSION-002 and KJV navigation
+
+- Completed reduced-prompt, context-aware KJV regression on Genesis 2:15–17.
+- Traced assignment (2:15), broad permission (2:16), specific prohibition and stated consequence (2:17), then forward through Genesis 3 and 5:5.
+- Established that the boundary precedes the serpent in narrative order; did not claim the passage states the complete rationale for that timing.
+- Compared Romans 5, James 1, and Deuteronomy 30 while preserving audience and context distinctions.
+- Inspected the authoritative GUA-W architecture; no map changes.
+- REGRESSION-002 score: 19/20; L2 in active session; L4 not demonstrated.
+- Selected REGRESSION-003 on the meaning and narrative development of “thou shalt surely die.”

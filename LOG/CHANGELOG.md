@@ -106,3 +106,16 @@
 - No GUA-W architecture changes.
 - REGRESSION-005 score: 19/20; L2 in active session; L4 not demonstrated.
 - Selected REGRESSION-006 on the covenant formula “I will be his God, and he shall be my son.”
+
+
+## 2026-11-27 — REGRESSION-006 and covenant-sonship route
+
+- Completed REGRESSION-006 from Revelation 21:7.
+- Traced the covenant God/people formula through Genesis 17, Exodus 6, Leviticus 26, Jeremiah 31–32, Ezekiel 36, and Revelation 21.
+- Traced Davidic royal-sonship wording through 2 Samuel 7 and Psalm 89; verified its application to Christ in Hebrews 1:5.
+- Distinguished Christ's unique sonship from believers' adoption and joint-heirship through Christ in John 20, Romans 8, and Galatians 3–4.
+- Returned to Revelation 21:7, preserving the distinction between corporate covenant peoplehood in 21:3 and the singular overcomer in 21:7.
+- Preserved the precise identity of the throne-speaker in Revelation 21:5–7 as unresolved within this test.
+- REGRESSION-006 score: 18/20; L2 in this active session; L4 not demonstrated.
+- No GUA-W architecture changes.
+- Selected REGRESSION-007 on the heir, inheritance, and giver.

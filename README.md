@@ -69,6 +69,8 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/TRANSFER/TRANSFER-002-EXTATOSOMA-ANT-MIMICRY.md` — ant egg dispersal, ant mimicry, and post-hatch life-stage test.
 - `TESTS/TRANSFER/TRANSFER-003-OPHRYS-APIFERA-POLLINATION.md` — bee orchid resemblance, pollinator interaction, and self-pollination test.
 - `TESTS/TRANSFER/` — scientific-domain transfer tests.
+- `TESTS/REGRESSION/REGRESSION-001-EXTATOSOMA-REDUCED-PROMPT.md` — reduced-prompt source reconstruction and correction audit.
+- `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.
 

@@ -73,6 +73,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-002-GENESIS-2-15-17.md` — KJV regression on assignment, permission, prohibition, and consequence.
 - `TESTS/REGRESSION/REGRESSION-003-SURELY-DIE.md` — consequence traced through Genesis, Romans, and 1 Corinthians.
 - `TESTS/REGRESSION/REGRESSION-004-TREE-OF-LIFE-PROMISE.md` — Tree of Life from Garden, through promise, to final vision.
+- `TESTS/REGRESSION/REGRESSION-005-SEVEN-OVERCOMER-PROMISES.md` — seven church promises compared with Revelation 21:7.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

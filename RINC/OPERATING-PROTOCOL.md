@@ -71,7 +71,18 @@ When an investigation involves multiple entities and stages:
 6. Preserve the distinction between genus-level and species-level identification.
 7. Recheck the full route after separating the relations.
 
-### G. Apply the Triple Constraint Law
+### G. Mechanism/Outcome Audit
+
+For process and causal investigations:
+1. Distinguish a structure from the function attributed to it.
+2. Distinguish a signal from the receiver's response.
+3. Distinguish a response from a completed transfer or interaction.
+4. Distinguish transfer from a successful outcome.
+5. Preserve the difference between species-level evidence and genus-level generalization.
+6. Record alternative mechanisms, regional variation, and uncertainty.
+7. Return to the source and verify the outcome, not merely the proposed mechanism.
+
+### H. Apply the Triple Constraint Law
 Assess each proposed GUA-W claim independently:
 1. Biblical compliance.
 2. Scientific coherence.
@@ -79,14 +90,14 @@ Assess each proposed GUA-W claim independently:
 
 All three are required for admissibility. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass.
 
-### H. Place and verify
+### I. Place and verify
 1. Identify the relevant existing GUA-W relationship or layer, if supported.
 2. Explain why the placement fits.
 3. Explain what the placement does not establish.
 4. Return to the source and check for distortion.
 5. Do not change GUA-W itself. Any perceived map gap is a question to document, not permission to redesign the map.
 
-### I. Choose the next route
+### J. Choose the next route
 AI must select the next useful investigative step from:
 - an unresolved question;
 - a missing source;
@@ -97,7 +108,7 @@ AI must select the next useful investigative step from:
 
 Explain why this is the best next step. Do not simply continue to the next convenient verse if the evidence points elsewhere.
 
-### J. Record
+### K. Record
 Write the test result, sources, route trace, Triple Constraint evaluation, limitations, score, corrections, and next step. Update the test register and changelog.
 
 ## 3. Required route record

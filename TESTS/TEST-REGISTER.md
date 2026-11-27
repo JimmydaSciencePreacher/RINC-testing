@@ -15,7 +15,8 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-001 | Repeat TRANSFER-002 with reduced prompting and fresh source retrieval | L2 | Completed — context-contaminated | 17/20; corrected the unsupported full nest-emergence chain, recorded trial-site limitation, and preserved unresolved species-level mimic model |
 | REGRESSION-002 | Genesis 2:15–17: assignment, permission, prohibition, consequence | L2 | Completed — reduced-prompt, context-aware | 19/20; traced backward/forward/lateral, preserved timing and rationale as unresolved; L4 not demonstrated |
 | REGRESSION-003 | “Thou shalt surely die”: Genesis 2–5, Romans 5, 1 Corinthians 15 | L2 | Completed — reduced-prompt, context-aware | 19/20; separated immediate consequences, later physical death, and apostolic interpretation; L4 not demonstrated |
-| REGRESSION-004 | Tree of life: Genesis 2–3 and Revelation 2, 22 | L2 target | Planned | Cross-canonical consistency regression; compare contexts and distinguish quotation/allusion from thematic relation |
+| REGRESSION-004 | Tree of Life: Garden, promise, and final vision | L2 | Completed — reduced-prompt, context-aware | 18/20; added Rev 2:7 and 22:14; separated presence, permission, restriction, promise, and right; L4 not demonstrated |
+| REGRESSION-005 | Seven promises to the overcomer and Revelation 21:7 | L2 target | Planned | Compare distinct promises across Revelation 2–3 and 21:7 without flattening them |
 
 ## Test result vocabulary
 
@@ -27,4 +28,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-004 by comparing Genesis 2–3 with Revelation 2:7 and 22:1–5, 14. Retrieve full contexts, identify direct wording and thematic relations, compare with CASE-002, and preserve differences in narrative function.
+Run REGRESSION-005 by reading all seven messages in Revelation 2–3 in context, extracting each overcomer promise, then comparing Revelation 21:7. Preserve each promise's distinct wording, audience, condition, and imagery; test whether they form a pattern without assuming equivalence.

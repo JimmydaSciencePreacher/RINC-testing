@@ -195,3 +195,16 @@
 - REGRESSION-011 score: 18/20; L2; L4 not demonstrated.
 - No GUA-W architecture changes.
 - Selected REGRESSION-012 on the covenant formula and the unique Son/adopted sons distinction.
+
+
+## 2026-11-27 — REGRESSION-011 completion and REGRESSION-012 opened
+
+- REGRESSION-011 was committed as a full study: `TESTS/REGRESSION/REGRESSION-011-REST-RESURRECTION-INHERITANCE.md`.
+- Updated the register to record its 18/20 L2 result; L4 not demonstrated.
+- Updated the README index and changelog.
+- Opened REGRESSION-012: `TESTS/REGRESSION/REGRESSION-012-COVENANT-FORMULA-REV21-7.md`.
+- Began backward navigation from Revelation 21:7 to Genesis 17:7, 2 Samuel 7:8–16, Psalm 89:19–37, and Psalm 2:6–12.
+- Identified two related but distinguishable covenant strands: “I will be your God” (Abrahamic and people/covenant formula) and “I will be his father, and he shall be my son” (Davidic royal formula).
+- Identified Psalm 2's appointed King/Son receiving the nations as inheritance as an important bridge to the messianic Son.
+- New Testament forward route, adoption distinction, and return verification remain outstanding; no score assigned.
+- No GUA-W architecture changes.

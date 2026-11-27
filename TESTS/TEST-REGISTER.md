@@ -13,7 +13,8 @@ This register is the source of truth for test status in this repository.
 | TRANSFER-002 | Spiny leaf insect: egg dispersal, ant association, mimicry, and life-stage transition | L3 | Demonstrated (bounded case) | 17/20; separated egg transport, nest fate, genus-level mimicry, and post-hatch dispersal; repeatability pending |
 | TRANSFER-003 | Bee orchid (*Ophrys apifera*): resemblance, pollinator interaction, and self-pollination | L3 | Demonstrated (bounded case) | 18/20; separated floral resemblance, chemical signalling, insect response, pollen transfer, and reproductive outcome; repeatability pending |
 | REGRESSION-001 | Repeat TRANSFER-002 with reduced prompting and fresh source retrieval | L2 | Completed — context-contaminated | 17/20; corrected the unsupported full nest-emergence chain, recorded trial-site limitation, and preserved unresolved species-level mimic model |
-| REGRESSION-002 | Reduced-prompt KJV navigation regression | L2/L3 target | Planned | Test source-first biblical navigation, context audit, inference separation, and GUA-W placement without scientific-domain carryover |
+| REGRESSION-002 | Genesis 2:15–17: assignment, permission, prohibition, consequence | L2 | Completed — reduced-prompt, context-aware | 19/20; traced backward/forward/lateral, preserved timing and rationale as unresolved; L4 not demonstrated |
+| REGRESSION-003 | Trace “thou shalt surely die” across Genesis and apostolic interpretation | L2 target | Planned | Test consequence interpretation without deciding the meaning in advance |
 
 ## Test result vocabulary
 
@@ -25,4 +26,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-002 on a previously studied KJV passage using the authoritative KJV text and completed GUA-W architecture. Separate direct wording, context, inference, and map placement; retrieve and return to sources; record any drift. This is reduced-prompt, not blind, while prior context remains available.
+Run REGRESSION-003 from Genesis 2:17 through Genesis 3 and 5, Romans 5, and 1 Corinthians 15. Separate immediate narrative consequences, later physical death, and apostolic interpretation; return to Genesis 2:17 and preserve unresolved dimensions.

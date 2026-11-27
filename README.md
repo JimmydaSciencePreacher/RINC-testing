@@ -72,6 +72,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-001-EXTATOSOMA-REDUCED-PROMPT.md` — reduced-prompt source reconstruction and correction audit.
 - `TESTS/REGRESSION/REGRESSION-002-GENESIS-2-15-17.md` — KJV regression on assignment, permission, prohibition, and consequence.
 - `TESTS/REGRESSION/REGRESSION-003-SURELY-DIE.md` — consequence traced through Genesis, Romans, and 1 Corinthians.
+- `TESTS/REGRESSION/REGRESSION-004-TREE-OF-LIFE-PROMISE.md` — Tree of Life from Garden, through promise, to final vision.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

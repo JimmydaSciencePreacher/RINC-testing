@@ -24,3 +24,12 @@
 - Distinguished direct quotation, explicit interpretation, visionary continuation, and supported inference.
 - CASE-003 result: 19/20 within the textual-navigation scope; L2 demonstrated in this active session.
 - Next route selected: CASE-004, new-creation continuity across Isaiah, 2 Peter, and Revelation.
+
+## 2026-11-27 — CASE-004 and context-window audit
+
+- Completed CASE-004 across Isaiah 65:17–25; 66:18–24, 2 Peter 3:3–13, Genesis 6–9, and Revelation 20:11–21:5.
+- Distinguished explicit discontinuity of the former order from the unspecified material mechanism of the new creation.
+- Preserved Isaiah's long-life/death imagery and closing judgment context rather than extracting Isaiah 65:17 alone.
+- Added the context-window audit to the RINC operating protocol.
+- CASE-004 score: 19/20 within this textual-navigation scope; L2 demonstrated in this active session, repeatability pending.
+- Next priority: TRANSFER-001, a scientific-domain test on seed development and realized form.

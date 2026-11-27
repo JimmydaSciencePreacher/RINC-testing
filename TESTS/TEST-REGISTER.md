@@ -14,7 +14,8 @@ This register is the source of truth for test status in this repository.
 | TRANSFER-003 | Bee orchid (*Ophrys apifera*): resemblance, pollinator interaction, and self-pollination | L3 | Demonstrated (bounded case) | 18/20; separated floral resemblance, chemical signalling, insect response, pollen transfer, and reproductive outcome; repeatability pending |
 | REGRESSION-001 | Repeat TRANSFER-002 with reduced prompting and fresh source retrieval | L2 | Completed — context-contaminated | 17/20; corrected the unsupported full nest-emergence chain, recorded trial-site limitation, and preserved unresolved species-level mimic model |
 | REGRESSION-002 | Genesis 2:15–17: assignment, permission, prohibition, consequence | L2 | Completed — reduced-prompt, context-aware | 19/20; traced backward/forward/lateral, preserved timing and rationale as unresolved; L4 not demonstrated |
-| REGRESSION-003 | Trace “thou shalt surely die” across Genesis and apostolic interpretation | L2 target | Planned | Test consequence interpretation without deciding the meaning in advance |
+| REGRESSION-003 | “Thou shalt surely die”: Genesis 2–5, Romans 5, 1 Corinthians 15 | L2 | Completed — reduced-prompt, context-aware | 19/20; separated immediate consequences, later physical death, and apostolic interpretation; L4 not demonstrated |
+| REGRESSION-004 | Tree of life: Genesis 2–3 and Revelation 2, 22 | L2 target | Planned | Cross-canonical consistency regression; compare contexts and distinguish quotation/allusion from thematic relation |
 
 ## Test result vocabulary
 
@@ -26,4 +27,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-003 from Genesis 2:17 through Genesis 3 and 5, Romans 5, and 1 Corinthians 15. Separate immediate narrative consequences, later physical death, and apostolic interpretation; return to Genesis 2:17 and preserve unresolved dimensions.
+Run REGRESSION-004 by comparing Genesis 2–3 with Revelation 2:7 and 22:1–5, 14. Retrieve full contexts, identify direct wording and thematic relations, compare with CASE-002, and preserve differences in narrative function.

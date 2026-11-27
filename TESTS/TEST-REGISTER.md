@@ -8,6 +8,7 @@ This register is the source of truth for test status in this repository.
 | CASE-001 | Revelation 21:1–8: new creation, dwelling, and completion | L1 entry / L2 route elements | Partially demonstrated | 16/20; entry point inherited, backward/forward routes and return check performed |
 | CASE-002 | Tree of life: Genesis 2–3 ↔ Revelation 22 | L2 | Demonstrated (narrow scope) | 19/20; AI selected this feature-level test from CASE-001 |
 | TRANSFER-001 | Apply reciprocal navigation to an unworked scientific case | L3 target | Planned | Scientific coherence and source-fidelity test |
+| CASE-003 | City, bride, and God's dwelling: Revelation 21:2–27 ↔ Genesis 2:18–25 / Ephesians 5 | L2 target | Planned | AI-selected next route from CASE-002 |
 | REGRESSION-001 | Repeat a prior navigation case with reduced prompting | L2/L3 target | Planned | Measure repeatability and correction retention |
 
 ## Test result vocabulary
@@ -20,4 +21,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Complete CASE-001 from primary KJV text. AI must independently identify relevant backward and lateral routes, return to Genesis 1–3, preserve distinctions, and select CASE-002 only after examining the evidence.
+Complete CASE-003 using primary KJV texts. Distinguish city, bride, people, and dwelling imagery; compare Genesis 2 and Ephesians 5 without collapsing their referents.

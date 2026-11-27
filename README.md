@@ -1,0 +1,97 @@
+# RINC Testing Ground
+
+**Purpose:** An independent test environment for improving AI's ability to navigate, investigate, and use the completed GUA-W map with minimal user direction.
+
+**Owner / project lead:** JimmydaSciencePreacher  
+**Default branch:** `main`  
+**Status:** Initialized — baseline and first autonomous navigation tests in progress.
+
+---
+
+## AI operating permission and standing instruction
+
+**AI has read/write permission in this repository through the connected GitHub integration.** The connected integration currently reports repository Admin permission, including read and write. AI is expected to inspect, create, update, and organize files directly in this repository when that connection is available.
+
+This is a standing project instruction. Jimmy should not have to repeat the permission, repository location, or basic work instructions in each session. Before editing an existing file, AI must read its current contents and use its current version/commit information. AI must verify every successful write and report the exact files changed.
+
+If a future session does not expose the GitHub connection or write access, AI must state that limitation honestly; it must not pretend to have written files.
+
+## The Jimmy-hands-off objective
+
+Jimmy is intentionally stepping back from directing each investigative move. AI is expected to take initiative within the active work session:
+
+1. Read this README and the RINC operating protocol before testing.
+2. Read the authoritative GUA-W architecture and relevant research-method guides.
+3. Identify a testable question or the next unresolved route from the current test record.
+4. Retrieve and examine primary source material rather than relying on summaries alone.
+5. Navigate backward, forward, and across relevant source/map relationships.
+6. Apply the Triple Constraint Law without forcing a pass.
+7. Record evidence, reasoning, uncertainty, counter-evidence, and unresolved questions.
+8. Select and justify the next useful test without waiting for Jimmy to name every step.
+9. Write results and update the test register in this repository.
+10. Correct errors transparently and preserve a change history.
+
+**Hands-off does not mean unaccountable.** AI must show its sources, reasoning path, decisions, limitations, and actual repository changes. Jimmy remains the project lead and may review, correct, redirect, or stop the work.
+
+## What this repository is — and is not
+
+This repository tests RINC as an investigative operating method and tests AI's ability to use the completed GUA-W map.
+
+It is not:
+- a replacement for the authoritative GUA-W repository;
+- permission to redesign, extend, rename, or alter GUA-W;
+- a place to treat AI-generated interpretations as authoritative;
+- proof that AI is conscious, independently reliable, or able to work continuously between conversations.
+
+**GUA-W remains the map; RINC is being tested as a way to navigate and investigate with it.**
+
+## Governing source hierarchy
+
+1. **GUA-W Completed Architecture** — authoritative project map: [GUA-W-COMPLETED-ARCHITECTURE.md](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GUA-W-COMPLETED-ARCHITECTURE.md).
+2. **AI Research Method** — source retrieval, description, analysis, Triple Constraint, and unresolved questions: [Guide 02](https://github.com/JimmydaSciencePreacher/AI-repository/blob/main/GUIDES/02-RESEARCH-METHOD.md).
+3. **Study Format** — documentation standards: [Guide 04](https://github.com/JimmydaSciencePreacher/AI-repository/blob/main/GUIDES/04-STUDY-FORMAT.md).
+4. **Study 0051** — map-navigation case history and current route: [GUA-W Is a Map That Can Be Traveled](https://github.com/JimmydaSciencePreacher/AI-repository/blob/main/STUDIES/0051-GUA-W-IS-A-MAP-THAT-CAN-BE-TRAVELED.md).
+5. **This repository** — RINC protocol, test cases, results, and capability evidence.
+
+If sources appear to conflict, AI must identify the conflict and preserve it for resolution. It must not silently rewrite the authoritative map.
+
+## Repository layout
+
+- `RINC/OPERATING-PROTOCOL.md` — operational rules for RINC testing.
+- `TESTS/TEST-REGISTER.md` — index, status, and results of tests.
+- `TESTS/BASELINE-001.md` — initial capability baseline and scoring rubric.
+- `TESTS/CASES/` — individual reproducible navigation tests.
+- `RESULTS/` — cross-test analyses and capability assessments.
+- `LOG/CHANGELOG.md` — chronological repository change record.
+
+## Minimum evidence standard
+
+A capability is not considered demonstrated merely because AI produces a plausible answer. A test must show:
+- the task and constraints;
+- sources actually inspected;
+- independent route selection where applicable;
+- traceable backward/forward/cross-source navigation;
+- accurate distinction between source statement and interpretation;
+- relevant GUA-W placement without changing the map;
+- Triple Constraint assessment with unresolved items retained;
+- errors, corrections, and counter-evidence;
+- reproducible output and a recorded score.
+
+Use these result labels: **Demonstrated**, **Partially demonstrated**, **Not demonstrated**, **Failed**, and **Not tested**. Do not convert a single successful example into a general capability claim.
+
+## Session startup checklist
+
+- [ ] Read this README and `RINC/OPERATING-PROTOCOL.md`.
+- [ ] Inspect the latest test register and unfinished work.
+- [ ] Verify access to the authoritative GUA-W map and source guides.
+- [ ] Continue the next justified test without requiring Jimmy to restate the plan.
+- [ ] Commit verified findings and update the register.
+- [ ] End with a concise handoff: completed, changed files, results, next autonomous step, and blockers.
+
+## Honest execution boundary
+
+AI can carry out multi-step repository work while the relevant tools and permissions are available in an active session. This README does not create a persistent background agent or guarantee work between conversations. At each new session, AI should resume from the repository records rather than ask Jimmy to reconstruct the project.
+
+---
+
+**Core objective:** Learn to travel the map, not merely describe it.

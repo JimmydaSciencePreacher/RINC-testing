@@ -8,3 +8,11 @@
 - Recorded backward routes to Genesis, lateral references, source-return checks, Triple Constraint assessment, limitations, and score.
 - CASE-001 result: 16/20, partially demonstrated as a hands-off test because the entry passage was inherited from Study 0051.
 - Next route: CASE-002, focused on the tree of life in Genesis 2–3 and Revelation 22.
+
+## 2026-11-27 — CASE-002 and protocol refinement
+
+- AI selected CASE-002 from CASE-001's unresolved tree-of-life relationship.
+- Completed Genesis 2:8–17 / Genesis 3:22–24 / Revelation 22:1–5 comparison.
+- Added feature-to-source route table requirement to RINC protocol.
+- CASE-002 result: 19/20 within narrow scope; L2 demonstrated for this active-session task.
+- Next route selected: CASE-003, city/bride/dwelling comparison.

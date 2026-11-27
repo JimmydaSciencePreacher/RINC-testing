@@ -33,3 +33,11 @@
 - Added the context-window audit to the RINC operating protocol.
 - CASE-004 score: 19/20 within this textual-navigation scope; L2 demonstrated in this active session, repeatability pending.
 - Next priority: TRANSFER-001, a scientific-domain test on seed development and realized form.
+
+## 2026-11-27 — TRANSFER-001 and domain-first rule
+
+- Completed the first scientific-domain RINC transfer case using peer-reviewed seed-development and dormancy reviews.
+- Described embryo, endosperm, seed coat, dormancy, maternal effects, environmental cues, germination, and seedling development in biological terms before biblical comparison.
+- TRANSFER-001 score: 18/20; L3 provisionally demonstrated within this bounded case; repeatability pending.
+- Added a domain-first rule for interdisciplinary investigations to the RINC protocol.
+- Next route selected: TRANSFER-002, the spiny leaf insect's ant-associated early life history and mimicry.

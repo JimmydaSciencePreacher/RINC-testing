@@ -76,6 +76,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-005-SEVEN-OVERCOMER-PROMISES.md` — seven church promises compared with Revelation 21:7.
 - `TESTS/REGRESSION/REGRESSION-009-PROMISE-LAND-FULFILLMENT.md` — land promise, historical fulfillment, exile, restoration, and final inheritance.
 - `TESTS/REGRESSION/REGRESSION-010-REST-THAT-REMAINS.md` — Creator's rest, Sabbath, Joshua's rest, Hebrews 4, Christ's invitation, and final new creation.
+- `TESTS/REGRESSION/REGRESSION-011-REST-RESURRECTION-INHERITANCE.md` — Daniel's lot, resurrection, the Father's and Son's roles, judgment, reigning, and Revelation 21:7 inheritance.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

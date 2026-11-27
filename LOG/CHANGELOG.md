@@ -151,3 +151,19 @@
 - Open questions include historical land fulfillment, Romans 4:13's scope, and the relation between Hebrews 11's heavenly country and the Genesis land promise.
 - No GUA-W architecture changes.
 - Selected REGRESSION-009 on the promise, the land, and the question of fulfillment.
+
+
+## 2026-11-27 — REGRESSION-009 and promise/land/fulfillment route
+
+- Completed REGRESSION-009 from Genesis 12:1–7 and returned to Revelation 21–22.
+- Inspected the original land and seed promise and covenant terms in Genesis 12–17 and 22.
+- Examined Exodus and Deuteronomy for possession, obedience, blessing, curse, expulsion, and restoration.
+- Compared Joshua 21:43–45's explicit fulfillment statement with Joshua 13:1–7's remaining land and Joshua 23:14–16's fulfillment-plus-warning structure.
+- Examined Judges 1–2 for incomplete occupation and covenant failure.
+- Examined Solomon's reign and rest statements in 1 Kings 4, 8, and 9.
+- Traced exile through 2 Kings 17 and 25 and restoration through Deuteronomy 30, Jeremiah 29 and 31, and Ezekiel 36–37.
+- Compared Hebrews 3–4 and 11, Romans 4, and Galatians 3.
+- Returned to Revelation 21–22, preserving historical land grant versus final inheritance in new creation.
+- REGRESSION-009 score: 18/20; L2; L4 not demonstrated.
+- No GUA-W architecture changes.
+- Selected REGRESSION-010 on the rest that remains.

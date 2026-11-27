@@ -82,7 +82,17 @@ For process and causal investigations:
 6. Record alternative mechanisms, regional variation, and uncertainty.
 7. Return to the source and verify the outcome, not merely the proposed mechanism.
 
-### H. Apply the Triple Constraint Law
+### H. Claim Provenance Audit
+
+For claims repeated across summaries, videos, reviews, and later papers:
+1. Trace the claim to the earliest identifiable source.
+2. Determine whether that source reports direct observation, inference, assumption, or hypothesis.
+3. Check whether later sources add new evidence or merely repeat the claim.
+4. Distinguish a citation chain from independent corroboration.
+5. Preserve the original qualification when the claim is repeated.
+6. If primary evidence is absent, label the claim unresolved rather than treating repetition as confirmation.
+
+### I. Apply the Triple Constraint Law
 Assess each proposed GUA-W claim independently:
 1. Biblical compliance.
 2. Scientific coherence.
@@ -90,14 +100,14 @@ Assess each proposed GUA-W claim independently:
 
 All three are required for admissibility. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass.
 
-### I. Place and verify
+### J. Place and verify
 1. Identify the relevant existing GUA-W relationship or layer, if supported.
 2. Explain why the placement fits.
 3. Explain what the placement does not establish.
 4. Return to the source and check for distortion.
 5. Do not change GUA-W itself. Any perceived map gap is a question to document, not permission to redesign the map.
 
-### J. Choose the next route
+### K. Choose the next route
 AI must select the next useful investigative step from:
 - an unresolved question;
 - a missing source;
@@ -108,7 +118,7 @@ AI must select the next useful investigative step from:
 
 Explain why this is the best next step. Do not simply continue to the next convenient verse if the evidence points elsewhere.
 
-### K. Record
+### L. Record
 Write the test result, sources, route trace, Triple Constraint evaluation, limitations, score, corrections, and next step. Update the test register and changelog.
 
 ## 3. Required route record

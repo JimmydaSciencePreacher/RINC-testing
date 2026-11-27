@@ -50,3 +50,12 @@
 - TRANSFER-002 score: 17/20; L3 provisionally demonstrated in this bounded case; repeatability pending.
 - Added the Relation Separation Audit to the RINC protocol.
 - Selected TRANSFER-003 on *Ophrys apifera* and pollination relationships.
+
+## 2026-11-27 — TRANSFER-003 and Mechanism/Outcome Audit
+
+- Completed TRANSFER-003 on *Ophrys apifera* and pollination mechanisms.
+- Distinguished floral resemblance, chemical signalling, insect response, pollen transfer, and reproductive outcome.
+- Preserved the species-level finding that *O. apifera* is predominantly self-pollinating in much of its range, unlike the common sexual-deception route in many other *Ophrys* species.
+- TRANSFER-003 score: 18/20; L3 provisionally demonstrated within this bounded case; repeatability pending.
+- Added the Mechanism/Outcome Audit to the RINC protocol.
+- Selected REGRESSION-001 as the next priority to test repeatability and correction retention.

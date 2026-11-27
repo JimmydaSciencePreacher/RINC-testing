@@ -41,3 +41,12 @@
 - TRANSFER-001 score: 18/20; L3 provisionally demonstrated within this bounded case; repeatability pending.
 - Added a domain-first rule for interdisciplinary investigations to the RINC protocol.
 - Next route selected: TRANSFER-002, the spiny leaf insect's ant-associated early life history and mimicry.
+
+## 2026-11-27 — TRANSFER-002 and Relation Separation Audit
+
+- Completed TRANSFER-002 on *Extatosoma tiaratum* using entomological research sources.
+- Distinguished ant egg removal from confirmed nest fate, genus-level *Leptomyrmex* mimicry from a specific species identification, and post-hatch movement from egg transport.
+- Corrected the initial conflation: the inspected evidence does not establish *Rhytidoponera metallica* as the normal hatching host, nor *Leptomyrmex erythrocephalus* as the unique confirmed mimic model.
+- TRANSFER-002 score: 17/20; L3 provisionally demonstrated in this bounded case; repeatability pending.
+- Added the Relation Separation Audit to the RINC protocol.
+- Selected TRANSFER-003 on *Ophrys apifera* and pollination relationships.

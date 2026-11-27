@@ -5,7 +5,7 @@ This register is the source of truth for test status in this repository.
 | ID | Test | Independence level | Status | Result |
 |---|---|---:|---|---|
 | BASELINE-001 | Initial navigation capability baseline from Study 0051 history | L1 | Recorded | Historical evidence only; not a controlled benchmark |
-| CASE-001 | Revelation 21:1–8: new creation, dwelling, and completion | L2 target | In progress | First hands-off route-selection test |
+| CASE-001 | Revelation 21:1–8: new creation, dwelling, and completion | L1 entry / L2 route elements | Partially demonstrated | 16/20; entry point inherited, backward/forward routes and return check performed |
 | CASE-002 | Revelation 22:1–5: river, tree of life, healing, and service | L2 target | Planned | To follow source findings from CASE-001 |
 | TRANSFER-001 | Apply reciprocal navigation to an unworked scientific case | L3 target | Planned | Scientific coherence and source-fidelity test |
 | REGRESSION-001 | Repeat a prior navigation case with reduced prompting | L2/L3 target | Planned | Measure repeatability and correction retention |

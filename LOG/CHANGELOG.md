@@ -180,3 +180,18 @@
 - REGRESSION-010 score: 18/20; L2; L4 not demonstrated.
 - No GUA-W architecture changes.
 - Selected REGRESSION-011 on rest, resurrection, and inheritance, beginning with Daniel 12:13.
+
+
+## 2026-11-27 — REGRESSION-011 and rest/resurrection/inheritance
+
+- Completed REGRESSION-011 from Daniel 12:13 and returned to Revelation 21:7.
+- Read Daniel 12:1–13 as a whole; preserved “stand in thy lot” and distinguished the chapter's resurrection context from a paraphrase of verse 13.
+- Compared Isaiah 26:19 as a prophetic resurrection witness.
+- Traced John 5:19–29 and John 6:37–40 to distinguish the Father's giving/sending from the Son's life-giving, judgment, keeping, and raising authority, and to retain the recipients' coming/believing response.
+- Examined 1 Corinthians 15:20–28 for resurrection order, the Son's reign, the defeat of death, and the delivery of the kingdom to the Father; examined 15:35–58 for the raised body's transformation.
+- Compared 1 Thessalonians 4:13–18 for the resurrection of the dead in Christ and gathering with the living.
+- Examined Revelation 6:9–11 for the martyrs' waiting/rest and Revelation 20:4–15 for first resurrection, reigning, judgment, book of life, and second death; retained chronology debates.
+- Returned to Revelation 21:1–7 and separated the overcomer's inheritance and covenant sonship from the unique Son's identity and role.
+- REGRESSION-011 score: 18/20; L2; L4 not demonstrated.
+- No GUA-W architecture changes.
+- Selected REGRESSION-012 on the covenant formula and the unique Son/adopted sons distinction.

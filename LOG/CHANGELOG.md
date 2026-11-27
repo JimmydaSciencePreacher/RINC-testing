@@ -97,3 +97,12 @@
 - No GUA-W architecture changes.
 - REGRESSION-004 score: 18/20; L2 in active session; L4 not demonstrated.
 - Selected REGRESSION-005 on the seven promises to the overcomer and Revelation 21:7.
+
+## 2026-11-27 — REGRESSION-005 and seven overcomer promises
+
+- Completed REGRESSION-005 by reading the seven overcomer promises in Revelation 2–3 in their individual message contexts.
+- Compared the repeated formula with Revelation 21:7; distinguished the direct textual link from the broader inheritance/sonship synthesis.
+- Preserved distinct promise content and Christ as giver/pattern; no one-to-one glossary or autonomous human authorship inferred.
+- No GUA-W architecture changes.
+- REGRESSION-005 score: 19/20; L2 in active session; L4 not demonstrated.
+- Selected REGRESSION-006 on the covenant formula “I will be his God, and he shall be my son.”

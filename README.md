@@ -62,6 +62,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/BASELINE-001.md` — initial capability baseline and scoring rubric.
 - `TESTS/CASES/CASE-001-REVELATION-21-GENESIS-RETURN.md` — first hands-off navigation test.
 - `TESTS/CASES/CASE-002-TREE-OF-LIFE-GENESIS-REVELATION.md` — autonomous feature-to-source test.
+- `TESTS/CASES/CASE-003-CITY-BRIDE-CHURCH.md` — Genesis/Ephesians/Revelation interpretive-bridge test.
 - `TESTS/CASES/` — individual reproducible navigation tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

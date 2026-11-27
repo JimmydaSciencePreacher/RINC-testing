@@ -21,6 +21,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-007 | The heir, the inheritance, and the giver | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished divine ownership, the Father's appointment of the Son as heir, and believers' joint-heirship; traced Abrahamic, Davidic, apostolic, and Revelation routes; L4 not demonstrated |
 | REGRESSION-008 | The inheritance, the kingdom, and the new creation | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished land, kingdom, inheritance, all things, and new creation; traced Abrahamic, Davidic, prophetic, Gospel, apostolic, and Revelation routes; historical land fulfillment and Romans 4 scope remain open; L4 not demonstrated |
 | REGRESSION-009 | The promise, the land, and the question of fulfillment | L2 | Completed — reduced-prompt, context-aware | 18/20; retained Joshua's explicit fulfillment statements alongside remaining land, later covenant failure/exile, restoration promises, and apostolic development; final-rest relationship selected for follow-up; L4 not demonstrated |
+| REGRESSION-010 | The rest that remains: Creation, Canaan, Christ, and new creation | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished Creator's rest, Sabbath, land rest, Psalm 95/Hebrews remaining rest, Christ's soul-rest, and Revelation's eschatological rest/new-creation condition; explicit and thematic links separated; L4 not demonstrated |
 
 ## Test result vocabulary
 
@@ -32,4 +33,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-010: “The Rest That Remains: From Creation, through Canaan, to Christ and the New Creation.” Compare Genesis 2:1–3, Exodus 20:8–11, Deuteronomy 5:12–15, Joshua 21:43–45 and 23:1, 1 Kings 8:56, Psalm 95:7–11, Hebrews 3:7–4:11, Matthew 11:28–30, Revelation 14:13 and 21–22. Distinguish created completion, Sabbath, historical land rest, present participation, and final rest; identify explicit links and avoid assuming identical senses.
+Run REGRESSION-011: “The Rest, the Resurrection, and the Inheritance: Daniel 12:13 to Revelation 21:7.” Trace Daniel 12:1–13 through Isaiah 26:19, John 5:19–29 and 6:37–40, 1 Corinthians 15, 1 Thessalonians 4:13–18, Revelation 6:9–11, 14:13, 20:4–15, and 21:1–7. Distinguish death/rest, resurrection, standing in one's lot, reigning, judgment, and receiving the inheritance. Preserve the Father's authority, the Son's role, and the recipients' relation to the inheritance.

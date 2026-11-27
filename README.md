@@ -66,6 +66,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/CASES/CASE-004-NEW-CREATION-CONTINUITY.md` — prophetic/apostolic/apocalyptic context and continuity test.
 - `TESTS/CASES/` — individual reproducible navigation tests.
 - `TESTS/TRANSFER/TRANSFER-001-SEED-DEVELOPMENT.md` — first scientific-domain transfer test.
+- `TESTS/TRANSFER/TRANSFER-002-EXTATOSOMA-ANT-MIMICRY.md` — ant egg dispersal, ant mimicry, and post-hatch life-stage test.
 - `TESTS/TRANSFER/` — scientific-domain transfer tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

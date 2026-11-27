@@ -32,6 +32,8 @@ For each test, AI must perform the following operations where relevant. The oper
 ### C. Navigate
 
 When the source contains multiple distinctive features, use a **feature-to-source route table**: extract each feature, generate a separate backward route, retrieve each proposed source, compare exact subject, action, order, and context, record both match and limits, then return to the entry passage. A broad thematic resemblance is not enough to establish a specific link.
+
+For every cross-reference, apply a **context-window audit**: read the target verse and enough surrounding verses to identify its immediate subject, sequence, and genre; record details that complicate a simple parallel; compare passages only after both contexts are visible; return to each source and preserve any unresolved tension.
 1. **Enter:** identify the current source statement, observed condition, or map location.
 2. **Travel backward:** trace dependencies, causes, prerequisites, definitions, and source context toward earlier or more foundational relationships.
 3. **Travel forward:** trace stated consequences, operations, outcomes, and later expressions.

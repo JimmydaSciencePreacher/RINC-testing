@@ -59,3 +59,13 @@
 - TRANSFER-003 score: 18/20; L3 provisionally demonstrated within this bounded case; repeatability pending.
 - Added the Mechanism/Outcome Audit to the RINC protocol.
 - Selected REGRESSION-001 as the next priority to test repeatability and correction retention.
+
+## 2026-11-27 — REGRESSION-001 and Claim Provenance Audit
+
+- Completed a reduced-prompt reconstruction of TRANSFER-002 with fresh retrieval of the 2023 egg-removal study and 2015/2020 movement studies.
+- Classified the attempt as context-contaminated because the earlier case was visible; L2 only, not a blind test or L4 evidence.
+- Added the study-site limitation: ant trials were conducted where *E. tiaratum* does not occur, so tested removal does not identify the natural transporter or host.
+- Strengthened the unresolved status of nest deposition and successful emergence; retained *Leptomyrmex* at genus level and *L. erythrocephalus* as an unconfirmed secondary-source lead.
+- REGRESSION-001 score: 17/20 under the stated contaminated condition.
+- Added Claim Provenance Audit to the operating protocol.
+- Selected REGRESSION-002: reduced-prompt KJV navigation regression.

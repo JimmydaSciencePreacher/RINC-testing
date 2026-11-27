@@ -11,7 +11,8 @@ This register is the source of truth for test status in this repository.
 | CASE-004 | New creation and continuity: Isaiah 65:17–25; 66:18–24; 2 Peter 3:3–13; Revelation 20:11–21:5 | L2 | Demonstrated (narrow scope) | 19/20; distinguished explicit newness from unspecified material mechanism; context-window audit added |
 | TRANSFER-001 | Scientific transfer: seed development, dormancy, and realized form | L3 | Demonstrated (bounded case) | 18/20; domain-first scientific investigation completed before biblical comparison; repeatability pending |
 | TRANSFER-002 | Spiny leaf insect: egg dispersal, ant association, mimicry, and life-stage transition | L3 | Demonstrated (bounded case) | 17/20; separated egg transport, nest fate, genus-level mimicry, and post-hatch dispersal; repeatability pending |
-| TRANSFER-003 | Bee orchid (*Ophrys apifera*): pollination, resemblance, self-pollination, and insect interaction | L3 target | Planned | Test relation separation across visual/chemical signals, pollinator behaviour, and reproductive outcome |
+| TRANSFER-003 | Bee orchid (*Ophrys apifera*): resemblance, pollinator interaction, and self-pollination | L3 | Demonstrated (bounded case) | 18/20; separated floral resemblance, chemical signalling, insect response, pollen transfer, and reproductive outcome; repeatability pending |
+| REGRESSION-001 | Repeat TRANSFER-002 with reduced prompting and concealed prior conclusion | L2/L3 target | Planned | Measure repeatability and correction retention without supplying the missing relationship |
 | REGRESSION-001 | Repeat a prior navigation case with reduced prompting | L2/L3 target | Planned | Measure repeatability and correction retention |
 
 ## Test result vocabulary
@@ -24,4 +25,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Complete TRANSFER-003 using authoritative botanical and pollination research. Distinguish floral resemblance, scent/signalling, insect visitation, pollen transfer, and self-pollination; do not assume every Ophrys species uses the same mechanism.
+Run REGRESSION-001 on TRANSFER-002 with reduced prompting. Do not copy the prior conclusion into the test prompt; retrieve the sources again, independently reconstruct the relationships, and compare the result with the original case. Record any correction, omission, or drift.

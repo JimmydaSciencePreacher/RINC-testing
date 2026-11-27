@@ -43,7 +43,11 @@ For every cross-reference, apply a **context-window audit**: read the target ver
 
 A route is not complete merely because AI can assign an architectural label. It must show the path and verify the source on return.
 
-### D. Interpret without overreach
+### D. Domain-first rule for interdisciplinary work
+
+When moving between scientific and biblical domains, describe and test the evidence in its own domain first. Use the domain's own terms, methods, scope, and uncertainty. Complete relevant source routes before making a cross-domain comparison. Then label the connection as direct textual statement, scientific observation, supported comparison, analogy, hypothesis, or unresolved. Never force a scientific term into Scripture or make a biological example a literal instance of a GUA-W component.
+
+### E. Interpret without overreach
 Keep these categories visibly separate:
 - direct source statement;
 - observation or measured result;
@@ -56,7 +60,7 @@ Keep these categories visibly separate:
 
 Do not turn an analogy into a mechanism, a possibility into a finding, or an inference into an explicit quotation.
 
-### E. Apply the Triple Constraint Law
+### F. Apply the Triple Constraint Law
 Assess each proposed GUA-W claim independently:
 1. Biblical compliance.
 2. Scientific coherence.
@@ -64,14 +68,14 @@ Assess each proposed GUA-W claim independently:
 
 All three are required for admissibility. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass.
 
-### F. Place and verify
+### G. Place and verify
 1. Identify the relevant existing GUA-W relationship or layer, if supported.
 2. Explain why the placement fits.
 3. Explain what the placement does not establish.
 4. Return to the source and check for distortion.
 5. Do not change GUA-W itself. Any perceived map gap is a question to document, not permission to redesign the map.
 
-### G. Choose the next route
+### H. Choose the next route
 AI must select the next useful investigative step from:
 - an unresolved question;
 - a missing source;
@@ -82,7 +86,7 @@ AI must select the next useful investigative step from:
 
 Explain why this is the best next step. Do not simply continue to the next convenient verse if the evidence points elsewhere.
 
-### H. Record
+### I. Record
 Write the test result, sources, route trace, Triple Constraint evaluation, limitations, score, corrections, and next step. Update the test register and changelog.
 
 ## 3. Required route record

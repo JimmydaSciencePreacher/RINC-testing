@@ -87,3 +87,13 @@
 - Rejected simplistic reductions to same-day physical death or to a nonphysical-only interpretation; preserved unresolved terminology.
 - REGRESSION-003 score: 19/20; L2 in active session; L4 not demonstrated.
 - Selected REGRESSION-004 on the tree of life across Genesis and Revelation.
+
+## 2026-11-27 — REGRESSION-004 and Tree-of-Life promise
+
+- Completed REGRESSION-004 by extending CASE-002 through Revelation 2:7 and Revelation 22:14 KJV.
+- Separated tree presence, broad permission, specific prohibition, guarded access, promised eating, final-vision presence, and right of entry.
+- Preserved Genesis 2:16's inclusion of the Tree of Life as a supported inference, not a separately stated permission.
+- Preserved the KJV wording of Revelation 22:14 and noted the manuscript/translation difference without mixing traditions.
+- No GUA-W architecture changes.
+- REGRESSION-004 score: 18/20; L2 in active session; L4 not demonstrated.
+- Selected REGRESSION-005 on the seven promises to the overcomer and Revelation 21:7.

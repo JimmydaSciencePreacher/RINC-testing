@@ -18,6 +18,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-004 | Tree of Life: Garden, promise, and final vision | L2 | Completed — reduced-prompt, context-aware | 18/20; added Rev 2:7 and 22:14; separated presence, permission, restriction, promise, and right; L4 not demonstrated |
 | REGRESSION-005 | Seven promises to the overcomer and Revelation 21:7 | L2 | Completed — reduced-prompt, context-aware | 19/20; preserved distinct promise content and connected repeated formula to final inheritance; L4 not demonstrated |
 | REGRESSION-006 | “I will be his God, and he shall be my son” | L2 | Completed — reduced-prompt, context-aware | 18/20; traced Abrahamic/Mosaic covenant peoplehood, Davidic royal sonship, Christ's unique sonship, and adoption through Christ; speaker identity in Rev 21:5–7 retained as unresolved; L4 not demonstrated |
+| REGRESSION-007 | The heir, the inheritance, and the giver | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished divine ownership, the Father's appointment of the Son as heir, and believers' joint-heirship; traced Abrahamic, Davidic, apostolic, and Revelation routes; L4 not demonstrated |
 
 ## Test result vocabulary
 
@@ -29,4 +30,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-007: “The Heir, the Inheritance, and the Giver.” Trace inheritance from the Abrahamic promise and Davidic kingdom through Hebrews 1:2 and Romans 8:17 to Revelation 21:7 and 21–22. Distinguish the one who owns and grants the inheritance, the Son through whom it is granted, and those who receive it. Preserve unresolved questions and do not treat the recipients as the Source.
+Run REGRESSION-008: “The Inheritance, the Kingdom, and the New Creation.” Distinguish land, kingdom, all things, inheritance, and new creation; trace their explicit connections and preserve where the relationship remains inference. Retain the giver/heir/recipient distinctions established in REGRESSION-007.

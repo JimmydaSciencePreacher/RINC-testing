@@ -12,8 +12,8 @@ This register is the source of truth for test status in this repository.
 | TRANSFER-001 | Scientific transfer: seed development, dormancy, and realized form | L3 | Demonstrated (bounded case) | 18/20; domain-first scientific investigation completed before biblical comparison; repeatability pending |
 | TRANSFER-002 | Spiny leaf insect: egg dispersal, ant association, mimicry, and life-stage transition | L3 | Demonstrated (bounded case) | 17/20; separated egg transport, nest fate, genus-level mimicry, and post-hatch dispersal; repeatability pending |
 | TRANSFER-003 | Bee orchid (*Ophrys apifera*): resemblance, pollinator interaction, and self-pollination | L3 | Demonstrated (bounded case) | 18/20; separated floral resemblance, chemical signalling, insect response, pollen transfer, and reproductive outcome; repeatability pending |
-| REGRESSION-001 | Repeat TRANSFER-002 with reduced prompting and concealed prior conclusion | L2/L3 target | Planned | Measure repeatability and correction retention without supplying the missing relationship |
-| REGRESSION-001 | Repeat a prior navigation case with reduced prompting | L2/L3 target | Planned | Measure repeatability and correction retention |
+| REGRESSION-001 | Repeat TRANSFER-002 with reduced prompting and fresh source retrieval | L2 | Completed — context-contaminated | 17/20; corrected the unsupported full nest-emergence chain, recorded trial-site limitation, and preserved unresolved species-level mimic model |
+| REGRESSION-002 | Reduced-prompt KJV navigation regression | L2/L3 target | Planned | Test source-first biblical navigation, context audit, inference separation, and GUA-W placement without scientific-domain carryover |
 
 ## Test result vocabulary
 
@@ -25,4 +25,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-001 on TRANSFER-002 with reduced prompting. Do not copy the prior conclusion into the test prompt; retrieve the sources again, independently reconstruct the relationships, and compare the result with the original case. Record any correction, omission, or drift.
+Run REGRESSION-002 on a previously studied KJV passage using the authoritative KJV text and completed GUA-W architecture. Separate direct wording, context, inference, and map placement; retrieve and return to sources; record any drift. This is reduced-prompt, not blind, while prior context remains available.

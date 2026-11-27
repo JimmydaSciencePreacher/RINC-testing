@@ -134,3 +134,20 @@
 - REGRESSION-007 score: 18/20; L2 in this active session; L4 not demonstrated.
 - No GUA-W architecture changes.
 - Selected REGRESSION-008 on the inheritance, the kingdom, and the new creation.
+
+
+## 2026-11-27 — REGRESSION-008 and inheritance/kingdom/new-creation route
+
+- Completed REGRESSION-008 from Revelation 21:7.
+- Distinguished land, kingdom, inheritance, “all things,” and new creation rather than treating them as synonyms.
+- Traced Abrahamic land and seed promises through Genesis, Hebrews 11, Romans 4, and Galatians 3.
+- Traced the Davidic kingdom through 2 Samuel 7, Psalm 89, Isaiah 9, and Luke 1.
+- Compared Daniel 7's Son-of-man dominion and the saints' reception of the kingdom.
+- Examined Jesus' inheritance and kingdom teaching in Matthew 5, 19, and 25.
+- Traced apostolic inheritance and kingdom statements in Romans, Galatians, Ephesians, Colossians, and 1 Corinthians.
+- Compared Isaiah 65–66, 2 Peter 3, and Revelation 20–22 on new creation.
+- Returned to Revelation 21–22 and preserved the giver/heir/recipient distinctions from REGRESSION-007.
+- REGRESSION-008 score: 18/20; L2 in this active session; L4 not demonstrated.
+- Open questions include historical land fulfillment, Romans 4:13's scope, and the relation between Hebrews 11's heavenly country and the Genesis land promise.
+- No GUA-W architecture changes.
+- Selected REGRESSION-009 on the promise, the land, and the question of fulfillment.

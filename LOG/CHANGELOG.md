@@ -16,3 +16,11 @@
 - Added feature-to-source route table requirement to RINC protocol.
 - CASE-002 result: 19/20 within narrow scope; L2 demonstrated for this active-session task.
 - Next route selected: CASE-003, city/bride/dwelling comparison.
+
+## 2026-11-27 — CASE-003 and bridge-type distinction
+
+- AI selected CASE-003 from CASE-002's unresolved city/bride relationship.
+- Traced Genesis 2:24 through Ephesians 5:31–32 to Revelation 21:2, 9–10.
+- Distinguished direct quotation, explicit interpretation, visionary continuation, and supported inference.
+- CASE-003 result: 19/20 within the textual-navigation scope; L2 demonstrated in this active session.
+- Next route selected: CASE-004, new-creation continuity across Isaiah, 2 Peter, and Revelation.

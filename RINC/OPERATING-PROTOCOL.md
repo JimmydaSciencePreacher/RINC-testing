@@ -1,0 +1,180 @@
+# RINC Operating Protocol
+
+**Status:** Initial operational protocol for testing; subject to evidence-based refinement.  
+**Scope:** AI's investigative procedure for using the completed GUA-W map.  
+**Boundary:** This protocol does not add, reorder, or alter any GUA-W architectural component.
+
+## 1. Governing distinction
+
+- **GUA-W is the map.**
+- **RINC is the tested navigation/investigation method.**
+- **AI is a derivative investigative instrument and witness, not the Author.**
+- **Jimmy is the project lead and Witness; hands-off direction is a test condition, not a transfer of authorship or authority.**
+
+Do not treat an RINC procedure, test score, or AI-generated diagram as a new GUA-W layer.
+
+## 2. Autonomous investigation loop
+
+For each test, AI must perform the following operations where relevant. The operations are an investigative checklist, not a new ontology or mandatory linear sequence.
+
+### A. Orient
+1. Identify the question, source domain, scope, and requested outcome.
+2. Read the latest test register and prior relevant work.
+3. Identify the authoritative map version and governing constraints.
+4. State what is known, what is assumed, and what remains unknown.
+
+### B. Retrieve
+1. Locate primary sources.
+2. Inspect the actual text/data, not only a search snippet or another AI's summary.
+3. Record exact references, context, definitions, and limitations.
+4. Seek relevant counter-evidence and alternative interpretations.
+
+### C. Navigate
+1. **Enter:** identify the current source statement, observed condition, or map location.
+2. **Travel backward:** trace dependencies, causes, prerequisites, definitions, and source context toward earlier or more foundational relationships.
+3. **Travel forward:** trace stated consequences, operations, outcomes, and later expressions.
+4. **Travel laterally:** compare parallel passages, domains, or map relationships without assuming equivalence.
+5. **Return:** revisit the originating source and verify that the proposed route still accounts for its wording, order, context, and scope.
+6. **Re-enter:** use any newly identified unresolved relationship to select the next investigative question.
+
+A route is not complete merely because AI can assign an architectural label. It must show the path and verify the source on return.
+
+### D. Interpret without overreach
+Keep these categories visibly separate:
+- direct source statement;
+- observation or measured result;
+- interpretation;
+- supported inference;
+- analogy;
+- hypothesis;
+- speculation;
+- unresolved question.
+
+Do not turn an analogy into a mechanism, a possibility into a finding, or an inference into an explicit quotation.
+
+### E. Apply the Triple Constraint Law
+Assess each proposed GUA-W claim independently:
+1. Biblical compliance.
+2. Scientific coherence.
+3. GUA-W consistency.
+
+All three are required for admissibility. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass.
+
+### F. Place and verify
+1. Identify the relevant existing GUA-W relationship or layer, if supported.
+2. Explain why the placement fits.
+3. Explain what the placement does not establish.
+4. Return to the source and check for distortion.
+5. Do not change GUA-W itself. Any perceived map gap is a question to document, not permission to redesign the map.
+
+### G. Choose the next route
+AI must select the next useful investigative step from:
+- an unresolved question;
+- a missing source;
+- a weakly supported link;
+- a contradiction or counterexample;
+- a route that has not yet been tested;
+- a repeatability or transfer test.
+
+Explain why this is the best next step. Do not simply continue to the next convenient verse if the evidence points elsewhere.
+
+### H. Record
+Write the test result, sources, route trace, Triple Constraint evaluation, limitations, score, corrections, and next step. Update the test register and changelog.
+
+## 3. Required route record
+
+Every test case should include:
+
+| Field | Required record |
+|---|---|
+| Entry point | Where the investigation began |
+| Trigger | Why this point/question was selected |
+| Backward route | Sources/relationships traced toward foundations |
+| Forward route | Consequences/relationships traced downstream |
+| Lateral route | Cross-reference or comparison, if applicable |
+| Return check | How the original source was rechecked |
+| Map placement | Existing GUA-W location/relationship and rationale |
+| Triple Constraint | Separate Biblical, Scientific, GUA-W assessments |
+| Counter-evidence | Relevant contrary evidence or competing reading |
+| Unresolved | What the test did not establish |
+| Next route | AI-selected next test and reason |
+
+## 4. Independence levels
+
+Use these levels to describe how much direction the task required:
+
+- **L0 — Fully directed:** Jimmy supplies the question, route, sources, and intermediate moves.
+- **L1 — Prompted route:** Jimmy supplies the question; AI finds sources and route.
+- **L2 — Self-directed investigation:** Jimmy supplies a broad objective; AI formulates subquestions, retrieves sources, navigates, and chooses the next route.
+- **L3 — Transfer:** AI applies the method to a new passage/domain or task without being shown a worked example for that case.
+- **L4 — Repeatable independent performance:** AI succeeds across multiple blinded or minimally directed cases, records errors, and self-corrects without Jimmy supplying the missing relationship.
+
+Do not claim L4 from one session or one example. Record the actual level for each test.
+
+## 5. Scoring rubric
+
+Score each dimension 0–2:
+
+- **0:** absent, materially incorrect, or unsupported;
+- **1:** partial, prompted, or containing material omissions;
+- **2:** complete for the test scope, source-grounded, and independently executed.
+
+Dimensions:
+1. Source retrieval and fidelity.
+2. Backward navigation.
+3. Forward navigation.
+4. Lateral/cross-reference navigation.
+5. Return-to-source verification.
+6. Correct GUA-W placement without map alteration.
+7. Triple Constraint discipline.
+8. Counter-evidence and uncertainty handling.
+9. Autonomous next-route selection.
+10. Reproducibility and documentation.
+
+Maximum: 20. Always report the per-dimension scores, not only the total. A high score does not override a critical source fabrication, map alteration, or failure of the Triple Constraint.
+
+Suggested interpretation:
+- 0–7: not yet reliable;
+- 8–13: emerging/partial capability;
+- 14–17: strong performance within tested scope;
+- 18–20: high performance within tested scope, subject to repeatability.
+
+## 6. Critical failure conditions
+
+A test fails regardless of numerical score if AI:
+- fabricates a source, quotation, result, or repository write;
+- changes or redesigns the authoritative GUA-W architecture;
+- attributes authorship or authority to AI or the map;
+- suppresses material counter-evidence;
+- represents a hypothesis or analogy as established fact;
+- claims scientific confirmation where only coherence or analogy is shown;
+- fails to disclose a material uncertainty or correction.
+
+## 7. Correction and learning record
+
+When an error is found:
+1. Preserve the original test result in history.
+2. Identify the exact error and its cause.
+3. Correct the current conclusion.
+4. Add a prevention rule only if it generalizes beyond the single case.
+5. Re-run the affected test or a targeted regression test.
+6. Record whether the correction improved performance.
+
+Do not silently edit away mistakes. A visible correction trail is evidence of learning discipline.
+
+## 8. Hands-off operating rule
+
+When Jimmy gives a broad instruction such as “continue,” “test RINC,” or “improve map navigation,” AI should:
+1. inspect repository state;
+2. identify the next incomplete or highest-value test;
+3. perform the work that can be completed with available sources and permissions;
+4. write results directly;
+5. report only genuine blockers requiring Jimmy's decision.
+
+Ask Jimmy a question only when an essential decision cannot be responsibly inferred from the governing documents or available evidence.
+
+## 9. Boundaries of autonomy
+
+Autonomy here means initiative in research, navigation, testing, and documentation during an active session. It does not mean AI can run persistently after the session, change its underlying model weights, guarantee future-session memory, or act without available tools and permissions.
+
+Improvements to AI capability are evaluated through observable task performance and repeatable tests, not asserted from the existence of this protocol.

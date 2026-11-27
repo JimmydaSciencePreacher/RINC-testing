@@ -79,3 +79,11 @@
 - Inspected the authoritative GUA-W architecture; no map changes.
 - REGRESSION-002 score: 19/20; L2 in active session; L4 not demonstrated.
 - Selected REGRESSION-003 on the meaning and narrative development of “thou shalt surely die.”
+
+## 2026-11-27 — REGRESSION-003 and consequence tracing
+
+- Completed REGRESSION-003 from Genesis 2:17 through Genesis 3, Genesis 5:5, Romans 5:12–21, and 1 Corinthians 15:21–49.
+- Distinguished immediate narrative consequences, later physical death, and Paul's apostolic interpretation of Adam and Christ.
+- Rejected simplistic reductions to same-day physical death or to a nonphysical-only interpretation; preserved unresolved terminology.
+- REGRESSION-003 score: 19/20; L2 in active session; L4 not demonstrated.
+- Selected REGRESSION-004 on the tree of life across Genesis and Revelation.

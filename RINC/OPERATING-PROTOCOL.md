@@ -60,7 +60,18 @@ Keep these categories visibly separate:
 
 Do not turn an analogy into a mechanism, a possibility into a finding, or an inference into an explicit quotation.
 
-### F. Apply the Triple Constraint Law
+### F. Relation Separation Audit
+
+When an investigation involves multiple entities and stages:
+1. List each entity separately.
+2. List each proposed relation separately (e.g. transport, resemblance, dependence, origin, location, causation).
+3. Identify the source supporting each relation.
+4. Record the evidence level for each relation.
+5. Do not transfer evidence from one relation to another.
+6. Preserve the distinction between genus-level and species-level identification.
+7. Recheck the full route after separating the relations.
+
+### G. Apply the Triple Constraint Law
 Assess each proposed GUA-W claim independently:
 1. Biblical compliance.
 2. Scientific coherence.
@@ -68,14 +79,14 @@ Assess each proposed GUA-W claim independently:
 
 All three are required for admissibility. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass.
 
-### G. Place and verify
+### H. Place and verify
 1. Identify the relevant existing GUA-W relationship or layer, if supported.
 2. Explain why the placement fits.
 3. Explain what the placement does not establish.
 4. Return to the source and check for distortion.
 5. Do not change GUA-W itself. Any perceived map gap is a question to document, not permission to redesign the map.
 
-### H. Choose the next route
+### I. Choose the next route
 AI must select the next useful investigative step from:
 - an unresolved question;
 - a missing source;
@@ -86,7 +97,7 @@ AI must select the next useful investigative step from:
 
 Explain why this is the best next step. Do not simply continue to the next convenient verse if the evidence points elsewhere.
 
-### I. Record
+### J. Record
 Write the test result, sources, route trace, Triple Constraint evaluation, limitations, score, corrections, and next step. Update the test register and changelog.
 
 ## 3. Required route record

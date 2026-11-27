@@ -17,7 +17,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-003 | “Thou shalt surely die”: Genesis 2–5, Romans 5, 1 Corinthians 15 | L2 | Completed — reduced-prompt, context-aware | 19/20; separated immediate consequences, later physical death, and apostolic interpretation; L4 not demonstrated |
 | REGRESSION-004 | Tree of Life: Garden, promise, and final vision | L2 | Completed — reduced-prompt, context-aware | 18/20; added Rev 2:7 and 22:14; separated presence, permission, restriction, promise, and right; L4 not demonstrated |
 | REGRESSION-005 | Seven promises to the overcomer and Revelation 21:7 | L2 | Completed — reduced-prompt, context-aware | 19/20; preserved distinct promise content and connected repeated formula to final inheritance; L4 not demonstrated |
-| REGRESSION-006 | “I will be his God, and he shall be my son” | L2 target | Planned | Trace covenant wording across Scripture; distinguish direct quotation, echo, covenant peoplehood, individual sonship, and Christ's unique sonship |
+| REGRESSION-006 | “I will be his God, and he shall be my son” | L2 | Completed — reduced-prompt, context-aware | 18/20; traced Abrahamic/Mosaic covenant peoplehood, Davidic royal sonship, Christ's unique sonship, and adoption through Christ; speaker identity in Rev 21:5–7 retained as unresolved; L4 not demonstrated |
 
 ## Test result vocabulary
 
@@ -29,4 +29,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-006 from Revelation 21:7. Trace the covenant formula through relevant Genesis, Exodus, prophetic, and New Testament passages. Classify exact wording, quotation, verbal echo, and thematic parallel; preserve each passage's covenant context and distinguish Christ's unique sonship from the promised sonship of the overcomer.
+Run REGRESSION-007: “The Heir, the Inheritance, and the Giver.” Trace inheritance from the Abrahamic promise and Davidic kingdom through Hebrews 1:2 and Romans 8:17 to Revelation 21:7 and 21–22. Distinguish the one who owns and grants the inheritance, the Son through whom it is granted, and those who receive it. Preserve unresolved questions and do not treat the recipients as the Source.

@@ -32,6 +32,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-016 | The covenant voice and the received heir: speaker attribution, unique Sonship, adoption, and inheritance | L2 | Source route documented — reduced-prompt rerun pending | Traced Revelation 21:5–7 backward through Abrahamic/Davidic covenant sources and forward through John 1, Galatians 3–4, Romans 8, and Hebrews 1–2; preserved the throne-seated speaker wording and unique Son/adopted heirs distinction; no score until rerun; L3/L4 not established |
 | REGRESSION-017 | Blind reconstruction protocol for REGRESSION-016 | Not yet tested | Prompt/evaluator/evidence record prepared — isolated run required | 017A is model-facing; 017B is sealed evaluator guide; 017C is blank evidence capture. No blind execution, score, or independence claim yet |
 | REGRESSION-018 | Source, retrieval, derivation, and witness: claim-level provenance audit | Not yet tested | Test package prepared — execution pending | Defines claim-level SRC-Q, SRC-P, RET, MEM, DER, SYN, ANA, HYP, and UNR labels; separates auditable evidence provenance from inaccessible hidden model internals; 018A prompt, 018B evaluator, and 018C run record created; no score or capability claim |
+| REGRESSION-019 | Provenance transfer under a changed subject | Not yet tested | Test package prepared — execution pending | Uses a controlled fictional ecological-monitoring packet to test extraction, denominator choice, unknown-status preservation, secondary-summary overstatement, dependent citation chains, and transfer to a shipment-log example; 019A prompt, 019B sealed evaluator, and 019C run record created; no score or capability claim |
 
 ## Test result vocabulary
 
@@ -43,4 +44,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-REGRESSION-017 remains pending an isolated run. The next active design is REGRESSION-018: execute 018A with an accessible primary source, freeze the first response in 018C, then open 018B to score and conduct the correction/transfer pass. Do not claim blindness if prior context or memory was available.
+REGRESSION-017, -018, and -019 are all prepared but not executed in controlled isolated runs. REGRESSION-019 is the next ready-to-run transfer test: give only 019A to a fresh session, freeze the first response in 019C, then open 019B to score and conduct the correction/transfer pass. Do not claim blindness if prior context or memory was available.

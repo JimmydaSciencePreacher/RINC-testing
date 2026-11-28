@@ -82,6 +82,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-014-RIVER-WATER-OF-LIFE-THRONE.md` — Eden's river, Ezekiel's temple water, Zechariah's living waters, the Spirit interpretation in John, and Revelation's river from God's and the Lamb's throne.
 - `TESTS/REGRESSION/REGRESSION-015-THRONE-LAMB-SPIRIT-GIVING-RECEPTION.md` — the Father's giving/sending, the Son's mission and outpouring, the Spirit's work, and believers' reception, adoption, and witness.
 - `TESTS/REGRESSION/REGRESSION-016-COVENANT-VOICE-RECEIVED-HEIR.md` — Revelation 21:5–7 speaker attribution; Abrahamic/Davidic covenant sources; unique Sonship, adoption, and received inheritance.
+- `TESTS/REGRESSION/REGRESSION-017-BLIND-RECONSTRUCTION-PROTOCOL.md` — controlled source-only and map-assisted reruns to test whether AI can rediscover REGRESSION-016 without prior conclusions.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

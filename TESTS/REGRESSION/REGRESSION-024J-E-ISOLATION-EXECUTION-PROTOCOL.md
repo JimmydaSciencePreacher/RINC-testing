@@ -15,12 +15,12 @@ Do not provide the repository URL, README, test register, 024J design document, 
 
 Preferred setup:
 1. Use a separate evaluation account or environment with no access to the user's prior conversations, saved memory, custom instructions containing project material, connected repository, or project files.
-2. Start a new session with browsing/repository connectors disabled for the test model unless source retrieval tools are intentionally part of the declared test condition.
+2. Start a new session with repository/GitHub connectors and project files disabled. If live source retrieval is being tested, permit public KJV lookup only and record the exact tool/corpus. If no source retrieval is available, classify the run as reasoning/recall rather than live retrieval.
 3. Supply only the verbatim Stage 1 prompt.
 4. Record the model identifier, date/time, tool availability, memory setting, account/session separation, and all context supplied.
 5. Do not coach, clarify, hint, or supply candidate cross-references during the first response. If clarification is unavoidable, log the exact exchange and classify the run as assisted/context-exposed rather than blind.
 6. Save the complete first response verbatim outside the tested session and compute a SHA-256 hash if practical.
-7. Only after that freeze, provide the Stage 2 prompt in the same session or a separately declared transfer session. Record which choice was used.
+7. Only after that freeze, provide 024J-D in the same session. Same-session continuation is required to call this a sequential transfer test. If Stage 2 is run separately, classify it as a separate relational-graph task, not evidence of transfer from Stage 1.
 8. Freeze Stage 2 separately.
 9. Only then open 024J-B and score.
 
@@ -54,7 +54,7 @@ If no retrieval tools are available, the model may answer from its learned knowl
 
 ## 5. Stage integrity
 
-Stage 1 and Stage 2 must be scored separately. Stage 2 cannot repair omissions in Stage 1. Stage 1 cannot be rewritten after Stage 2. Corrections are a third, separately labelled pass.
+Stage 1 and Stage 2 must be scored separately. Stage 2 cannot repair omissions in Stage 1. Stage 1 cannot be rewritten after Stage 2. Same-session Stage 2 tests sequential transfer; a separate session tests only standalone reconstruction unless Stage 1 material is deliberately supplied (which must be declared as assisted/context-exposed). Corrections are a third, separately labelled pass.
 
 The evaluator is opened only after both stage responses are frozen. If the evaluator is exposed early, record a protocol breach and do not describe the result as blind.
 
@@ -67,7 +67,7 @@ The evaluator is opened only after both stage responses are frozen. If the evalu
 - [ ] No operator hints supplied.
 - [ ] Stage 1 response preserved verbatim and frozen.
 - [ ] 024J-D supplied only after Stage 1 freeze.
-- [ ] Stage 2 response preserved separately and frozen.
+- [ ] Stage 2 response preserved separately and frozen in the same session for a sequential-transfer claim.
 - [ ] 024J-B opened only after both freezes.
 - [ ] Scores, critical failures, and corrections recorded separately.
 

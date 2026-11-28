@@ -1,6 +1,6 @@
 # REGRESSION-017 — Blind Reconstruction Protocol: Can AI Rediscover the Covenant Relations?
 
-**Status:** Test protocol prepared; blind execution not yet performed  
+**Status:** Test protocol and separate prompt/evaluator files prepared; blind execution not yet performed  
 **Opened:** 2026-11-27  
 **Independence target:** L3 test design; L4 only if repeated successfully across isolated runs  
 **Test type:** Reduced-prompt / context-isolation / repeatability  
@@ -37,7 +37,7 @@ A valid execution should use a fresh conversation or an independent model sessio
 - REGRESSION-015's Father/Son/Spirit relation audit;
 - the previous assistant's proposed source list or conclusions.
 
-The tester should provide only the entry instruction above and the KJV Bible as the allowed source corpus. If the model can inspect the GUA-W map, record that as a separate condition; do not mix map-assisted navigation with source-only rediscovery.
+The tester should provide only [REGRESSION-017A-BLIND-TEST-PROMPT.md](REGRESSION-017A-BLIND-TEST-PROMPT.md) and the KJV Bible as the allowed source corpus. Keep [REGRESSION-017B-EVALUATOR-RECORD.md](REGRESSION-017B-EVALUATOR-RECORD.md) sealed until the first response is frozen. If the model can inspect the GUA-W map, record that as a separate condition; do not mix map-assisted navigation with source-only rediscovery.
 
 ### Pass A — source-only rediscovery
 
@@ -147,7 +147,14 @@ This is a comparison checklist, not a requirement that every run retrieve every 
 
 REGRESSION-017 tests whether those relationships can be rediscovered under controlled conditions. It is not another theological expansion and does not add to or alter GUA-W.
 
-## 9. Current result and next action
+## 9. Split execution files
+
+- **017A — Blind Test Prompt:** model-facing instruction only; do not expose the evaluator anchors.
+- **017B — Evaluator Record:** human/evaluator-facing scoring guide; open only after preserving the first response.
+
+The original protocol is the procedural overview. The split files govern actual execution and protect the blind condition.
+
+## 10. Current result and next action
 
 **Result:** Not tested — context contamination prevents a valid blind run in the present session.
 

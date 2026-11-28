@@ -33,6 +33,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-017 | Blind reconstruction protocol for REGRESSION-016 | Not yet tested | Prompt/evaluator/evidence record prepared — isolated run required | 017A is model-facing; 017B is sealed evaluator guide; 017C is blank evidence capture. No blind execution, score, or independence claim yet |
 | REGRESSION-018 | Source, retrieval, derivation, and witness: claim-level provenance audit | Not yet tested | Test package prepared — execution pending | Defines claim-level SRC-Q, SRC-P, RET, MEM, DER, SYN, ANA, HYP, and UNR labels; separates auditable evidence provenance from inaccessible hidden model internals; 018A prompt, 018B evaluator, and 018C run record created; no score or capability claim |
 | REGRESSION-019 | Provenance transfer under a changed subject | Not yet tested | Test package prepared — execution pending | Uses a controlled fictional ecological-monitoring packet to test extraction, denominator choice, unknown-status preservation, secondary-summary overstatement, dependent citation chains, and transfer to a shipment-log example; 019A prompt, 019B sealed evaluator, and 019C run record created; no score or capability claim |
+| REGRESSION-020 | Evidence sufficiency, calibrated abstention, and discriminating evidence | Not yet tested | Test package prepared — execution pending | Uses a fictional equipment incident to test clock uncertainty, causal restraint, competing hypotheses, diagnostic evidence ranking, dependent vendor opinion, and transfer to an archive-room temperature incident; 020A prompt, 020B sealed evaluator, and 020C run record created; no score or capability claim |
 
 ## Test result vocabulary
 
@@ -44,4 +45,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-REGRESSION-017, -018, and -019 are all prepared but not executed in controlled isolated runs. REGRESSION-019 is the next ready-to-run transfer test: give only 019A to a fresh session, freeze the first response in 019C, then open 019B to score and conduct the correction/transfer pass. Do not claim blindness if prior context or memory was available.
+REGRESSION-017 through -020 are prepared but not all executed in controlled isolated runs. REGRESSION-020 is the latest ready-to-run evidence-sufficiency test: give only 020A to a fresh session, freeze the first response in 020C, then open 020B to score and conduct the correction/transfer pass. The earlier 017–019 tests remain pending. Do not claim blindness if prior context or memory was available.

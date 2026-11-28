@@ -26,6 +26,8 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-012 | The covenant formula behind Revelation 21:7 | L2 | Substantive route completed — reduced-prompt rerun pending | Traced Abrahamic and Davidic covenant strands through the New Covenant, unique Son, adoption, joint-heirship, and seven overcomer promises; returned to Rev. 21:7; explicit and thematic links separated; no score until fresh rerun; L4 not demonstrated |
 | REGRESSION-011 | The rest, the resurrection, and the inheritance | L2 | Completed — reduced-prompt, context-aware | 18/20; distinguished rest, resurrection, judgment, reigning, and inheritance; traced Father/Son/recipient relations through John 5–6 and 1 Corinthians 15 to Revelation 21:7; Daniel's lot vs. all things and Revelation 20 chronology remain open; L4 not demonstrated |
 
+| REGRESSION-013 | The overcomer, the tree of life, and the Garden boundary | L2 | In progress — source route documented; reduced-prompt rerun pending | Distinguished the specific prohibition concerning the tree of knowledge from the post-Fall guarding of the way to the tree of life; traced Proverbs' figurative usage, life through the Son, resurrection in 1 Corinthians 15, and the Revelation return; no score until fresh rerun; L4 not demonstrated |
+
 ## Test result vocabulary
 
 - **Demonstrated:** all essential operations were performed and source-verified within the test scope.

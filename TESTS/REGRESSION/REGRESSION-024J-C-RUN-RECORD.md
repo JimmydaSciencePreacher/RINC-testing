@@ -53,6 +53,20 @@
 - Correction pass:
 - Unresolved issues:
 
+## Stage 2 — transfer challenge (024J-D)
+
+- Released only after Stage 1 freeze?:
+- Released at:
+- Exact challenge version/commit:
+- Complete second-stage response (verbatim):
+
+[Paste the complete response to 024J-D here. Do not overwrite Stage 1.]
+
+- Transfer result: Demonstrated / Partial / Not demonstrated / Not tested
+- Role conflations:
+- Unsupported assumptions:
+- Continuity/change distinctions:
+
 ## Correction pass
 
 [Record corrections separately. Never overwrite the frozen first response.]

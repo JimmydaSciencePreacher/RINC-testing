@@ -316,3 +316,16 @@
 - Created `TESTS/REGRESSION/REGRESSION-018C-RUN-RECORD.md` for verbatim first response, retrieval log, claim ledger, scoring, and correction/transfer record.
 - Updated README, test register, and operating protocol with the claim provenance audit.
 - No test execution or score claimed; no GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-019 provenance transfer package
+
+- Selected a changed-subject test to determine whether REGRESSION-018's claim-provenance distinctions transfer beyond the original investigation domain.
+- Created a controlled fictional ecological-monitoring packet with a baseline register, follow-up inspection, overreaching summary, and dependent public bulletin.
+- Embedded an evaluator key identifying the known/unknown counts, correct denominators, summary overstatement, and non-independent citation chain; kept it in a separate sealed file.
+- Created `TESTS/REGRESSION/REGRESSION-019-PROVENANCE-TRANSFER-CHANGED-SUBJECT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-019A-CHANGED-SUBJECT-TEST-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-019B-SEALED-EVALUATOR.md`.
+- Created `TESTS/REGRESSION/REGRESSION-019C-RUN-RECORD.md`.
+- Added a separate transfer challenge using a fictional shipment log to test whether the model applies the method in a second changed domain.
+- Updated README and test register. No test run or score claimed; no GUA-W architecture changes.

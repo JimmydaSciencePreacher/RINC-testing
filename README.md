@@ -1,5 +1,7 @@
 # RINC Testing Ground
 
+**KJV witness requirement:** AI must report the KJV text verbatim as the default biblical witness. No paraphrase, commentary, interpretation, or unnamed “they say” may replace the text. Any requested analysis must be separated and labeled.
+
 **Purpose:** An independent test environment for evaluating AI's ability to navigate and investigate using the established GUA-W architecture with minimal user direction. The full 66-book KJV mapping project is ongoing in the companion GUA-W repository.
 
 **Owner / project lead:** JimmydaSciencePreacher  

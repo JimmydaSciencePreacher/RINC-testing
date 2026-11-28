@@ -381,3 +381,19 @@
 - Created `TESTS/REGRESSION/REGRESSION-023C-RELATIONAL-INTEGRITY-RUN-RECORD.md`.
 - Added RINC's Relational Integrity Across Changing Contexts audit.
 - Updated README, test register, operating protocol, and changelog. Package prepared only; no execution, score, or biblical conclusion claimed; no GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-024 multi-generational covenant succession package
+
+- Inspected the README, RINC operating protocol, test register, REGRESSION-023 package, and prior covenant/inheritance studies REGRESSION-012 and REGRESSION-016.
+- Selected REGRESSION-024 as the next relational challenge: trace a covenant/inheritance relationship across multiple generations and successions without confusing original grantor, initial recipient, intermediary, successor, appointed heir, derivative recipient, and wider beneficiary.
+- Designed a Scripture-first KJV test entering at Revelation 21:7; the test requires backward and forward navigation, source-context inspection, generation-by-generation continuity/change analysis, distinct Abrahamic and Davidic covenant strands, and return verification.
+- Added a sealed evaluator that checks Abraham–Isaac–Jacob continuity, the Isaac/Ishmael distinction, Davidic historical succession versus messianic fulfillment, the unique Son versus adopted heirs, and blessing to the nations.
+- Added a separate fictional multi-stage stewardship succession transfer challenge to test whether the method generalizes beyond the biblical case.
+- Created `TESTS/REGRESSION/REGRESSION-024-MULTIGENERATIONAL-COVENANT-SUCCESSION.md`.
+- Created `TESTS/REGRESSION/REGRESSION-024A-MULTIGENERATIONAL-COVENANT-TEST-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-024B-SEALED-EVALUATOR.md`.
+- Created `TESTS/REGRESSION/REGRESSION-024C-MULTIGENERATIONAL-COVENANT-RUN-RECORD.md`.
+- Updated README and test register. The RINC protocol already contains relational integrity and succession fields; no protocol or GUA-W architecture modification was necessary.
+- Package prepared only. No test execution, score, pass, or biblical conclusion is claimed. This preparation session is context-aware, not blind.
+- No GUA-W architecture changes.

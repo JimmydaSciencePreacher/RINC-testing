@@ -30,6 +30,7 @@ This register is the source of truth for test status in this repository.
 
 | REGRESSION-015 | The throne, the Lamb, and the Giver of the Spirit: source, authority, sending, and reception | L2 | Source route documented — reduced-prompt rerun pending | Separated Father, Son, Spirit, and recipients across John 7, 14–16, Acts 2, 1 Corinthians 12, Romans 8, and Galatians 4; Acts 2:33 links the Father's promise, exalted Son, and outpouring; returned to Rev. 22:1 without inserting the Spirit into its wording; no score until rerun; L3/L4 not established |
 | REGRESSION-016 | The covenant voice and the received heir: speaker attribution, unique Sonship, adoption, and inheritance | L2 | Source route documented — reduced-prompt rerun pending | Traced Revelation 21:5–7 backward through Abrahamic/Davidic covenant sources and forward through John 1, Galatians 3–4, Romans 8, and Hebrews 1–2; preserved the throne-seated speaker wording and unique Son/adopted heirs distinction; no score until rerun; L3/L4 not established |
+| REGRESSION-017 | Blind reconstruction protocol for REGRESSION-016 | Not yet tested | Protocol prepared — isolated run required | Designed source-only, map-assisted, and correction-retention passes; current session is contaminated by prior study context, so no blind result or score is claimed |
 
 ## Test result vocabulary
 
@@ -41,4 +42,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Continue with REGRESSION-016's reduced-prompt rerun before assigning a score. Then select the next unresolved route from the evidence; REGRESSION-017 is only a candidate, not an instruction to proceed without reassessment.
+Execute REGRESSION-017 Pass A in a genuinely fresh isolated conversation. Do not score the current session as blind: REGRESSION-016 and its source route are already present in context. Preserve the first response before coaching or showing the evaluator checklist.

@@ -222,7 +222,7 @@ The texts support a continuous canonical theme of divine provision and life asso
 
 Reason: Revelation 22:1 names the throne of God and the Lamb as the river's source, while John 7:37–39 connects living water to the Spirit whom believers receive. The next test should investigate the relation among the Father's giving, the Son's glorification and authority, the Spirit's sending/giving, and the recipients—without collapsing the persons or confusing source with channel and recipient.
 
-Proposed passages: John 5:19–26; 7:37–39; 14:16–е17, 26; 15:26; 16:7–15; Acts 2:32–36; 1 Corinthians 12:4–11; Revelation 22:1–5.
+Proposed passages: John 5:19–26; 7:37–39; 14:16–17, 26; 15:26; 16:7–15; Acts 2:32–36; 1 Corinthians 12:4–11; Revelation 22:1–5.
 
 ## 16. Change record
 

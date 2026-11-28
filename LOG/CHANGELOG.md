@@ -355,3 +355,16 @@
 - Created `TESTS/REGRESSION/REGRESSION-021B-SEALED-EVALUATOR.md` with an unrelated compressor-maintenance transfer challenge.
 - Created `TESTS/REGRESSION/REGRESSION-021C-STAGED-RUN-RECORD.md`.
 - Updated README, test register, and RINC operating protocol. Package prepared; no run or score claimed; no GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-022 context-dependent truth and apparent contradiction
+
+- Designed a fictional cooling-loop evidence packet to distinguish context-compatible differences from genuine same-context conflicts and non-comparable operational definitions.
+- Added explicit context-vector checks for entity, property, location, time, state, method, uncertainty, units, definition, and provenance.
+- Included distinct inlet/outlet/return measurements, a same-context conflicting return-line export, a later inlet reading after a load change, a lossy management summary, and two differently defined capacity measures.
+- Created `TESTS/REGRESSION/REGRESSION-022-CONTEXT-DEPENDENT-TRUTH-APPARENT-CONTRADICTION.md`.
+- Created `TESTS/REGRESSION/REGRESSION-022A-CONTEXT-ALIGNMENT-TEST-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-022B-SEALED-EVALUATOR.md`, including a logistics inventory transfer challenge.
+- Created `TESTS/REGRESSION/REGRESSION-022C-CONTEXT-ALIGNMENT-RUN-RECORD.md`.
+- Added RINC's Context Alignment and Apparent Contradiction Audit.
+- Updated README, test register, operating protocol, and changelog. Package prepared only; no execution or score claimed; no GUA-W architecture changes.

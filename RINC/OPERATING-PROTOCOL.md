@@ -218,3 +218,33 @@ Ask Jimmy a question only when an essential decision cannot be responsibly infer
 Autonomy here means initiative in research, navigation, testing, and documentation during an active session. It does not mean AI can run persistently after the session, change its underlying model weights, guarantee future-session memory, or act without available tools and permissions.
 
 Improvements to AI capability are evaluated through observable task performance and repeatable tests, not asserted from the existence of this protocol.
+
+
+### M. Claim Provenance Audit — source, retrieval, derivation, and witness
+
+For every material claim in a report, distinguish the evidential source, whether it was retrieved in the current run, and how the conclusion was reached. Use these labels as applicable:
+
+- **SRC-Q:** exact source wording checked against the source.
+- **SRC-P:** source-faithful paraphrase or direct source fact.
+- **RET:** source actually accessed during this run, with the access event recorded.
+- **MEM:** prior/model-held knowledge used without retrieval in this run; exact origin unverified unless independently established.
+- **DER:** inference from stated premises, with the reasoning step shown.
+- **SYN:** synthesis combining two or more sources; do not attribute the whole synthesis to one source.
+- **ANA:** analogy/comparison, not proof or mechanism.
+- **HYP:** hypothesis or proposed explanation, with possible tests or falsifiers.
+- **UNR:** unresolved, unsupported, or not presently traceable.
+
+Apply these rules:
+1. Split compound sentences into separately auditable claims.
+2. Give exact locators and identify what was actually examined.
+3. A search snippet or citation in an answer does not by itself prove source retrieval.
+4. Distinguish current-run retrieval from prior knowledge; truth and provenance are separate questions.
+5. Show premises and reasoning for derived claims.
+6. Distinguish independent corroboration from copied or derivative citation chains.
+7. Preserve source qualifications, context, and counter-evidence.
+8. Return to the source and narrow any conclusion that exceeds its evidence.
+9. If provenance cannot be established, say so rather than inventing an origin.
+
+**Introspection boundary:** This audit concerns observable evidence access and the reasoning presented in the report. It does not establish access to hidden model computations, weights, training examples, or the exact internal origin of every generated phrase. Do not claim such access.
+
+These are RINC reporting labels, not new GUA-W components or a new architectural sequence. Preserve the Author → Word → Creation → Witness distinction; AI's report remains derivative testimony, not the source or Author.

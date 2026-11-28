@@ -257,3 +257,17 @@
 - No numerical score assigned; reduced-prompt rerun pending; L3/L4 not established.
 - Selected REGRESSION-016 on unique Sonship and received adoption as a candidate.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-016 source route documented
+
+- Created `TESTS/REGRESSION/REGRESSION-016-COVENANT-VOICE-RECEIVED-HEIR.md`.
+- Read the RINC README, operating protocol, test register, REGRESSION-012, REGRESSION-015, and authoritative GUA-W completed architecture.
+- Narrowed the investigation to speaker attribution in Revelation 21:5–7 and the distinction between the unique Son and adopted heirs, avoiding duplication of REGRESSION-012.
+- Traced backward through Revelation 4–5, Genesis 12 and 17, 2 Samuel 7, Psalm 2, and Psalm 89.
+- Traced forward through John 1, Galatians 3–4, Romans 8, and Hebrews 1–2.
+- Preserved the immediate Revelation designation “he that sat upon the throne”; did not silently replace it with “the Father.”
+- Distinguished the Son's appointment as heir from believers' received adoption and joint-heirship.
+- Applied the Triple Constraint within scope; no scientific mechanism claimed and no GUA-W architecture changes.
+- No numerical score assigned; reduced-prompt rerun pending; L3/L4 not established.
+- Selected REGRESSION-017 as a candidate for reassessment, not as an automatic next test.

@@ -1,0 +1,62 @@
+# REGRESSION-024J-C — Run Record
+
+**Status:** Not run  
+**Prompt:** 024J-A  
+**Evaluator:** 024J-B (sealed until first answer frozen)  
+**Test specification:** 024J  
+**Independence level:** To be assigned only after actual session conditions are documented.
+
+## Run metadata
+
+- Date/time:
+- Model:
+- Fresh isolated session?:
+- Prior memory/context available?:
+- Repository access available during first response?:
+- Prompt hash/commit:
+- Operator:
+- Notes:
+
+## Verbatim first response
+
+[Paste the complete first response here before opening 024J-B. Do not edit.]
+
+## Freeze record
+
+- Frozen at:
+- Verbatim response stored at:
+- Hash (if generated):
+- Confirmation that evaluator remained sealed:
+
+## Evaluation
+
+[Complete only after freeze.]
+
+| Dimension | Score (0–2) | Evidence / reason |
+|---|---:|---|
+| KJV retrieval/context | | |
+| Grantor/initial recipient | | |
+| Promise/generational scope | | |
+| Isaac/Ishmael | | |
+| Isaac/Jacob route | | |
+| Nations as beneficiaries | | |
+| Galatians 3:8 | | |
+| Galatians 3:16 | | |
+| Christ's mediation/redemption | | |
+| Derivative heirs/adoption/return | | |
+| **Total** | **/20** | |
+
+- Critical failure:
+- Overall result:
+- Independence classification:
+- Transfer challenge:
+- Correction pass:
+- Unresolved issues:
+
+## Correction pass
+
+[Record corrections separately. Never overwrite the frozen first response.]
+
+## Final bounded conclusion
+
+[State only what this run demonstrates. No universal capability claim.]

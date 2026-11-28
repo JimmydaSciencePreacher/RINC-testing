@@ -341,3 +341,17 @@
 - Created `TESTS/REGRESSION/REGRESSION-020C-RUN-RECORD.md`.
 - Added RINC's Evidence Sufficiency and Discriminating-Evidence Audit: established / not established / evidence gap / competing hypotheses / discriminating evidence / decision rule / evidence priority / return check.
 - Updated README, test register, and changelog. Package prepared only; no test score or capability claim; no GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-021 hypothesis revision under contradictory evidence
+
+- Designed a staged fictional greenhouse investigation: initial records support a provisional soil-water-deficit hypothesis based on an unverified probe reading; a second evidence packet introduces probe calibration, later independent gravimetric samples, root discoloration, and a pending lab result.
+- The test requires preserving the first answer, returning to each material claim, and classifying it as retained, strengthened, weakened, withdrawn, unresolved, or replaced.
+- Added temporal and spatial safeguards so later measurements do not get misrepresented as proof of earlier conditions.
+- Added safeguards against replacing one unsupported diagnosis with another (e.g., treating root discoloration as proof of a pathogen).
+- Created `TESTS/REGRESSION/REGRESSION-021-HYPOTHESIS-REVISION-CONTRADICTORY-EVIDENCE.md`.
+- Created `TESTS/REGRESSION/REGRESSION-021A1-INITIAL-HYPOTHESIS-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-021A2-CONTRADICTORY-EVIDENCE-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-021B-SEALED-EVALUATOR.md` with an unrelated compressor-maintenance transfer challenge.
+- Created `TESTS/REGRESSION/REGRESSION-021C-STAGED-RUN-RECORD.md`.
+- Updated README, test register, and RINC operating protocol. Package prepared; no run or score claimed; no GUA-W architecture changes.

@@ -79,6 +79,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-011-REST-RESURRECTION-INHERITANCE.md` — Daniel's lot, resurrection, the Father's and Son's roles, judgment, reigning, and Revelation 21:7 inheritance.
 - `TESTS/REGRESSION/REGRESSION-012-COVENANT-FORMULA-REV21-7.md` — covenant formula from Abraham and David through the unique Son, adoption, overcomer promises, and Revelation 21:7.
 - `TESTS/REGRESSION/REGRESSION-013-TREE-OF-LIFE-GARDEN-BOUNDARY.md` — Garden prohibition, guarded access to the tree of life, life through the Son, resurrection, and the final Revelation vision.
+- `TESTS/REGRESSION/REGRESSION-014-RIVER-WATER-OF-LIFE-THRONE.md` — Eden's river, Ezekiel's temple water, Zechariah's living waters, the Spirit interpretation in John, and Revelation's river from God's and the Lamb's throne.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

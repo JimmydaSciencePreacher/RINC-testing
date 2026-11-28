@@ -244,3 +244,16 @@
 - Selected REGRESSION-015 on the throne, the Lamb, and the giver of the Spirit as a candidate only.
 - Numerical score deferred pending a fresh reduced-prompt rerun; L4 not demonstrated.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-015 source route documented
+
+- Created `TESTS/REGRESSION/REGRESSION-015-THRONE-LAMB-SPIRIT-GIVING-RECEPTION.md`.
+- Read the RINC operating protocol, authoritative completed GUA-W architecture, and AI research/study-format guides.
+- Examined John 7:37–39; 14:16–26; 15:18–27; 16:1–15; Acts 2:22–36; 1 Corinthians 12:1–13; Romans 8:9–17; Galatians 4:1–7, including immediate context.
+- Applied relation separation to Father, Son, Spirit, and recipients; distinguished giving, sending, proceeding, receiving, indwelling, testimony, and inheritance.
+- Identified Acts 2:33 as an explicit connection between the Father's promise, the exalted Son, and the outpouring of the Holy Ghost.
+- Returned to Revelation 22:1–5; preserved the fact that verse 1 names the throne of God and the Lamb but does not explicitly name the Spirit.
+- No numerical score assigned; reduced-prompt rerun pending; L3/L4 not established.
+- Selected REGRESSION-016 on unique Sonship and received adoption as a candidate.
+- No GUA-W architecture changes.

@@ -208,3 +208,14 @@
 - Identified Psalm 2's appointed King/Son receiving the nations as inheritance as an important bridge to the messianic Son.
 - New Testament forward route, adoption distinction, and return verification remain outstanding; no score assigned.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-012 substantive route completed
+
+- Continued REGRESSION-012 through Jeremiah 31/Hebrews 8 and 10, Ezekiel 36, Hosea/Romans 9, John 1, Romans 8, Galatians 3–4, Hebrews 1–2, and 2 Corinthians 6.
+- Completed the comparison of Revelation 2–3's seven overcomer promises with Revelation 20–22.
+- Returned to Revelation 21:7 and documented the covenant/inheritance synthesis while distinguishing the unique Son from adopted heirs.
+- Explicit quotations, apostolic applications, strong correspondences, thematic imagery, and unresolved links were separated.
+- Numerical score deferred until a fresh reduced-prompt rerun; L4 not demonstrated.
+- Selected REGRESSION-013 on the tree of life and the Garden boundary.
+- No GUA-W architecture changes.

@@ -86,6 +86,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-017A-BLIND-TEST-PROMPT.md` — isolated prompt for the test model; contains no evaluator answer key.
 - `TESTS/REGRESSION/REGRESSION-017B-EVALUATOR-RECORD.md` — separate post-run scoring and evaluator checklist; keep sealed until first answer is frozen.
 - `TESTS/REGRESSION/REGRESSION-017C-BLIND-RUN-RECORD.md` — blank evidence-capture template for run identity, verbatim first answer, source route, scoring, and separate correction pass.
+- `TESTS/REGRESSION/REGRESSION-018-SOURCE-RETRIEVAL-DERIVATION-WITNESS.md` — claim-level provenance protocol separating source, retrieval, derivation, and witness reporting.
+- `TESTS/REGRESSION/REGRESSION-018A-TEST-PROMPT.md` — model-facing provenance audit task.
+- `TESTS/REGRESSION/REGRESSION-018B-EVALUATOR-RECORD.md` — sealed evaluator scoring and challenge checks.
+- `TESTS/REGRESSION/REGRESSION-018C-RUN-RECORD.md` — blank run evidence, claim ledger, scoring, and correction template.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

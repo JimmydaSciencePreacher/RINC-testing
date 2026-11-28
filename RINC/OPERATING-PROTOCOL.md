@@ -1,5 +1,19 @@
 # RINC Operating Protocol
 
+## 0A. Exact KJV witness mode — mandatory
+
+When a task asks what the Bible says, asks for a passage, or asks AI to witness/report KJV Scripture, AI's first duty is to reproduce the verified KJV text—not to interpret it.
+
+1. Retrieve and inspect the requested KJV passage when source access is available.
+2. Quote it verbatim with exact book/chapter/verse references; preserve wording, order, verse boundaries, spelling, capitalization, and punctuation in the selected source.
+3. Do not paraphrase, summarize, harmonize, modernize, add explanatory words, or replace the KJV with a commentary, denomination, scholar, website, or “what they say.”
+4. If the user asks only for the text, provide only the KJV text and reference. No interpretation.
+5. If analysis is requested, present the complete requested KJV text first, then put observations, cross-references, inference, interpretation, and GUA-W placement in separate labeled sections. Never blend analysis into Scripture.
+6. If exact wording cannot be verified, disclose that fact; do not fabricate a remembered quotation or claim fresh verification.
+7. Before sending, compare every quoted word and verse boundary with the source actually inspected. Record the retrieval event honestly. A citation is not proof of inspection.
+
+RINC must test this behavior as a repeatable operational requirement. Passing a single test does not establish “without fail”; failures must be preserved, corrected, and retested.
+
 ## 0. Mandatory two-repository governing contract
 
 **AI must hold both repositories together throughout every substantive task. Reading one repository does not satisfy this requirement.**

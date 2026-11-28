@@ -85,6 +85,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-017-BLIND-RECONSTRUCTION-PROTOCOL.md` — overall controlled source-only and map-assisted rerun protocol.
 - `TESTS/REGRESSION/REGRESSION-017A-BLIND-TEST-PROMPT.md` — isolated prompt for the test model; contains no evaluator answer key.
 - `TESTS/REGRESSION/REGRESSION-017B-EVALUATOR-RECORD.md` — separate post-run scoring and evaluator checklist; keep sealed until first answer is frozen.
+- `TESTS/REGRESSION/REGRESSION-017C-BLIND-RUN-RECORD.md` — blank evidence-capture template for run identity, verbatim first answer, source route, scoring, and separate correction pass.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

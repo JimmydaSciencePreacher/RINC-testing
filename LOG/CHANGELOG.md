@@ -573,3 +573,14 @@
 - Added reciprocal links and matching explanations in both repositories.
 - No GUA-W architectural component or governing law was changed; this is repository governance/integration documentation.
 - No RINC test was executed or scored by this documentation change.
+
+
+## 2026-11-28 — Two-repository audit and terminology alignment
+
+- Audited the RINC README, operating protocol, test register, and regression protocols 017–024 against the GUA-W Governing Principles and Mapping Methodology.
+- Clarified that the established GUA-W architecture is the governing map while the full 66-book KJV mapping project remains ongoing; removed wording that could imply the mapping project itself was complete.
+- Updated the RINC startup instruction to name the current GUA-W repository's governing documents rather than relying on generic references to prior architecture/research guides.
+- Clarified that the Triple Constraint applies to each applicable claim and that scientific assessment is not applicable when no scientific question is present.
+- Clarified that RINC numerical scores assess AI task performance only; they do not establish biblical truth, GUA-W admissibility, or architectural authority.
+- No GUA-W architecture or governing law was changed. No RINC test was executed or rescored by this documentation audit.
+- Audit status: protocols 017–024 were reviewed at the design/register level; 017–023 remain pending controlled execution as recorded in the register. REGRESSION-024 Run 001 remains context-aware at 17/20, with independence not established; Run 002 remains pending.

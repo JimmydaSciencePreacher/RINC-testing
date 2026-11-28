@@ -47,7 +47,7 @@ If either repository is unavailable, disclose the limitation. Do not claim full 
 
 
 **Status:** Initial operational protocol for testing; subject to evidence-based refinement.  
-**Scope:** AI's investigative procedure for using the completed GUA-W map.  
+**Scope:** AI's investigative procedure for using the established GUA-W architecture while conducting and testing KJV mapping work. The architecture is the governing map; the full 66-book mapping project remains ongoing.  
 **Boundary:** This protocol does not add, reorder, or alter any GUA-W architectural component.
 
 ## 1. Governing distinction
@@ -144,7 +144,7 @@ Assess each proposed GUA-W claim independently:
 2. Scientific coherence.
 3. GUA-W consistency.
 
-All three are required for admissibility. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass.
+All applicable constraints are required for admissibility. Apply scientific coherence when a scientific claim or comparison is actually being made; when no scientific question is present, mark that dimension not applicable rather than inventing a laboratory test. A theological claim is not automatically a laboratory claim; scientific coherence is not scientific confirmation of Scripture. If evidence is insufficient, record **Unresolved** rather than forcing a pass. A RINC numerical score evaluates the AI's performance on a test; it does not establish the truth or admissibility of a biblical or GUA-W claim and cannot substitute for the Triple Constraint.
 
 ### J. Place and verify
 1. Identify the relevant existing GUA-W relationship or layer, if supported.

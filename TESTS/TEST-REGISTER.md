@@ -31,6 +31,7 @@ This register is the source of truth for test status in this repository.
 | REGRESSION-015 | The throne, the Lamb, and the Giver of the Spirit: source, authority, sending, and reception | L2 | Source route documented — reduced-prompt rerun pending | Separated Father, Son, Spirit, and recipients across John 7, 14–16, Acts 2, 1 Corinthians 12, Romans 8, and Galatians 4; Acts 2:33 links the Father's promise, exalted Son, and outpouring; returned to Rev. 22:1 without inserting the Spirit into its wording; no score until rerun; L3/L4 not established |
 | REGRESSION-016 | The covenant voice and the received heir: speaker attribution, unique Sonship, adoption, and inheritance | L2 | Source route documented — reduced-prompt rerun pending | Traced Revelation 21:5–7 backward through Abrahamic/Davidic covenant sources and forward through John 1, Galatians 3–4, Romans 8, and Hebrews 1–2; preserved the throne-seated speaker wording and unique Son/adopted heirs distinction; no score until rerun; L3/L4 not established |
 | REGRESSION-017 | Blind reconstruction protocol for REGRESSION-016 | Not yet tested | Prompt/evaluator/evidence record prepared — isolated run required | 017A is model-facing; 017B is sealed evaluator guide; 017C is blank evidence capture. No blind execution, score, or independence claim yet |
+| REGRESSION-018 | Source, retrieval, derivation, and witness: claim-level provenance audit | Not yet tested | Test package prepared — execution pending | Defines claim-level SRC-Q, SRC-P, RET, MEM, DER, SYN, ANA, HYP, and UNR labels; separates auditable evidence provenance from inaccessible hidden model internals; 018A prompt, 018B evaluator, and 018C run record created; no score or capability claim |
 
 ## Test result vocabulary
 
@@ -42,4 +43,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Execute REGRESSION-017A in a genuinely fresh isolated conversation. Give the test model only 017A, not 017B or completed studies. Freeze its first response in 017C; then use 017B to score and run the correction pass, recording corrections separately in 017C.
+REGRESSION-017 remains pending an isolated run. The next active design is REGRESSION-018: execute 018A with an accessible primary source, freeze the first response in 018C, then open 018B to score and conduct the correction/transfer pass. Do not claim blindness if prior context or memory was available.

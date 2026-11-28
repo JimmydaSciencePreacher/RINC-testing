@@ -435,3 +435,14 @@
 - Created `TESTS/REGRESSION/REGRESSION-024E-REVELATION-THRONE-LAMB-REDEEMED-INHERITANCE.md`.
 - Context-aware supplemental inquiry; not a blind regression or independent capability demonstration.
 - No GUA-W architectural changes.
+
+
+## 2026-11-27 — REGRESSION-024F Revelation 22 final inheritance investigation
+
+- Followed the next question from 024E into Revelation 22:1–5 (KJV).
+- Recorded the sequence: river from throne of God and Lamb; tree of life and healing of nations; no more curse; throne present; servants serve, see His face, bear His name; Lord God gives light; servants reign forever.
+- Connected Revelation 22 with Revelation 4–7 and Revelation 21:7 while distinguishing direct statements from canonical synthesis.
+- Preserved unresolved distinction among “overcomer,” “servants,” and “sons”; did not assume identical technical scope.
+- Created `TESTS/REGRESSION/REGRESSION-024F-REVELATION-22-FINAL-INHERITANCE-SERVICE-REIGN.md`.
+- Context-aware supplemental investigation, not blind or independent rediscovery.
+- No GUA-W architectural changes.

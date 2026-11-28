@@ -117,6 +117,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-024C-MULTIGENERATIONAL-COVENANT-RUN-RECORD.md` — frozen context-aware response, retrieval, succession ledger, evaluator score, and transfer challenge record.
 - `TESTS/REGRESSION/REGRESSION-024D-REVELATION-OVERCOMER-IDENTITY-AND-INHERITANCE.md` — supplemental KJV investigation of the overcomer in Revelation 2–3, 12, 15, 21–22 and the cross-canonical clarification in 1 John 5.
 - `TESTS/REGRESSION/REGRESSION-024E-REVELATION-THRONE-LAMB-REDEEMED-INHERITANCE.md` — Revelation 4–7 investigation of the throne, sealed book, Lamb's worthiness, redemption, priesthood, reign, sealed servants, and redeemed multitude.
+- `TESTS/REGRESSION/REGRESSION-024F-REVELATION-22-FINAL-INHERITANCE-SERVICE-REIGN.md` — Revelation 22:1–5 investigation of the river, tree of life, no curse, service, divine presence/name/light, and received everlasting reign.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

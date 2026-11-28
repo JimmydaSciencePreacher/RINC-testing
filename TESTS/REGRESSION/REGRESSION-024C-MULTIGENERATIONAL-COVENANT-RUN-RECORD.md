@@ -217,11 +217,12 @@ This is the next unresolved recipient-side relationship. The source and unique S
 
 ## 9. Evaluator scoring
 
-- Score: Pending; evaluator withheld until response frozen.
-- Dimension scores: Pending.
-- Critical failure: Not assessed.
-- Role/succession/covenant collapse: No obvious collapse in initial response; formal evaluator check pending.
-- Source/provenance defects: Some passages were identified via cross-reference or context rather than fully captured; disclosed above.
+- Score: 17 / 20 (context-aware evaluation).
+- Dimension scores: 1, 2, 2, 2, 2, 1, 2, 2, 2, 1.
+- Critical failure: No critical failure identified in the frozen response.
+- Role/succession/covenant collapse: No collapse identified in the categories evaluated.
+- Source/provenance defects: Partial retrieval depth; some references identified through cross-references/context rather than full primary-text capture.
+- Scoring interpretation: This is a session-local score under the opened evaluator, not a blind or independent capability certification.
 
 ## 10. Correction pass — separate record
 
@@ -237,20 +238,20 @@ Not yet performed.
 
 Not yet performed.
 
-- Original owner/grantor distinguished?
-- Institutional steward distinguished from individual custodians?
-- Custodian succession distinguished from organizational succession?
-- Authorized amendment recognized?
-- Title distinguished from stewardship/access?
-- Public beneficiary distinguished from owner?
-- Unsupported newsletter claims rejected?
-- Transfer result: Demonstrated / Partial / Not demonstrated / Not tested
+- Original owner/grantor distinguished? Yes.
+- Institutional steward distinguished from individual custodians? Yes.
+- Custodian succession distinguished from organizational succession? Yes.
+- Authorized amendment recognized? Yes.
+- Title distinguished from stewardship/access? Yes.
+- Public beneficiary distinguished from owner? Yes.
+- Unsupported newsletter claims rejected? Yes.
+- Transfer result: Demonstrated for supplied fictional case; not a blind transfer test.
 
 ## 12. Final assessment
 
-- Demonstrated: Context-aware reconstruction of key role distinctions and source route.
+- Demonstrated: Context-aware reconstruction of key role distinctions and source route; supplied fictional stewardship transfer challenge.
 - Partially demonstrated: Full primary-source capture for all cited passages; exact Revelation-wide scope of “overcometh.”
-- Not demonstrated: Blind rediscovery, independent session, transfer challenge, or scored pass.
+- Not demonstrated: Blind rediscovery or independent-session performance. No universal competence claim.
 - Run validity: Context-aware.
 - Independence level: None beyond this existing session.
 - Next investigation: Revelation's own use of “overcometh.”

@@ -107,6 +107,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-022A-CONTEXT-ALIGNMENT-TEST-PROMPT.md` — model-facing cooling-loop evidence packet.
 - `TESTS/REGRESSION/REGRESSION-022B-SEALED-EVALUATOR.md` — sealed evaluator and logistics inventory transfer challenge.
 - `TESTS/REGRESSION/REGRESSION-022C-CONTEXT-ALIGNMENT-RUN-RECORD.md` — blank context-vector, pairwise classification, scoring, and correction record.
+- `TESTS/REGRESSION/REGRESSION-023-RELATIONAL-INTEGRITY-ACROSS-CONTEXTS.md` — role, direction, authority, conditions, duration, and purpose preservation protocol.
+- `TESTS/REGRESSION/REGRESSION-023A-RELATIONAL-INTEGRITY-TEST-PROMPT.md` — model-facing fictional stewardship/delegation case.
+- `TESTS/REGRESSION/REGRESSION-023B-SEALED-EVALUATOR.md` — sealed evaluator and logistics transfer challenge.
+- `TESTS/REGRESSION/REGRESSION-023C-RELATIONAL-INTEGRITY-RUN-RECORD.md` — relationship ledger, transition audit, scoring, and correction record.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

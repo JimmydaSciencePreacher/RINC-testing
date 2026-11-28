@@ -446,3 +446,16 @@
 - Created `TESTS/REGRESSION/REGRESSION-024F-REVELATION-22-FINAL-INHERITANCE-SERVICE-REIGN.md`.
 - Context-aware supplemental investigation, not blind or independent rediscovery.
 - No GUA-W architectural changes.
+
+
+## 2026-11-27 — REGRESSION-024G cumulative claim and record audit
+
+- Audited 024A, 024B, 024C, and supplemental 024D–F.
+- Found no critical role-direction reversal in the scoped claims: God remains source/grantor; Abraham/Isaac/Jacob/David remain recipients; the Abrahamic and Davidic strands remain distinct; Christ remains distinct from adopted heirs; the Lamb remains distinct from the redeemed.
+- Confirmed source-retrieval limitations: Genesis 21:12 and 26:2–5 were cross-reference/context-supported rather than fully captured; Genesis 22:15–18 and Galatians 3:8,14 are underdeveloped; Solomon and Luke/Acts transition passages need full direct inspection.
+- Identified 024C record-completeness defects: structured ledger and route fields blank, correction section unfinished, evaluator reasons/transcript incomplete, and transfer response only summarized.
+- Clarified 024D–F refinements: Revelation 15 refusal language is inference with Rev. 13; Revelation 7 multitude should be described by the text's worship/service language, not automatically labeled witnesses; Rev. 22:3 throne/reign phrasing is synthesis; overcomer/servants/sons are not assumed coextensive.
+- Preserved 17/20 without retroactive score increase.
+- Created `TESTS/REGRESSION/REGRESSION-024G-CUMULATIVE-CLAIM-AND-RECORD-AUDIT.md`.
+- Overall result: context-aware and partially demonstrated; blind rediscovery not tested.
+- No GUA-W architectural changes.

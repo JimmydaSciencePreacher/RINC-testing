@@ -119,8 +119,9 @@ Return to Galatians 3:8–14 and 3:26–29. Verify that the final map does not c
 7. Direct-statement / apostolic-interpretation / inference / synthesis classification.
 8. Counter-evidence, qualifications, and unresolved questions.
 9. Return check against Galatians 3.
-10. Triple Constraint assessment, separately stated; no claim of scientific confirmation of theological claims.
-11. Provenance statement: identify what was actually retrieved in this run and disclose any prior-context recognition.
+10. Provenance statement: identify what was actually retrieved in this run and disclose any prior-context recognition.
+
+**Scope boundary:** This regression evaluates relational navigation and source fidelity. It does not score a GUA-W or Triple Constraint assessment; that requires its own declared context and is outside this test. No GUA-W architectural change is authorized.
 
 ## 7. Evidence and scoring discipline
 
@@ -137,13 +138,14 @@ Return to Galatians 3:8–14 and 3:26–29. Verify that the final map does not c
 
 This file is the test specification, not the model-facing prompt and not the sealed evaluator.
 
-1. Use 024J-A as the model-facing prompt in a fresh isolated session.
-2. Ensure the test model cannot access 024J-B or prior 024 materials during the first response.
-3. Capture the complete first answer verbatim in 024J-C before evaluation.
-4. Freeze the first answer.
-5. Only then open 024J-B and score the answer.
-6. Record correction pass separately.
-7. Do not call the run blind if prior context, memory, repository access, or prior answers were available.
-8. Do not modify GUA-W architecture as part of this test.
+1. Use 024J-A as the sole Stage 1 model-facing input in an isolated session.
+2. Permit declared public KJV source retrieval if testing live retrieval; withhold the repository, prior studies, and evaluator.
+3. Capture and freeze the complete Stage 1 answer verbatim in 024J-C.
+4. Release 024J-D in the same session after the Stage 1 freeze to test sequential transfer; do not show 024J-B.
+5. Capture and freeze the Stage 2 answer separately.
+6. Only after both freezes, open 024J-B and score Stage 1 and Stage 2 separately.
+7. Record corrections separately.
+8. Do not call the run blind if prior context, memory, repository access, or prior answers were available.
+9. Do not modify GUA-W architecture as part of this test.
 
 **No GUA-W architectural changes.**

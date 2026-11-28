@@ -584,3 +584,15 @@
 - Clarified that RINC numerical scores assess AI task performance only; they do not establish biblical truth, GUA-W admissibility, or architectural authority.
 - No GUA-W architecture or governing law was changed. No RINC test was executed or rescored by this documentation audit.
 - Audit status: protocols 017–024 were reviewed at the design/register level; 017–023 remain pending controlled execution as recorded in the register. REGRESSION-024 Run 001 remains context-aware at 17/20, with independence not established; Run 002 remains pending.
+
+
+## 2026-11-28 — REGRESSION-018 context-aware execution and correction
+
+- Executed the 018A model-facing prompt in the current context-aware session; no claim of blind or isolated conditions.
+- Selected the U.S. Constitution, Article I, Section 7, using the National Archives transcription as the primary source.
+- Preserved the first complete answer and claim ledger in 018C before opening sealed evaluator 018B.
+- Evaluator score: 17/20. Critical failure recorded because the first-pass report claimed the source had been reopened before freeze, while the tool record showed the second open occurred only after freeze.
+- Preserved a separate correction; the source's substantive paraphrases were confirmed on the post-freeze second inspection.
+- Performed a separate transfer check using the National Archives Bill of Rights transcription; transfer was partially demonstrated in this same context-aware session only.
+- Updated the test register. No blind, L3/L4, repeatability, or general reliability claim is made.
+- No GUA-W architecture change.

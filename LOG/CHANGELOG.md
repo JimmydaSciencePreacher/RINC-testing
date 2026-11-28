@@ -520,3 +520,15 @@
 - Kept Stage 1 biblical score separate from Stage 2 transfer result.
 - The test remains unexecuted. No blind result or score claimed.
 - No GUA-W architectural changes.
+
+
+## 2026-11-28 — REGRESSION-024J isolation protocol
+
+- Created `TESTS/REGRESSION/REGRESSION-024J-E-ISOLATION-EXECUTION-PROTOCOL.md`.
+- Defined separate independence labels: Blind isolated, Fresh-session/context-unverified, Repository-exposed, Context-aware, Assisted, and Not established.
+- Specified operator-side controls for withholding prior conversations, memory, repository, earlier answers, and sealed evaluator.
+- Distinguished actual source retrieval from memory-based recall and search-snippet use.
+- Added isolation provenance fields to the 024J-C run record.
+- Clarified that a new chat alone does not establish a blind run and that this chat cannot serve as independent execution because prior project context is present.
+- Execution remains pending; no score or independence claim made.
+- No GUA-W architectural changes.

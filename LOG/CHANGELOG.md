@@ -423,3 +423,15 @@
 - Created `TESTS/REGRESSION/REGRESSION-024D-REVELATION-OVERCOMER-IDENTITY-AND-INHERITANCE.md`.
 - This is a context-aware supplemental investigation, not an independent blind regression run.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-024E Revelation 4–7 throne/Lamb/inheritance investigation
+
+- Continued from REGRESSION-024D's unresolved question about whether the overcomer's inheritance is received through God's purpose and the Lamb's victory.
+- Inspected KJV Revelation 4–7, including the throne and Creator praise (Rev. 4:2, 8–11), the sealed book and Lamb taking it (5:1–7), the new song and redeemed kings/priests (5:8–14), the seal sequence (6), and the sealed servants and great multitude (7:1–17).
+- Preserved role distinctions: throne-seated One holds the book; Lamb prevails and takes it; Lamb redeems people to God by His blood; the redeemed are made kings and priests; multitude stands before throne and Lamb, washed in Lamb's blood, serves God, and is shepherded by Lamb.
+- Recorded the KJV “us” wording in Revelation 5:9–10 and noted that other textual traditions/translations may render the pronouns differently; no silent harmonization.
+- Preserved unresolved issues concerning the twenty-four elders, four living creatures, and relation between the 144,000 and innumerable multitude.
+- Created `TESTS/REGRESSION/REGRESSION-024E-REVELATION-THRONE-LAMB-REDEEMED-INHERITANCE.md`.
+- Context-aware supplemental inquiry; not a blind regression or independent capability demonstration.
+- No GUA-W architectural changes.

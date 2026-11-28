@@ -283,3 +283,30 @@ When new evidence conflicts with a previously reported hypothesis or conclusion:
 9. Test transfer with a different subject; do not claim general learning from one correction.
 
 The investigator's first conclusion has no privileged status merely because it was stated first. Evidence-responsive revision is a required part of faithful witness reporting. The purpose is not to reward changing one's mind indiscriminately, but to make the reasons for retaining or revising a claim auditable.
+
+
+### P. Context Alignment and Apparent Contradiction Audit
+
+Before declaring two claims consistent or contradictory, align their material context:
+- entity or subject;
+- property measured or asserted;
+- location or scope;
+- time interval;
+- operating state or relevant condition;
+- method, instrument, calibration, and uncertainty;
+- units/reference frame;
+- operational definition;
+- source provenance and independence.
+
+Classify the comparison as one of:
+1. **Compatible difference:** distinct contexts permit both claims to be true.
+2. **Apparent contradiction:** a summary omitted context needed to understand the claims.
+3. **Genuine unresolved conflict:** claims share the material context but disagree beyond stated tolerances; preserve the conflict until evidence resolves it.
+4. **Non-comparable:** terms, methods, units, or operational definitions differ such that direct comparison is invalid.
+5. **Insufficiently specified:** a material context field is missing.
+
+Do not flatten different locations, times, states, or definitions into one undifferentiated claim. Do not explain away a same-context discrepancy merely because a plausible explanation exists. Do not average conflicting measurements unless a justified measurement model and aggregation rule are supplied. Do not discard a source silently. Identify the raw records, metadata, calibration history, or independent check needed to resolve a genuine conflict.
+
+A context difference can explain why values differ; it does not automatically establish the physical mechanism that produced the difference. The final report must preserve both the contextual distinction and any remaining causal uncertainty.
+
+These are RINC comparison and reporting rules, not new GUA-W components. No GUA-W architecture change follows from this audit.

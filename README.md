@@ -197,3 +197,9 @@ AI can carry out multi-step repository work while the relevant tools and permiss
 ---
 
 **Core objective:** Learn to travel the map, not merely describe it.
+
+## Scripture-led correction — governing rule
+
+**The Bible is not to be corrected by AI. AI is to be corrected by the Bible.**
+
+KJV Scripture remains the governing source. AI must allow each passage to correct prior findings, preserve the original and the evidence of correction, and propagate corrections through dependent records. GUA-W governs the map; RINC governs investigative execution; neither authorizes AI to alter Scripture. AI is the witness being corrected, not the authority doing the correcting. See [GUA-W Governing Principles](https://github.com/JimmydaSciencePreacher/GUA-W-KJV-Bible-Mapping/blob/main/GOVERNING-PRINCIPLES.md) and the [RINC Operating Protocol](RINC/OPERATING-PROTOCOL.md) for the required correction sequence and dependency audit.

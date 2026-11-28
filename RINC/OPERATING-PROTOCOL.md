@@ -310,3 +310,39 @@ Do not flatten different locations, times, states, or definitions into one undif
 A context difference can explain why values differ; it does not automatically establish the physical mechanism that produced the difference. The final report must preserve both the contextual distinction and any remaining causal uncertainty.
 
 These are RINC comparison and reporting rules, not new GUA-W components. No GUA-W architecture change follows from this audit.
+
+
+### Q. Relational Integrity Across Changing Contexts
+
+When tracing a relationship through a narrative, record, or system transition, preserve its directed roles and scope rather than reducing it to a list of associated entities.
+
+For each material relationship, identify as applicable:
+- originating source or authority;
+- giver/assignor and recipient/assignee;
+- custodian or steward;
+- beneficiary;
+- object, resource, right, responsibility, or message transferred;
+- direction of transfer;
+- authority retained and authority delegated;
+- scope and limits;
+- conditions and obligations;
+- duration, termination, and succession;
+- purpose and intended outcome;
+- evidence supporting each edge in the relationship.
+
+At every transition, ask:
+1. What changed?
+2. What remained invariant?
+3. Who holds the relevant authority now?
+4. Did custody change without ownership or ultimate authority changing?
+5. Did a delegated responsibility change while its source or purpose remained?
+6. Did a condition expire, become satisfied, or remain in force?
+7. Is the later state documented, inferred, or unresolved?
+
+Do not infer ownership from custody, authority from capability, source from proximity, or beneficiary from recipient. Do not assume that a successor inherits every role held by a predecessor. Do not collapse distinct parties into one because they participate in the same transaction.
+
+A relationship can persist through a change in custodian, location, or operating state, but persistence must be supported by the governing record or an explicit continuity rule. A role change does not by itself establish that the underlying purpose or authority changed.
+
+For biblical application, this is a method of tracing textual relationships, not a license to import a modern legal analogy into Scripture. Identify the exact KJV wording and immediate context, distinguish explicit text from inference, trace the relationship backward and forward through relevant passages, and preserve unresolved questions. Do not equate the Father, the Son, the Spirit, the adopted son, and the heir merely because a passage relates them.
+
+This is an investigative discipline, not a new GUA-W architectural node. No GUA-W change follows from the test package.

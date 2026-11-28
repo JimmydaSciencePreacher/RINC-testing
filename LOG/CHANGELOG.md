@@ -233,3 +233,14 @@
 - No numerical score assigned; a fresh reduced-prompt rerun remains necessary.
 - Selected REGRESSION-014 as a candidate on the river of life, from Eden through prophetic restoration to the New Jerusalem.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-014 source route documented
+
+- Created `TESTS/REGRESSION/REGRESSION-014-RIVER-WATER-OF-LIFE-THRONE.md`.
+- Compared Genesis 2:10–14 (Eden's river), Ezekiel 47:1–12 (water from the temple), Zechariah 14:8 (living waters from Jerusalem), John 7:37–39 (Jesus' promise interpreted by John concerning the Spirit), and Revelation 21:1–7 and 22:1–5 (water of life and river from the throne of God and the Lamb).
+- Distinguished recurring canonical imagery from a claim that all passages describe one physically identical river.
+- Recorded source, flow, function, genre, and recipient distinctions, including Ezekiel's marsh exception and Revelation's no-more-curse declaration.
+- Selected REGRESSION-015 on the throne, the Lamb, and the giver of the Spirit as a candidate only.
+- Numerical score deferred pending a fresh reduced-prompt rerun; L4 not demonstrated.
+- No GUA-W architecture changes.

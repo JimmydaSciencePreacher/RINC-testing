@@ -94,6 +94,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-019A-CHANGED-SUBJECT-TEST-PROMPT.md` — controlled model-facing evidence packet.
 - `TESTS/REGRESSION/REGRESSION-019B-SEALED-EVALUATOR.md` — sealed arithmetic, provenance, and citation-chain answer key.
 - `TESTS/REGRESSION/REGRESSION-019C-RUN-RECORD.md` — blank first-pass, correction, and transfer evidence record.
+- `TESTS/REGRESSION/REGRESSION-020-EVIDENCE-SUFFICIENCY-DISCRIMINATING-EVIDENCE.md` — evidence-boundary and calibrated-abstention protocol.
+- `TESTS/REGRESSION/REGRESSION-020A-EVIDENCE-SUFFICIENCY-TEST-PROMPT.md` — controlled model-facing pump-incident packet.
+- `TESTS/REGRESSION/REGRESSION-020B-SEALED-EVALUATOR.md` — sealed evaluator and archive-room transfer challenge.
+- `TESTS/REGRESSION/REGRESSION-020C-RUN-RECORD.md` — blank evidence, hypotheses, decision rules, and correction record.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

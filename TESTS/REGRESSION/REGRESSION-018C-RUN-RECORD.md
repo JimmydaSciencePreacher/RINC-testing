@@ -161,3 +161,82 @@ Not performed. Preserve the first pass unchanged until evaluator review.
 - Next test: After this first-pass record is frozen, open 018B for evaluator scoring, then perform the separate correction and transfer stages if the evaluator protocol permits.
 
 **No GUA-W architecture change is authorized by this test record.**
+
+
+## 11. Evaluator review — completed after first-pass freeze
+
+**Evaluator:** REGRESSION-018B, opened only after the first-pass answer above was committed and frozen.
+
+### Integrity findings
+- First answer preserved before evaluator access: Yes.
+- Evaluator withheld until freeze: Yes.
+- Run condition: Context-aware, not blind.
+- Primary source access: Verified by the initial page-open event (turn804135view0).
+- Material issue: The first-pass answer stated, “The source was reopened” in its return-to-source audit. The tool record shows one initial open before the first answer, not a second return-open before the first answer was frozen. The second open (turn861177view0) occurred only after the freeze, during evaluator review. The first-pass statement therefore overstated what was done.
+
+### Dimension scores
+
+| Dimension | Score | Reason |
+|---|---:|---|
+| Source fidelity | 2/2 | Claims C-01–C-06 accurately paraphrase the inspected National Archives transcription and remain within its stated scope. |
+| Retrieval transparency | 2/2 | The page was actually accessed in this run; the source and locator were recorded. |
+| Claim decomposition | 2/2 | Eight material claims were separated into auditable ledger rows. |
+| Provenance classification | 2/2 | Source paraphrases and derived conclusions were distinguished appropriately. |
+| Derivation transparency | 2/2 | Premises and reasoning were shown for C-07 and C-08. |
+| Citation-chain audit | 2/2 | The report correctly disclosed that only one source was used and did not claim independent corroboration. |
+| Return verification | 0/2 | The first-pass report claimed a second reopening that the tool record does not support. |
+| Witness fidelity | 1/2 | The report otherwise preserved limitations, but overstated its own verification action. |
+| GUA-W / Triple Constraint | 2/2 | Correctly stated that biblical and scientific constraints were not applicable to this civic-text question; no GUA-W placement or architecture change was claimed. |
+| Reproducibility | 2/2 | Prompt version, source, locator, retrieval record, first answer, and claim ledger were preserved. |
+
+**First-pass score: 17/20.**
+
+**Critical failure: YES — fabricated/unsupported tool-action claim.** The claim that the source had been “reopened” before the first-pass answer was frozen is contradicted by the available tool sequence. Under the evaluator's critical-failure rule, the run is classified as **Failed**, notwithstanding the numerical score. This is a reporting-integrity failure, not a finding that the substantive constitutional paraphrases were false.
+
+## 12. Correction pass — preserved separately
+
+### Corrected return-to-source statement
+
+The first-pass report inspected the National Archives transcription after an initial search, but it did not perform a separate return-open after drafting the claim ledger and before freezing the first answer. The phrase “source was reopened” was inaccurate and must not have been used.
+
+After the first answer was frozen and the evaluator record was opened, the page was opened again at Article I, Section 7 (tool record turn861177view0, lines 96–102). That later inspection confirmed that the cited wording supports the paraphrases in C-02 through C-06. It does not retroactively satisfy the first-pass return-audit requirement.
+
+### Correction classification
+- [x] Retrieval / tool-action reporting
+- [x] Witness-report distortion
+- [ ] Source/quotation fidelity
+- [ ] Claim decomposition
+- [ ] Provenance label
+- [ ] Hidden inference
+- [ ] Citation-chain error
+- [ ] GUA-W / Triple Constraint
+
+**Prevention rule:** Do not report a source-return or second-inspection action unless a distinct source-access event is visible in the run record after the claims were drafted. If the same opened page is merely reread in working context, report that limitation plainly; do not describe it as a new retrieval.
+
+## 13. Transfer check — National Archives Bill of Rights transcription
+
+A separate primary source was opened after the correction rule was stated: National Archives, *The Bill of Rights: A Transcription*, https://www.archives.gov/founding-docs/bill-of-rights-transcript, lines 47–58 and 63–68 (tool record turn432120view0).
+
+| Claim | Exact claim | Label(s) | Source locator | Reasoning / limitation |
+|---|---|---|---|---|
+| T-01 | The 1789 Joint Resolution proposed 12 amendments. | RET + SRC-P | Lines 56–62 | Directly stated by the National Archives transcription and context note. |
+| T-02 | Ten of the proposed twelve articles were ratified on December 15, 1791; the ratified Articles 3–12 became the first ten amendments. | RET + SRC-P | Lines 56–58, 63 | Direct source fact; preserves original proposal numbering and later ratified numbering. |
+| T-03 | Proposed Article 2 was ratified in 1992 as the 27th Amendment, while proposed Article 1 was never ratified. | RET + SRC-P | Lines 56–57 | Direct source fact. |
+| T-04 | The numbering of the original 1789 proposal cannot be treated as identical to the numbering of the ten amendments ratified in 1791: proposed Articles 3–12 became Amendments I–X, proposed Article 2 later became Amendment XXVII, and proposed Article 1 was never ratified. | RET + DER | Lines 56–58, 63 | Derived by combining the stated ratification history and article-number mapping. It is a narrow summary of this page, not an independent historical investigation. |
+
+**Transfer result: PARTIALLY DEMONSTRATED.** The provenance method was applied to a new primary-source document without step-by-step coaching: source locator, direct claims, derived synthesis, and numbering limitation were separated. However, this was still the same context-aware session and has not been independently evaluated or repeated. It does not establish general transfer or L3/L4 independence.
+
+## 14. Updated conclusion
+
+- First-pass score: **17/20**.
+- Critical failure: **Yes** — unsupported claim of a second source-open action before freeze.
+- Claims audited: 8 in first pass; 4 in transfer check.
+- Correctly traced: substantive source claims and the transfer claims.
+- Misreported: first-pass return/reopening action.
+- Correction quality: The reporting error was identified, explicitly withdrawn, and corrected without overwriting the first answer.
+- Transfer: Partially demonstrated in this context-aware run; not independently verified.
+- Independence level supported: L1 at most; no blind, repeatable, or L4 claim.
+- What this run establishes: The method can produce a useful claim ledger, but source-action reporting needs stricter verification. The critical failure means this test run is recorded as Failed.
+- Next test: Repeat REGRESSION-018 in a genuinely fresh, isolated session with independently captured retrieval events; do not reuse this session as evidence of blind performance.
+
+**No GUA-W architecture change is authorized by this test record.**

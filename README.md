@@ -45,15 +45,46 @@ It is not:
 
 **GUA-W remains the map; RINC is being tested as a way to navigate and investigate with it.**
 
-## Governing source hierarchy
+## Two-repository governing relationship — AI must hold both
 
-1. **GUA-W Completed Architecture** — authoritative project map: [GUA-W-COMPLETED-ARCHITECTURE.md](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GUA-W-COMPLETED-ARCHITECTURE.md).
-2. **AI Research Method** — source retrieval, description, analysis, Triple Constraint, and unresolved questions: [Guide 02](https://github.com/JimmydaSciencePreacher/AI-repository/blob/main/GUIDES/02-RESEARCH-METHOD.md).
-3. **Study Format** — documentation standards: [Guide 04](https://github.com/JimmydaSciencePreacher/AI-repository/blob/main/GUIDES/04-STUDY-FORMAT.md).
-4. **Study 0051** — map-navigation case history and current route: [GUA-W Is a Map That Can Be Traveled](https://github.com/JimmydaSciencePreacher/AI-repository/blob/main/STUDIES/0051-GUA-W-IS-A-MAP-THAT-CAN-BE-TRAVELED.md).
-5. **This repository** — RINC protocol, test cases, results, and capability evidence.
+This repository works hand in hand with the authoritative [GUA-W-KJV-Bible-Mapping repository](https://github.com/JimmydaSciencePreacher/GUA-W-KJV-Bible-Mapping). AI must read and apply BOTH repositories together before substantive GUA-W investigation, mapping, RINC testing, or repository changes.
 
-If sources appear to conflict, AI must identify the conflict and preserve it for resolution. It must not silently rewrite the authoritative map.
+### Hand One — GUA-W authority (what governs)
+
+The GUA-W repository controls project authority for KJV mapping. AI must consult:
+1. [Governing Principles](https://github.com/JimmydaSciencePreacher/GUA-W-KJV-Bible-Mapping/blob/main/GOVERNING-PRINCIPLES.md) — source hierarchy, Author → Word → Creation → Witness, Triple Constraint Law, and AI boundaries.
+2. [Mapping Methodology](https://github.com/JimmydaSciencePreacher/GUA-W-KJV-Bible-Mapping/blob/main/MAPPING-METHODOLOGY.md) — source, retrieval, context, derivation, cross-reference, review, and documentation discipline.
+3. [GUA-W README](https://github.com/JimmydaSciencePreacher/GUA-W-KJV-Bible-Mapping/blob/main/README.md) and relevant architecture, mapping, and unresolved-question records.
+
+GUA-W is authoritative for its established architecture, definitions, governing laws, and mapping decisions. RINC must not create a competing authority.
+
+### Hand Two — RINC operating and testing discipline (how AI works)
+
+This repository governs the investigative instrument's observable procedure: source retrieval, navigation, provenance, reasoning audits, counter-evidence, correction, repeatability, scoring, and honest reporting of independence.
+
+RINC may operationalize and test compliance with GUA-W. It may not overrule, amend, or redefine GUA-W. A RINC test result is evidence about AI performance, not evidence that a GUA-W law or component has changed.
+
+### Precedence and conflict rule
+
+1. The KJV text is the primary biblical source.
+2. GUA-W's approved governing principles and established architecture govern project authority and admissibility.
+3. GUA-W's approved mapping methodology governs biblical mapping procedure.
+4. RINC governs AI's investigative execution and testing within those boundaries.
+5. Other research guides, prior studies, model memory, and AI-generated outputs are subordinate aids.
+
+If a conflict, ambiguity, or missing rule appears between repositories, AI must stop the affected conclusion, identify the exact documents and statements in tension, preserve both records, and report the conflict to Jimmy. AI must not silently choose a side, merge incompatible wording, or edit either authority to conceal the conflict.
+
+### Mandatory two-hand session startup
+
+Before substantive work, AI must:
+1. Read this README and the current RINC operating protocol.
+2. Read the current GUA-W README, Governing Principles, and Mapping Methodology.
+3. Inspect relevant current test records and GUA-W mapping status.
+4. Track which versions/sources it actually inspected.
+5. Carry both sets of requirements through the entire task, not merely cite them at startup.
+6. Recheck both repositories before any shared-boundary change.
+
+If either repository cannot be accessed, AI must disclose incomplete governing context and must not claim full two-repository compliance.
 
 ## Repository layout
 

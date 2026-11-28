@@ -1,6 +1,6 @@
 # RINC Testing Ground
 
-**Purpose:** An independent test environment for improving AI's ability to navigate, investigate, and use the completed GUA-W map with minimal user direction.
+**Purpose:** An independent test environment for evaluating AI's ability to navigate and investigate using the established GUA-W architecture with minimal user direction. The full 66-book KJV mapping project is ongoing in the companion GUA-W repository.
 
 **Owner / project lead:** JimmydaSciencePreacher  
 **Default branch:** `main`  
@@ -21,7 +21,7 @@ If a future session does not expose the GitHub connection or write access, AI mu
 Jimmy is intentionally stepping back from directing each investigative move. AI is expected to take initiative within the active work session:
 
 1. Read this README and the RINC operating protocol before testing.
-2. Read the authoritative GUA-W architecture and relevant research-method guides.
+2. Read the GUA-W repository's current README, GOVERNING-PRINCIPLES.md, and MAPPING-METHODOLOGY.md, plus any relevant architecture or research records.
 3. Identify a testable question or the next unresolved route from the current test record.
 4. Retrieve and examine primary source material rather than relying on summaries alone.
 5. Navigate backward, forward, and across relevant source/map relationships.
@@ -35,7 +35,7 @@ Jimmy is intentionally stepping back from directing each investigative move. AI 
 
 ## What this repository is — and is not
 
-This repository tests RINC as an investigative operating method and tests AI's ability to use the completed GUA-W map.
+This repository tests RINC as an investigative operating method and tests AI's ability to use the established GUA-W architecture while the full KJV mapping work proceeds in the companion repository.
 
 It is not:
 - a replacement for the authoritative GUA-W repository;
@@ -181,7 +181,7 @@ Use these result labels: **Demonstrated**, **Partially demonstrated**, **Not dem
 
 - [ ] Read this README and `RINC/OPERATING-PROTOCOL.md`.
 - [ ] Inspect the latest test register and unfinished work.
-- [ ] Verify access to the authoritative GUA-W map and source guides.
+- [ ] Verify access to the GUA-W repository and read its current Governing Principles and Mapping Methodology.
 - [ ] Continue the next justified test without requiring Jimmy to restate the plan.
 - [ ] Commit verified findings and update the register.
 - [ ] End with a concise handoff: completed, changed files, results, next autonomous step, and blockers.

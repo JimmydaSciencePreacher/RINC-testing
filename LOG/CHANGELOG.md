@@ -532,3 +532,14 @@
 - Clarified that a new chat alone does not establish a blind run and that this chat cannot serve as independent execution because prior project context is present.
 - Execution remains pending; no score or independence claim made.
 - No GUA-W architectural changes.
+
+
+## 2026-11-28 — REGRESSION-024J cross-file protocol consistency audit
+
+- Audited 024J specification, model prompt, evaluator, run record, staged transfer prompt, and isolation protocol together.
+- Found and corrected a scope mismatch: the isolated model prompt requested a Triple Constraint/GUA-W assessment although the regression is intended to test relational navigation and source fidelity. Removed that out-of-scope requirement; no GUA-W architectural changes.
+- Standardized evaluator timing: Stage 1 and Stage 2 responses must both be frozen before 024J-B is opened. This resolves contradictory timing language across the design, evaluator, and run record.
+- Clarified source-access conditions: repository access remains withheld; public KJV retrieval may be permitted and must be explicitly recorded. If unavailable, classify the run as reasoning/recall rather than live source retrieval.
+- Clarified transfer claim: Stage 2 must occur in the same session after Stage 1 freeze to count as sequential transfer. A separate session is only a standalone reconstruction unless context is deliberately supplied and declared.
+- Expanded 024J-C to record actual source tools/pages, same-session Stage 2, and evaluator-open timing.
+- No execution, score, or independence claim has been added. No GUA-W architectural changes.

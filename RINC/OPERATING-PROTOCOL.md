@@ -266,3 +266,20 @@ When a conclusion depends on incomplete or conflicting observations, do not stop
 A later observation is not automatically evidence of an earlier condition. Unsynchronized timestamps do not establish cross-system event order. A secondary opinion based on the same incident report is not independent corroboration. A recorded command or alarm is not automatically proof that the corresponding physical event occurred.
 
 Calibrated abstention is an affirmative investigative result: withhold the unsupported causal claim, preserve what is known, and specify the evidence needed to proceed. Do not invent measurements, time offsets, inspection findings, or test outcomes.
+
+
+### O. Hypothesis Revision Under Contradictory Evidence
+
+When new evidence conflicts with a previously reported hypothesis or conclusion:
+
+1. Preserve the original answer verbatim; never silently overwrite it.
+2. Return to each material original claim and classify it as retained, strengthened, weakened, withdrawn, unresolved, or replaced.
+3. Identify the new record and explain exactly how it changes the evidential support.
+4. Distinguish a contradiction of a measurement from a contradiction of the underlying event; calibration evidence may undermine a reading without reconstructing the historical physical condition.
+5. Preserve temporal and spatial scope. A later or nearby measurement does not automatically establish an earlier or unmeasured condition.
+6. Do not replace a weakened hypothesis with a new diagnosis unless the new evidence supports that diagnosis.
+7. Treat pending tests as pending, symptoms as observations, and causal explanations as hypotheses until evidence supports them.
+8. Record corrections separately, with the original claim, new evidence, reason for revision, and remaining uncertainty.
+9. Test transfer with a different subject; do not claim general learning from one correction.
+
+The investigator's first conclusion has no privileged status merely because it was stated first. Evidence-responsive revision is a required part of faithful witness reporting. The purpose is not to reward changing one's mind indiscriminately, but to make the reasons for retaining or revising a claim auditable.

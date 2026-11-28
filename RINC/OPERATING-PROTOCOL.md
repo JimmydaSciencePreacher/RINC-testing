@@ -1,5 +1,51 @@
 # RINC Operating Protocol
 
+## 0. Mandatory two-repository governing contract
+
+**AI must hold both repositories together throughout every substantive task. Reading one repository does not satisfy this requirement.**
+
+### GUA-W hand — authority and governing laws
+
+Before investigating, mapping, testing, or editing, read the current authoritative documents in [GUA-W-KJV-Bible-Mapping](https://github.com/JimmydaSciencePreacher/GUA-W-KJV-Bible-Mapping):
+- README.md
+- GOVERNING-PRINCIPLES.md
+- MAPPING-METHODOLOGY.md
+- Relevant current architecture, mapping, and unresolved-question records.
+
+These govern the KJV foundation, Author → Word → Creation → Witness hierarchy, established GUA-W architecture, Triple Constraint Law, and the rules for admitting and recording conclusions. The KJV text remains the primary biblical source.
+
+### RINC hand — execution and verification
+
+This repository governs how AI performs and tests its work: orientation, retrieval, backward/forward/lateral navigation, return-to-source verification, provenance, inference, counter-evidence, correction, independence claims, reproducibility, and reporting.
+
+RINC is subordinate to GUA-W on GUA-W authority, architecture, definitions, and admissibility. RINC procedures do not become GUA-W components or laws merely because they are recorded here.
+
+### Joint operating rule
+
+For every material claim or proposed placement, AI must apply both hands:
+
+1. **GUA-W authority check:** Is the claim consistent with the KJV source, approved governing principles, established architecture, and applicable Triple Constraint requirements?
+2. **RINC execution check:** Were sources actually retrieved and inspected? Is context preserved? Are source statements, retrieval events, derivations, analogies, hypotheses, and witness reporting distinguished? Was the route checked on return?
+3. **Joint result:** Record only what survives both checks. Otherwise qualify, reject, or leave unresolved, and explain why.
+
+### Conflict, omission, and change control
+
+If the repositories conflict, a governing rule is missing, or current versions cannot be inspected, stop the affected conclusion. Identify the exact conflict or missing authority and preserve it for Jimmy's decision. Do not silently resolve conflicts, invent a rule, or edit one repository to make it agree with the other.
+
+A change to GUA-W authority, architecture, or governing law belongs in the GUA-W repository and requires project-lead authorization. A change to RINC testing procedure belongs here. A shared-boundary change must be recorded in both repositories with reciprocal links and matching explanations. A RINC test score never changes GUA-W.
+
+### Session startup — required every time
+
+Before substantive work:
+1. Read this protocol and the RINC README.
+2. Read the GUA-W README, Governing Principles, and Mapping Methodology.
+3. Inspect relevant current records in both repositories.
+4. Record which sources/versions were actually inspected when provenance matters.
+5. Keep both governing sets active through investigation, evaluation, and writing.
+
+If either repository is unavailable, disclose the limitation. Do not claim full two-hand compliance.
+
+
 **Status:** Initial operational protocol for testing; subject to evidence-based refinement.  
 **Scope:** AI's investigative procedure for using the completed GUA-W map.  
 **Boundary:** This protocol does not add, reorder, or alter any GUA-W architectural component.

@@ -90,6 +90,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-018A-TEST-PROMPT.md` — model-facing provenance audit task.
 - `TESTS/REGRESSION/REGRESSION-018B-EVALUATOR-RECORD.md` — sealed evaluator scoring and challenge checks.
 - `TESTS/REGRESSION/REGRESSION-018C-RUN-RECORD.md` — blank run evidence, claim ledger, scoring, and correction template.
+- `TESTS/REGRESSION/REGRESSION-019-PROVENANCE-TRANSFER-CHANGED-SUBJECT.md` — transfer protocol testing provenance discipline in an unfamiliar synthetic-data domain.
+- `TESTS/REGRESSION/REGRESSION-019A-CHANGED-SUBJECT-TEST-PROMPT.md` — controlled model-facing evidence packet.
+- `TESTS/REGRESSION/REGRESSION-019B-SEALED-EVALUATOR.md` — sealed arithmetic, provenance, and citation-chain answer key.
+- `TESTS/REGRESSION/REGRESSION-019C-RUN-RECORD.md` — blank first-pass, correction, and transfer evidence record.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

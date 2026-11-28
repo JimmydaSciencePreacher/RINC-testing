@@ -41,7 +41,7 @@ This register is the source of truth for test status in this repository.
 
 | REGRESSION-025 | Exact KJV text witness fidelity — verbatim wording, verse boundaries, no interpretive or external-authority substitution | Context-aware; independence not established | Run 001 evaluated — successful within narrow scope; repeatability pending | 19/20. Genesis 1:1, Genesis 2:1–3, and John 6:37–40 quoted against retrieved Bible Gateway KJV text; no critical failure identified. One run only; no blind/isolated or repeatability claim. See REGRESSION-025 Run 001. |
 
-| REGRESSION-026 | Triple Constraint Law final finding audit | Not yet tested | Test specification created — execution pending | Tests mandatory end-of-finding Biblical compliance, Scientific coherence, and GUA-W consistency checks; justified Not applicable; reject/hold/admit decisions; source traceability and uncertainty. No score or pass claimed. See REGRESSION-026. |
+| REGRESSION-026 | Triple Constraint Law final finding audit | Context-aware; independence not established | Run 001 pilot evaluated — bounded demonstration; repeatability pending | Provisional 18/20. Applied all three checks to a KJV textual finding, a sourced thermodynamic claim, and a synthetic conflicting-evidence packet; held the third unresolved. Self-evaluated in the same context-aware session; no blind/independent or repeatability claim. See REGRESSION-026 Run 001. |
 
 ## Test result vocabulary
 

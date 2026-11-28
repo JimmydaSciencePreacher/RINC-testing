@@ -509,3 +509,14 @@
 - Updated README, test register, and changelog.
 - 024J remains prepared, not executed. No score or capability claim added.
 - No GUA-W architectural changes.
+
+
+## 2026-11-28 — REGRESSION-024J reduced-entry prompt audit
+
+- Compared the model-facing prompt against the sealed evaluator and staged transfer protocol.
+- Found that the earlier 024J-A supplied an extensive Genesis and New Testament source list. This tested execution against a provided route, not genuine source-route discovery.
+- Replaced 024J-A with a reduced-entry prompt giving only Galatians 3:8–14 and requiring the model to discover, retrieve, and justify its own backward/forward route.
+- Removed the fictional transfer scenario from the Stage 1 evaluator; 024J-D remains a separate post-freeze Stage 2.
+- Kept Stage 1 biblical score separate from Stage 2 transfer result.
+- The test remains unexecuted. No blind result or score claimed.
+- No GUA-W architectural changes.

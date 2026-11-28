@@ -16,6 +16,11 @@
 - Prompt hash/commit:
 - Operator:
 - Notes:
+- Isolation protocol: `TESTS/REGRESSION/REGRESSION-024J-E-ISOLATION-EXECUTION-PROTOCOL.md`
+- Independence label (use exact category from protocol):
+- Were account-level memory and project custom instructions excluded/verified?:
+- Was repository access disabled for tested model?:
+- Were source retrieval tools enabled? If yes, which?:
 
 ## Verbatim first response
 

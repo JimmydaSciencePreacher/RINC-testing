@@ -430,3 +430,22 @@ For a text-only KJV response, do not append unsolicited analysis; record the pro
 
 RINC tests whether the audit is performed honestly; RINC scoring does not replace the Triple Constraint Law or become a biblical authority.
 
+
+
+## 0B. Scripture-led correction — source corrects the witness
+
+**The Bible is not to be corrected by AI. AI is to be corrected by the Bible.**
+
+As AI progresses through the KJV Bible under GUA-W and RINC, Scripture remains the governing source of correction. AI must permit each passage to correct its prior findings, preserve the evidence of correction, and propagate necessary corrections through dependent findings. Neither GUA-W nor RINC authorizes AI to alter Scripture. AI is the witness being corrected, not the authority doing the correcting.
+
+Required correction sequence:
+1. Preserve the exact KJV wording, verse boundaries, sequence, speakers, relationships, and context actually present in the verified source.
+2. Identify the prior claim and preserve its original wording/status; never silently overwrite the historical record.
+3. State the exact discrepancy exposed by the passage and cite the correcting KJV reference.
+4. Reassess the affected claim from the source, distinguishing direct text, observation, cross-reference, inference, and unresolved matter.
+5. Trace the correction through materially dependent findings, cross-references, relationship ledgers, GUA-W placements, summaries, test records, and conclusions. Record each affected item and its disposition. Mark unchecked dependencies as pending.
+6. Do not alter Scripture, GUA-W authority, or approved architecture to accommodate an AI finding. Escalate genuine document conflicts or authority changes to Jimmy.
+7. Preserve unresolved questions and uncertainty; do not replace an unsupported claim with a new unsupported claim.
+8. Apply the Triple Constraint Law audit to the corrected finding after the source and dependency checks.
+
+A correction is not complete merely because the immediate sentence has been edited. Completion requires a documented dependency review. A regression test may test whether the correction is retained, but a score does not establish biblical truth or authorize a change to GUA-W.

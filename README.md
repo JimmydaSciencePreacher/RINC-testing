@@ -120,6 +120,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-024F-REVELATION-22-FINAL-INHERITANCE-SERVICE-REIGN.md` — Revelation 22:1–5 investigation of the river, tree of life, no curse, service, divine presence/name/light, and received everlasting reign.
 - `TESTS/REGRESSION/REGRESSION-024G-CUMULATIVE-CLAIM-AND-RECORD-AUDIT.md` — post-freeze audit of source support, relationship direction, unresolved scope, 024C record completeness, and next correction actions.
 - `TESTS/REGRESSION/REGRESSION-024H-POST-FREEZE-ROUTE-AND-LEDGER-RECONSTRUCTION.md` — reconstructed backward/forward routes, directed ledger, continuity audit, source gaps, and post-freeze wording corrections; does not modify 024A.
+- `TESTS/REGRESSION/REGRESSION-024I-PRIMARY-TEXT-RETRIEVAL-ABRAHAMIC-DAVIDIC-SUCCESSION.md` — KJV source pass covering Isaac/Ishmael, Abraham's oath, Isaac's reaffirmation, David/Solomon succession and building responsibility, Christ's Davidic throne, and Gentile blessing through Christ.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

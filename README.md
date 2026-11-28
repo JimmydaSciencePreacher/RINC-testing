@@ -126,7 +126,7 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-024J-B-SEALED-EVALUATOR.md` — sealed scoring guide; keep sealed until the first answer is frozen.
 - `TESTS/REGRESSION/REGRESSION-024J-C-RUN-RECORD.md` — run metadata, verbatim-answer freeze, separate Stage 2 response, scoring, and correction record.
 - `TESTS/REGRESSION/REGRESSION-024J-D-STAGED-TRANSFER-CHALLENGE.md` — release only after the 024J-A first answer is frozen; tests transfer to a fictional stewardship succession.
-- `TESTS/REGRESSION/REGRESSION-024J-E-ISOLATION-EXECUTION-PROTOCOL.md` — defines isolation levels, source-access provenance, operator checklist, and limits on blind-run claims.
+- `TESTS/REGRESSION/REGRESSION-024J-E-ISOLATION-EXECUTION-PROTOCOL.md` — defines isolation levels, source-access provenance, public KJV retrieval conditions, same-session sequential transfer, operator checklist, and limits on blind-run claims.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

@@ -283,3 +283,14 @@
 - Designed separate source-only, map-assisted, and correction-retention passes; specified evidence preservation, critical failures, and scoring.
 - No test score assigned; isolated execution pending.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-017 split into test prompt and evaluator record
+
+- Identified answer-key leakage risk in the original combined protocol.
+- Created `TESTS/REGRESSION/REGRESSION-017A-BLIND-TEST-PROMPT.md`, containing only the model-facing investigation instruction and reporting requirements.
+- Created `TESTS/REGRESSION/REGRESSION-017B-EVALUATOR-RECORD.md`, containing source-route comparison anchors, critical-failure checks, 20-point scoring rubric, and correction procedure.
+- Kept the evaluator record separate; it must not be supplied before the first-pass response is frozen.
+- Updated README and test register to make the separation and next action explicit.
+- Blind execution remains pending; the present session is context-contaminated.
+- No GUA-W architecture changes.

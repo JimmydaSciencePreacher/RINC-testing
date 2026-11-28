@@ -2,7 +2,7 @@
 
 **Status:** Not run  
 **Prompt:** 024J-A  
-**Evaluator:** 024J-B (sealed until first answer frozen)  
+**Evaluator:** 024J-B (sealed until both stage responses are frozen)  
 **Test specification:** 024J  
 **Independence level:** To be assigned only after actual session conditions are documented.
 
@@ -26,7 +26,7 @@
 
 ## Verbatim first response
 
-[Paste the complete first response here before opening 024J-B. Do not edit.]
+[Paste the complete first response here. Freeze it before releasing 024J-D; do not edit.]
 
 ## Freeze record
 

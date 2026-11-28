@@ -271,3 +271,15 @@
 - Applied the Triple Constraint within scope; no scientific mechanism claimed and no GUA-W architecture changes.
 - No numerical score assigned; reduced-prompt rerun pending; L3/L4 not established.
 - Selected REGRESSION-017 as a candidate for reassessment, not as an automatic next test.
+
+
+## 2026-11-27 — REGRESSION-017 blind reconstruction protocol prepared
+
+- Inspected the RINC operating protocol, test register, README, REGRESSION-005, REGRESSION-012, REGRESSION-015, and REGRESSION-016.
+- Confirmed REGRESSION-005 and REGRESSION-012 already cover the seven overcomer promises; repeating that comparison would be redundant.
+- Selected a controlled reduced-prompt reconstruction of REGRESSION-016 as the higher-value next capability test.
+- Created `TESTS/REGRESSION/REGRESSION-017-BLIND-RECONSTRUCTION-PROTOCOL.md`.
+- Explicitly recorded that the current session is context-contaminated and cannot honestly count as a blind or independent rerun.
+- Designed separate source-only, map-assisted, and correction-retention passes; specified evidence preservation, critical failures, and scoring.
+- No test score assigned; isolated execution pending.
+- No GUA-W architecture changes.

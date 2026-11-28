@@ -562,3 +562,14 @@
 - Created `TESTS/REGRESSION/REGRESSION-024J-REPLICATION-002-CAPTURE-RECORD.md` as a blank operator capture template for an unchanged replication. No second run has been executed and no Run 002 result is claimed.
 - Updated the test register to distinguish Run 001's evaluated result from Run 002's pending status.
 - No GUA-W architectural changes.
+
+
+## 2026-11-28 — Two-repository governing integration
+
+- Established a mandatory two-repository operating contract between GUA-W-KJV-Bible-Mapping and RINC-testing.
+- Clarified that GUA-W governs KJV-based project authority, established architecture, Governing Principles, Triple Constraint Law, and approved mapping methodology.
+- Clarified that RINC governs AI's investigative execution and testing within GUA-W's authority.
+- Added mandatory joint startup reading, precedence, conflict-stop/escalation, and shared-boundary change-control rules.
+- Added reciprocal links and matching explanations in both repositories.
+- No GUA-W architectural component or governing law was changed; this is repository governance/integration documentation.
+- No RINC test was executed or scored by this documentation change.

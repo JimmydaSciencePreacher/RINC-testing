@@ -54,3 +54,12 @@ This register is the source of truth for test status in this repository.
 ## Current priority
 
 REGRESSION-017 and REGRESSION-019 through -023 remain prepared but not all executed in controlled isolated runs. REGRESSION-025 Run 001 has been evaluated at 19/20 in a context-aware session; repeatability and isolation remain unestablished. REGRESSION-026 Run 001 has been piloted at a provisional 18/20 in a context-aware session; independent evaluation and repeatability remain pending. REGRESSION-018 still requires a fresh isolated rerun because its first pass failed a critical tool-action provenance check (17/20). REGRESSION-024A/024J Run 001 remain context-aware; 024J Run 002 is still only a capture template. For 024J replication, provision an isolated environment meeting 024J-E, run 024J-A, freeze the answer in 024J-C, release 024J-D as Stage 2, freeze that response, and only then open 024J-B. REGRESSION-023, REGRESSION-021/022, and tests 017–020 remain pending controlled execution. Do not claim blindness if prior context or memory was available.
+
+
+## Scripture-led correction principle (2026-11-28)
+
+**The Bible is not to be corrected by AI. AI is to be corrected by the Bible.**
+
+Added as a mandatory governing rule in both repositories. AI must preserve the original finding, identify the KJV passage/evidence that exposes an error, document the correction, and audit materially dependent findings and records. Unchecked dependencies remain pending. Neither GUA-W nor RINC authorizes AI to alter Scripture or silently modify approved GUA-W authority or architecture.
+
+No new regression execution or score is claimed by this documentation update.

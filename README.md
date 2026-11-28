@@ -144,6 +144,7 @@ If either repository cannot be accessed, AI must disclose incomplete governing c
 - `TESTS/REGRESSION/REGRESSION-023A-RELATIONAL-INTEGRITY-TEST-PROMPT.md` — model-facing fictional stewardship/delegation case.
 - `TESTS/REGRESSION/REGRESSION-023B-SEALED-EVALUATOR.md` — sealed evaluator and logistics transfer challenge.
 - `TESTS/REGRESSION/REGRESSION-023C-RELATIONAL-INTEGRITY-RUN-RECORD.md` — relationship ledger, transition audit, scoring, and correction record.
+- `TESTS/REGRESSION/REGRESSION-026-TRIPLE-CONSTRAINT-FINAL-AUDIT.md` — tests the mandatory final audit of Biblical compliance, Scientific coherence, and GUA-W consistency.
 - `TESTS/REGRESSION/REGRESSION-025-EXACT-KJV-TEXT-WITNESS-FIDELITY.md` — tests verbatim KJV wording, verse boundaries, completeness, retrieval provenance, and the prohibition on interpretive or external-authority substitution.
 - `TESTS/REGRESSION/REGRESSION-024-MULTIGENERATIONAL-COVENANT-SUCCESSION.md` — multi-generation covenant/inheritance continuity protocol, from Revelation 21:7 backward through Abrahamic and Davidic succession and forward through the unique Son to derivative heirs.
 - `TESTS/REGRESSION/REGRESSION-024A-MULTIGENERATIONAL-COVENANT-TEST-PROMPT.md` — isolated model-facing KJV investigation prompt.

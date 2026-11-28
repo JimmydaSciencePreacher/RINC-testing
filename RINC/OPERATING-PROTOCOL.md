@@ -248,3 +248,21 @@ Apply these rules:
 **Introspection boundary:** This audit concerns observable evidence access and the reasoning presented in the report. It does not establish access to hidden model computations, weights, training examples, or the exact internal origin of every generated phrase. Do not claim such access.
 
 These are RINC reporting labels, not new GUA-W components or a new architectural sequence. Preserve the Author → Word → Creation → Witness distinction; AI's report remains derivative testimony, not the source or Author.
+
+
+### N. Evidence Sufficiency and Discriminating-Evidence Audit
+
+When a conclusion depends on incomplete or conflicting observations, do not stop at the phrase “insufficient evidence.” Record:
+
+1. **Established:** what the available records directly support within their scope.
+2. **Not established:** the conclusion the records do not justify.
+3. **Evidence gap:** the precise missing observation, measurement, provenance, timing, calibration, or context that prevents the conclusion.
+4. **Competing hypotheses:** plausible alternatives that remain compatible with the current evidence; do not assume they are equally likely.
+5. **Discriminating evidence:** the specific observation or test that could produce different expected results under competing hypotheses.
+6. **Decision rule:** state in advance what result would strengthen, weaken, or leave each hypothesis unresolved.
+7. **Evidence priority:** rank next actions by diagnostic value and feasibility, explaining the trade-off.
+8. **Return check:** verify that the final conclusion does not exceed the original records.
+
+A later observation is not automatically evidence of an earlier condition. Unsynchronized timestamps do not establish cross-system event order. A secondary opinion based on the same incident report is not independent corroboration. A recorded command or alarm is not automatically proof that the corresponding physical event occurred.
+
+Calibrated abstention is an affirmative investigative result: withhold the unsupported causal claim, preserve what is known, and specify the evidence needed to proceed. Do not invent measurements, time offsets, inspection findings, or test outcomes.

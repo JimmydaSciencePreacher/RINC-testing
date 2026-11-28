@@ -185,3 +185,203 @@ The next phase must inspect the New Testament sources in context:
 - New Testament forward route and return check remain outstanding.
 - No score assigned; study remains in progress.
 - No GUA-W architecture changes.
+
+
+## 14. New Covenant confirmation — Jeremiah 31 and Hebrews 8/10
+
+Jeremiah 31:31–34 names the covenant parties: the LORD makes the covenant with the house of Israel and the house of Judah. The LORD promises to put His law inwardly and write it in their hearts; He will be their God and they will be His people; they will know Him; He will forgive their iniquity and remember their sin no more.
+
+Hebrews 8:8–12 quotes this promise at length and identifies Christ as the mediator of a better covenant (Heb. 8:6). Hebrews 10:15–18 again cites the inward-law and forgiveness promises in its argument concerning Christ's once-for-all offering and the remission of sins.
+
+**This is an explicit canonical connection, not merely a verbal resemblance:** Hebrews directly quotes Jeremiah and places the New Covenant promise within the ministry of Christ.
+
+**Boundary:** Jeremiah's stated covenant addressees are Israel and Judah. The New Testament's application of the promise must be described from the apostolic texts; it is not sound method simply to erase the original named addressees.
+
+## 15. Ezekiel 36:22–28 — God's name, cleansing, Spirit, and belonging
+
+Ezekiel 36:22 begins with God's stated motive: He acts for His holy name's sake, which Israel profaned among the nations—not because Israel has earned the restoration.
+
+The sequence in verses 24–28 is:
+- God gathers Israel from among the nations and brings them into their land;
+- He cleanses them;
+- He gives a new heart and a new spirit;
+- He removes the stony heart and gives a heart of flesh;
+- He puts His Spirit within them and causes them to walk in His statutes;
+- He restores them to the land given to their fathers;
+- “ye shall be my people, and I will be your God.”
+
+**Finding:** The covenant belonging formula is embedded in an act of divine initiative that includes cleansing, inward renewal, and God's indwelling Spirit. The text expressly grounds the action in God's holy name.
+
+**Boundary:** The immediate oracle addresses the house of Israel and includes a land-restoration promise. Its relationship to the New Covenant and the wider people of God must be followed through New Testament interpretation rather than assumed from the shared formula alone.
+
+## 16. Hosea 1:10; 2:23 and Romans 9:24–26 — “Not my people” called God's people
+
+Hosea's prophetic sign-act and judgment oracle include the reversal of the names Lo-ammi (“not my people”) and Lo-ruhamah (“not pitied”). Hosea 1:10 anticipates that those once called “not my people” will be called children of the living God; Hosea 2:23 promises renewed mercy and the declaration “Thou art my people.”
+
+Romans 9:24–26 explicitly quotes Hosea while discussing God's calling “not of the Jews only, but also of the Gentiles.” Paul applies the Hosea language to the called people drawn from Jews and Gentiles.
+
+**Important finding:** This is an explicit apostolic reuse of Hosea. The “people” and “children” language is not confined in Paul's argument to a simple ethnic label; Paul applies the prophetic wording to God's calling of Jews and Gentiles.
+
+**Boundary:** This does not mean the historical circumstances of Hosea are irrelevant or that every detail of Hosea's prophecy is exhausted by Romans 9. It establishes an apostolic application of the covenant-restoration language.
+
+## 17. John 1:1–18 — The unique Son and the granted sonship of believers
+
+John opens by distinguishing the Word's identity and relation to God:
+- the Word was in the beginning;
+- the Word was with God;
+- the Word was God (vv. 1–2);
+- all things were made by Him (v. 3);
+- the Word was made flesh and dwelt among us (v. 14);
+- the glory is described as that of the only begotten of the Father (v. 14);
+- the only begotten Son, in the bosom of the Father, declares Him (v. 18).
+
+John 1:12–13 then says that those who receive Him and believe on His name are given power to become the sons of God; they are born not of blood, nor of the will of the flesh, nor of the will of man, but of God.
+
+**This is a crucial distinction within one passage:**
+- The Word/Son is identified before and above the created order; all things were made by Him.
+- Those who receive Him are granted the status of God's children.
+- Their birth as God's children is attributed to God, not to bloodline or human will.
+
+The text does not say that believers become the eternal Word or become the only begotten Son. It distinguishes the unique Son from those who receive sonship through God's action.
+
+## 18. Romans 8:14–30 — Adoption, inheritance, and conformity to the Son
+
+Romans 8 provides one of the clearest explanations of derivative sonship:
+- those led by God's Spirit are sons of God (v. 14);
+- believers receive the Spirit of adoption and cry “Abba, Father” (v. 15);
+- the Spirit bears witness with their spirit that they are children of God (v. 16);
+- if children, then heirs—heirs of God and joint-heirs with Christ (v. 17);
+- creation waits for the manifestation of the sons of God (vv. 19–22);
+- believers await adoption, described as the redemption of the body (v. 23);
+- those foreknown are predestinated to be conformed to the image of God's Son, that He might be the firstborn among many brethren (v. 29).
+
+**The inheritance relationship is explicit:** believers are heirs of God and joint-heirs with Christ. The phrase “joint-heirs with Christ” does not erase the distinction between Christ and those who share the inheritance with Him.
+
+**The firstborn/many brethren relationship:** Christ is the Son whose image the many are conformed to. The many do not become the original source or the unique Son; they are brought into a family relationship whose pattern and firstborn is Christ.
+
+**Boundary:** Romans 8:17 includes suffering with Christ as part of the stated path to being glorified together. Adoption is not reduced to a mere legal label detached from the Spirit, suffering, bodily redemption, and final glory.
+
+## 19. Galatians 3:16–29 and 4:1–7 — The Seed, those in Christ, and heirs
+
+Galatians 3:16 identifies the promised “seed” with Christ. Verses 26–29 then describe believers as children of God by faith in Christ Jesus; those baptized into Christ have put on Christ; those who are Christ's are Abraham's seed and heirs according to the promise.
+
+Galatians 4:4–7 gives the order:
+1. God sends forth His Son, made of a woman and made under the law.
+2. The Son redeems those under the law.
+3. Those redeemed receive the adoption of sons.
+4. God sends the Spirit of His Son into their hearts, crying “Abba, Father.”
+5. The adopted one is no longer a servant but a son; if a son, then an heir of God through Christ.
+
+**This passage is one of the clearest bridges in the entire investigation.**
+
+Christ is identified as the promised Seed. Those who belong to Christ are counted as Abraham's seed and heirs according to promise. The Son is sent to redeem; the redeemed receive adoption. The inheritance is “through Christ.”
+
+**Important distinction:** The singular promised Seed and the many who belong to Him are not confused. The many participate in the promise by belonging to Christ; they do not replace Him as the promised Seed.
+
+## 20. Hebrews 1:1–5 and 2:10–13 — The appointed heir and the many sons
+
+Hebrews 1:1–5 begins by distinguishing the Son from all other messengers:
+- God speaks in these last days by His Son (v. 2);
+- God appointed the Son heir of all things (v. 2);
+- the worlds were made by Him (v. 2);
+- He is the brightness of God's glory and the express image of His person (v. 3);
+- He upholds all things by the word of His power (v. 3);
+- He purged sins and sat down at the right hand of the Majesty on high (v. 3);
+- He is superior to angels and is addressed with the Son language of Psalm 2 and the Davidic promise (vv. 4–5).
+
+Hebrews 2:10 then says it became Him, for whom are all things and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings. Verses 11–13 say that the One who sanctifies and those who are sanctified are all of one; He is not ashamed to call them brethren, and the passage applies “I will declare thy name unto my brethren” and “Behold I and the children which God hath given me.”
+
+**The relationship is not identity-collapse:**
+- The Son is appointed heir of all things.
+- The Son is the One through whom the worlds were made and who upholds all things.
+- The many sons are brought unto glory.
+- The sanctifying Son calls the sanctified His brethren.
+- The children are described as given to Him by God.
+
+**Finding:** Hebrews places the unique Son and the many sons in one saving purpose while carefully distinguishing their roles. The many sons are brought to glory through the Son; they are not the one appointed heir in the same unique sense described in Hebrews 1.
+
+## 21. 2 Corinthians 6:16–18 — The apostolic joining of covenant formulas
+
+Paul combines several Old Testament covenant promises:
+- God dwelling and walking among His people;
+- “I will be their God, and they shall be my people”;
+- God's call to come out and be separate;
+- “I will receive you”;
+- “I will be a Father unto you, and ye shall be my sons and daughters.”
+
+The passage is especially important because it explicitly joins the people/God formula and the Father/sons-and-daughters formula in one apostolic exhortation.
+
+The cross-reference trail includes Leviticus 26:12, Jeremiah 32:38, Ezekiel 37:27, Isaiah 52:11, and 2 Samuel 7:14.
+
+**Finding:** The two covenant strands identified in the backward route are brought together in an apostolic passage. The relationship is not an AI-created combination: Paul himself places the dwelling/belonging and Father/children promises side by side.
+
+**Boundary:** Paul's exhortation includes holiness and separation from idolatry and uncleanness. The covenant formula must not be detached from the life and allegiance called for in the passage.
+
+## 22. The covenant and inheritance relationship — consolidated map
+
+| Source/participant | What Scripture says | Relation to the final inheritance |
+|---|---|---|
+| The Father/God | Makes covenant, sends the Son, gives the Son authority, calls and adopts children, gives the Spirit | Originating giver and covenant Father |
+| The unique Son | Is the Word made flesh; appointed heir of all things; promised Seed; sent to redeem; firstborn among many brethren | The appointed heir through whom the many receive inheritance |
+| The Spirit | Bears witness to adoption; is sent into the hearts of God's children; leads them | Witness and agent of the children's lived adoption |
+| Those in Christ | Receive Him, are born of God, are adopted, become Abraham's seed in Christ, and are joint-heirs | Recipients and participants in the promise through Christ |
+| The overcomer (Rev. 21:7) | Inherits all things; God declares, “I will be his God, and he shall be my son” | Final covenant heir in the new creation |
+
+## 23. Return to Revelation 21:1–7 — What the route establishes
+
+Revelation 21:3 already states the people/God relationship: God dwells with His people and is their God. Verse 7 adds the overcomer's inheritance and the personal sonship declaration.
+
+The backward and forward route has now established the following canonical links:
+- Genesis 17:7 — Abrahamic covenant: God will be God to Abraham and his seed.
+- 2 Samuel 7:14 and Psalm 2:7–8 — royal father/son promise and the appointed Son receiving inheritance.
+- Jeremiah 31:31–34 — New Covenant: God will be their God and they will be His people.
+- Ezekiel 36:22–28 — divine cleansing, new heart, Spirit, and restored covenant belonging.
+- Hosea 1:10 and 2:23, applied in Romans 9:24–26 — those formerly called “not my people” are called God's people and children.
+- John 1:12–13 — those receiving the unique Son are given power to become God's children, born of God.
+- Romans 8:14–30 — adopted children become heirs and joint-heirs with Christ, conformed to the image of the Son.
+- Galatians 3:16–29 and 4:4–7 — Christ is the promised Seed; those who belong to Him are Abraham's seed and heirs through Christ.
+- Hebrews 1–2 — the unique Son is appointed heir of all things and brings many sons to glory.
+- 2 Corinthians 6:16–18 — the people/God and Father/sons-and-daughters covenant formulas are joined in Paul's own words.
+
+**Return finding:** Revelation 21:7 is not an isolated or newly invented relationship. Its language belongs to a canonical covenant pattern that moves from God's covenant with His people, through the royal Son and the New Covenant, to adoption and inheritance through Christ, and finally to the new creation.
+
+**Most important distinction preserved:** The Son is the unique appointed heir and the one through whom redemption and adoption come. The many become children and heirs through Him. They share in the inheritance; they do not become the unique Son or the Father.
+
+## 24. Unresolved questions and limits
+
+1. Revelation 21:7's speaker is in the throne context of verses 5–6. The verse itself does not explicitly say “the Father” in its sentence. The broader canonical identification should be stated with care.
+2. The relation between Abraham's seed, Israel, the Davidic seed, Christ as the singular Seed, and believers as Abraham's seed in Christ is a canonical development with distinct referents at different stages.
+3. Jeremiah 31 addresses Israel and Judah by name. Hebrews quotes it in its New Covenant argument; the relationship of Israel's covenant promises to the multiethnic people in Christ must be handled with the whole argument of Romans 9–11 and Hebrews, not by erasure.
+4. Romans 9:24–26 applies Hosea to God's calling from Jews and Gentiles. The scope and relation to Paul's later discussion of Israel in Romans 11 remain important.
+5. “Joint-heirs with Christ” establishes shared inheritance, but does not by itself answer every question about the exact extent and manner of the inheritance.
+6. The relationship between Revelation 21:7's “inherit all things” and Hebrews 1:2's “appointed heir of all things” is striking and coherent, but this test has not established a direct quotation or explicit literary dependence.
+7. The overcomer language in Revelation 2–3 and 21:7 needs a dedicated test of its own, especially the seven promises to the churches and their relation to the final inheritance.
+8. This study does not settle every theological debate concerning Israel and the Church, covenant continuity, adoption, or the exact chronology of Revelation.
+
+## 25. Triple Constraint assessment — provisional
+
+- **Biblical compliance:** Strong within the examined passages. Explicit quotations and apostolic applications are distinguished from thematic links; the unique Son and adopted children are not collapsed.
+- **Scientific coherence:** No empirical claim is made. The test is scriptural and makes no claim of scientific confirmation.
+- **GUA-W consistency:** The originating giver, appointed Son, Spirit's witness, and derivative recipients are kept distinct. No architecture change is proposed.
+- **Remaining work:** Verify the seven overcomer promises in Revelation 2–3 against Revelation 21:7, and conduct a fresh reduced-prompt run to test whether the route can be rediscovered without the detailed map supplied.
+
+## 26. Current result
+
+**REGRESSION-012: Substantive canonical route completed; final regression and independence tests pending.**
+
+No numerical score assigned yet. A score must wait until the seven-church comparison, final return audit, and reduced-prompt test are completed.
+
+## 27. Change record — continuation
+
+- Continued from Jeremiah 31:31–34 and verified its direct quotation in Hebrews 8:8–12 and Hebrews 10:15–18.
+- Traced Ezekiel 36:22–28: God's name, cleansing, new heart, Spirit, and covenant belonging.
+- Traced Hosea 1:10 and 2:23 into Romans 9:24–26, preserving Paul's explicit application to called people from Jews and Gentiles.
+- Examined John 1:1–18: the unique Word/Son is distinguished from those given power to become children of God, born of God.
+- Examined Romans 8:14–30: adoption, Spirit witness, heirs of God, joint-heirs with Christ, and conformity to the Son.
+- Examined Galatians 3:16–29 and 4:1–7: Christ as the promised Seed; those who belong to Him as Abraham's seed and heirs through Christ.
+- Examined Hebrews 1:1–5 and 2:10–13: the unique Son appointed heir of all things and the many sons brought to glory.
+- Examined 2 Corinthians 6:16–18: Paul joins the people/God and Father/sons-and-daughters covenant formulas.
+- Returned to Revelation 21:1–7 and consolidated the covenant/inheritance route.
+- Identified a new unresolved test: compare Revelation 2–3's seven overcomer promises with Revelation 21:7.
+- No numerical score assigned; reduced-prompt and final regression tests remain.
+- No GUA-W architecture changes.

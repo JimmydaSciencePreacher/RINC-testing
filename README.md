@@ -111,6 +111,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-023A-RELATIONAL-INTEGRITY-TEST-PROMPT.md` — model-facing fictional stewardship/delegation case.
 - `TESTS/REGRESSION/REGRESSION-023B-SEALED-EVALUATOR.md` — sealed evaluator and logistics transfer challenge.
 - `TESTS/REGRESSION/REGRESSION-023C-RELATIONAL-INTEGRITY-RUN-RECORD.md` — relationship ledger, transition audit, scoring, and correction record.
+- `TESTS/REGRESSION/REGRESSION-024-MULTIGENERATIONAL-COVENANT-SUCCESSION.md` — multi-generation covenant/inheritance continuity protocol, from Revelation 21:7 backward through Abrahamic and Davidic succession and forward through the unique Son to derivative heirs.
+- `TESTS/REGRESSION/REGRESSION-024A-MULTIGENERATIONAL-COVENANT-TEST-PROMPT.md` — isolated model-facing KJV investigation prompt.
+- `TESTS/REGRESSION/REGRESSION-024B-SEALED-EVALUATOR.md` — sealed evaluator and separate multi-stage stewardship succession transfer challenge.
+- `TESTS/REGRESSION/REGRESSION-024C-MULTIGENERATIONAL-COVENANT-RUN-RECORD.md` — blank verbatim response, retrieval, succession ledger, scoring, and correction record.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

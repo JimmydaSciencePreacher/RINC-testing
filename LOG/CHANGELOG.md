@@ -486,3 +486,15 @@
 - Created `TESTS/REGRESSION/REGRESSION-024I-PRIMARY-TEXT-RETRIEVAL-ABRAHAMIC-DAVIDIC-SUCCESSION.md`.
 - This is context-aware source retrieval, not blind rediscovery; 024A and 17/20 unchanged.
 - No GUA-W architectural changes.
+
+
+## 2026-11-28 — REGRESSION-024J recipient/mediator/ultimate-beneficiary test package
+
+- Identified a remaining relational risk: flattening initial promise recipient, promised Seed, mediator, wider beneficiary, and derivative heir into one linear succession chain.
+- Created `TESTS/REGRESSION/REGRESSION-024J-RECIPIENT-MEDIATOR-ULTIMATE-BENEFICIARY.md` as the test design.
+- Created separate model-facing prompt `024J-A`, sealed evaluator/transfer challenge `024J-B`, and blank run/freeze record `024J-C`.
+- Centered the investigation on Galatians 3:6–29 and the Genesis promise route, with Galatians 4, Romans 4 and 8 as supporting passages.
+- Explicitly requires the model to distinguish God's grant, Abraham's reception, Isaac's covenant line, Christ as the singular Seed, Christ's mediating/redemptive action, Gentile blessing, and derivative son/heir status.
+- Test package is prepared but not executed. Evaluator must remain sealed until the first answer is frozen.
+- Updated README and test register.
+- No GUA-W architectural changes.

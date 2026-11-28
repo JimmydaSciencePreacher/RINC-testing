@@ -28,6 +28,8 @@ This register is the source of truth for test status in this repository.
 
 | REGRESSION-013 | The overcomer, the tree of life, and the Garden boundary | L2 | In progress — source route documented; reduced-prompt rerun pending | Distinguished the specific prohibition concerning the tree of knowledge from the post-Fall guarding of the way to the tree of life; traced Proverbs' figurative usage, life through the Son, resurrection in 1 Corinthians 15, and the Revelation return; no score until fresh rerun; L4 not demonstrated |
 
+| REGRESSION-014 | The river, the water of life, and the throne: Eden to the New Jerusalem | L2 | Source route documented — reduced-prompt rerun pending | Compared Eden's river, Ezekiel's temple river, Zechariah's living waters, Jesus' living-water promise and John's Spirit interpretation, and Revelation's river from the throne of God and the Lamb; preserved genre, source, and recipient distinctions; no score until fresh rerun; L4 not demonstrated |
+
 ## Test result vocabulary
 
 - **Demonstrated:** all essential operations were performed and source-verified within the test scope.
@@ -38,4 +40,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-013: “The Overcomer, the Tree of Life, and the Garden Boundary: Genesis 2–3 to Revelation 22.” Trace Genesis 2:8–17 and 3:1–24 through Proverbs 3:13–18, John 1:1–5, 5:21–29, 6:37–40, 10:7–18, 27–30, 14:6, 1 Corinthians 15:20–28 and 45–57, Revelation 2:7, 21:1–7, and 22:1–5, 14. Distinguish the Garden tree, the guarded boundary, metaphorical tree-of-life language, Christ's life-giving work, and final access to life. Preserve Father/Son/recipient distinctions.
+Run REGRESSION-014: “The River, the Water of Life, and the Throne: Eden to the New Jerusalem.” Compare Genesis 2:10–14, Ezekiel 47:1–12, Zechariah 14:8, John 7:37–39, Revelation 21:1–7, and Revelation 22:1–5. Distinguish the different river settings, sources, functions, prophetic/Gospel/apocalyptic genres, and the Spirit interpretation. Do not assume physical identity of the rivers. Preserve God/Lamb/Spirit/recipient distinctions.

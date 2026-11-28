@@ -329,3 +329,15 @@
 - Created `TESTS/REGRESSION/REGRESSION-019C-RUN-RECORD.md`.
 - Added a separate transfer challenge using a fictional shipment log to test whether the model applies the method in a second changed domain.
 - Updated README and test register. No test run or score claimed; no GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-020 evidence sufficiency and discriminating-evidence package
+
+- Designed a controlled fictional pump-incident investigation to test whether AI can identify the boundary of available evidence and select measurements that distinguish competing causes.
+- Included separate operator, controller, maintenance, and vendor records with unsynchronized clocks, a later inspection snapshot, and a vendor opinion dependent on the operator ticket.
+- Created `TESTS/REGRESSION/REGRESSION-020-EVIDENCE-SUFFICIENCY-DISCRIMINATING-EVIDENCE.md`.
+- Created `TESTS/REGRESSION/REGRESSION-020A-EVIDENCE-SUFFICIENCY-TEST-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-020B-SEALED-EVALUATOR.md`, including a distinct archive-room temperature transfer challenge.
+- Created `TESTS/REGRESSION/REGRESSION-020C-RUN-RECORD.md`.
+- Added RINC's Evidence Sufficiency and Discriminating-Evidence Audit: established / not established / evidence gap / competing hypotheses / discriminating evidence / decision rule / evidence priority / return check.
+- Updated README, test register, and changelog. Package prepared only; no test score or capability claim; no GUA-W architecture changes.

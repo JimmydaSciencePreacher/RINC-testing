@@ -551,3 +551,14 @@
 - Updated 024J-C's evaluator status and first-response freeze instruction to match the two-stage sequence.
 - Removed a duplicate provenance bullet from 024J-A and retained one complete retrieval-versus-recall disclosure requirement.
 - No execution performed; 024J remains pending.
+
+## 2026-11-28 — REGRESSION-024J Run 001 evaluation and replication preparation
+
+- Received and preserved the two submitted response artifacts for 024J-A and 024J-D; independently calculated SHA-256 fingerprints and recorded them in the 024J execution review and run record.
+- Evaluated Stage 1 at 17/20. The response preserved the central grantor, recipient, Isaac/Ishmael, singular Seed, mediator, and beneficiary distinctions, but did not establish the explicit Isaac-to-Jacob route; exact live-retrieval provenance was not supplied.
+- Evaluated Stage 2 transfer as demonstrated with qualifications: the response distinguished original ownership, institutional stewardship, individual custody, successor stewardship, and public beneficiaries in the fictional archive case.
+- Classified independence as **Not established**. Provider/model identity, account/session isolation, memory/custom-instruction status, repository access conditions, retrieval logs, and authenticated freeze chronology were not independently documented.
+- Created `TESTS/REGRESSION/REGRESSION-024J-EXECUTION-REVIEW-001.md` and updated `TESTS/REGRESSION/REGRESSION-024J-C-RUN-RECORD.md` with bounded findings. Frozen response files remain original conversation attachments; the repository records their filenames and hashes but does not claim to contain full verbatim response bodies.
+- Created `TESTS/REGRESSION/REGRESSION-024J-REPLICATION-002-CAPTURE-RECORD.md` as a blank operator capture template for an unchanged replication. No second run has been executed and no Run 002 result is claimed.
+- Updated the test register to distinguish Run 001's evaluated result from Run 002's pending status.
+- No GUA-W architectural changes.

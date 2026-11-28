@@ -459,3 +459,17 @@
 - Created `TESTS/REGRESSION/REGRESSION-024G-CUMULATIVE-CLAIM-AND-RECORD-AUDIT.md`.
 - Overall result: context-aware and partially demonstrated; blind rediscovery not tested.
 - No GUA-W architectural changes.
+
+
+## 2026-11-27 — REGRESSION-024H post-freeze route and ledger reconstruction
+
+- Reconstructed the ordered backward route from Revelation 21:7 through the New Testament, Davidic strand, and Abrahamic promise.
+- Reconstructed the forward route and directed grantor/recipient/successor/beneficiary ledger.
+- Added continuity/change audit and lateral role distinctions.
+- Explicitly labeled this as post-freeze reorganization of existing response/study material, not fresh source retrieval and not a blind run.
+- Preserved original 024A response and 17/20 score unchanged.
+- Listed remaining source gaps: Gen. 21:12–13; 22:15–18; 26:2–5; 1 Kings 1–2, 5–8; Luke 1:31–33; Acts 13:22–23; Gal. 3:8,14; and Rev. 13 for the Rev. 15 inference.
+- Added precise wording cautions for Rev. 5:9–10 textual variants, Rev. 7 group labels, Rev. 22:3 synthesis, and the distinction between “overcomer,” “servants,” and “sons.”
+- Created `TESTS/REGRESSION/REGRESSION-024H-POST-FREEZE-ROUTE-AND-LEDGER-RECONSTRUCTION.md`.
+- Overall result remains partially demonstrated/context-aware; no blind pass or independent reliability claim.
+- No GUA-W architectural changes.

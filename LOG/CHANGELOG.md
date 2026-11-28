@@ -615,3 +615,14 @@
 - Any applicable failure rejects; material unresolved checks hold; justified Not applicable is not a Pass.
 - Clarified scientific coherence versus confirmation, source integrity, and that RINC evaluates process without replacing GUA-W authority.
 - Added REGRESSION-026 to test application and reporting of the final audit.
+
+
+## 2026-11-28 — REGRESSION-025 Run 001 exact KJV witness evaluation
+
+- Executed the three-passage exact-text task in a context-aware session: Genesis 1:1; Genesis 2:1–3; John 6:37–40.
+- Retrieved and inspected Bible Gateway KJV source results for all three references and compared the frozen quotation wording, verse order/boundaries, and completeness.
+- No transcription discrepancy or critical failure was identified.
+- Scored 19/20: nine dimensions scored 2; repeatability scored 1 because only one fully preserved and evaluated run is available.
+- Created `TESTS/REGRESSION/REGRESSION-025-RUN-001-CONTEXT-AWARE.md` and updated the test register.
+- Classified the run as context-aware, not blind, isolated, or independent. A fresh controlled repeat remains necessary; no “without fail” or general reliability claim is made.
+- No GUA-W architecture or governing law was changed.

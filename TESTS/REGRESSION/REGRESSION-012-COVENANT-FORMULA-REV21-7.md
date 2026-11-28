@@ -385,3 +385,90 @@ No numerical score assigned yet. A score must wait until the seven-church compar
 - Identified a new unresolved test: compare Revelation 2–3's seven overcomer promises with Revelation 21:7.
 - No numerical score assigned; reduced-prompt and final regression tests remain.
 - No GUA-W architecture changes.
+
+
+## 28. Seven overcomer promises — Revelation 2–3 returned to Revelation 21–22
+
+The repeated recipient in the seven church messages is “he that overcometh.” The final return check compares those promises with the new creation.
+
+| Promise | Initial text | Final connection | Strength |
+|---|---|---|---|
+| Tree of life | Rev. 2:7 | Rev. 22:2, 14 | Explicit image and phrase |
+| Not hurt by second death | Rev. 2:11 | Rev. 20:6; 21:7–8 | Explicit |
+| Hidden manna, white stone, new name | Rev. 2:17 | Rev. 21:11–21; 22:4 | Partial/thematic; hidden manna has no explicit restatement |
+| Authority over nations; morning star | Rev. 2:26–28 | Rev. 20:4; 22:5, 16 | Strong; authority granted by Christ, morning star identified as Jesus |
+| White raiment; book of life; confession before Father | Rev. 3:5 | Rev. 19:7–8; 21:27 | Strong; book of life explicit |
+| Pillar in God's temple; God's and city's name | Rev. 3:12 | Rev. 21:2, 22; 22:4 | Strong thematic/wording correspondence |
+| Sit with Christ on His throne | Rev. 3:21 | Rev. 20:4; 22:5 | Strong; participation in Christ's granted reign |
+
+The promises are not all fulfilled by identical mechanisms or repeated with identical wording. The hidden manna and white stone, in particular, should not be assigned an exact final-city counterpart without textual evidence. The tree of life, second death, book of life, divine name, and reign have much stronger final-chapter correspondences. The KJV wording of the promises is available together in the seven-church passage. [KJV text](https://www.biblegateway.com/passage/?search=Revelation+2%3A7%2C+11%2C+17%2C+26%3B+3%3A5%2C+12%2C+21%3B+21%3A7&version=KJV)
+
+### The decisive role relationship — Revelation 2:26–28 and 3:21
+
+Revelation 2:27 says the overcomer receives authority “even as I received of my Father.” Revelation 3:21 says Christ overcame and is seated with His Father, then promises the overcomer a place with Him on His throne.
+
+The order is explicit:
+1. The Father is the source from whom Christ receives authority.
+2. Christ overcomes and receives His place with the Father.
+3. Christ grants the overcomer participation in His reign.
+
+**Participation does not erase distinction.** The overcomer does not become the Father or the unique Son, and does not originate the authority being shared.
+
+## 29. Return synthesis — Revelation 21:7
+
+The backward route reached Abraham's covenant (Genesis 17), the Davidic father/son promise (2 Samuel 7; Psalm 89), and the appointed royal Son who receives inheritance (Psalm 2). The forward route followed the New Covenant (Jeremiah 31, Ezekiel 36), its apostolic application (Romans 9; Hebrews 8 and 10; 2 Corinthians 6), and the teaching on the unique Son and adopted heirs (John 1; Romans 8; Galatians 3–4; Hebrews 1–2). The seven promises in Revelation 2–3 then lead forward into Revelation 20–22.
+
+The resulting distinctions are:
+- **The Father/God** makes covenant, sends the Son, gives the Son authority, and adopts children.
+- **The unique Son** is the Word made flesh, appointed heir of all things, promised Seed, Redeemer, and firstborn among many brethren.
+- **The Spirit** bears witness to the children's adoption.
+- **Those in Christ** receive sonship and become heirs through Him; they are joint-heirs with Christ, not identical to Him.
+- **The overcomer** receives the final inheritance and the covenant declaration: “I will be his God, and he shall be my son.”
+
+**Answer to the primary question:** The canonical route supports reading Revelation 21:7 as a final gathering of covenant belonging and inheritance. The Abrahamic and Davidic promises, New Covenant language, and apostolic teaching on adoption converge in the final inheritance. The unique Son and the adopted heirs remain distinct. The overcomer receives what God promises through Christ; the overcomer does not become the Father, the unique Son, or the source of the inheritance.
+
+This is a canonical synthesis, not a claim that every passage directly quotes Revelation 21:7. Explicit quotations, apostolic applications, and thematic correspondences remain separately identified.
+
+## 30. Remaining limits
+
+1. Revelation 21:7 does not itself name its speaker “the Father”; the throne context and wider canonical evidence must be used carefully.
+2. The relation of Israel's covenant promises to the multiethnic people in Christ requires the full arguments of Romans 9–11 and Hebrews, not a simple erasure of the original addressees.
+3. “Inherit all things” and “appointed heir of all things” are strongly related phrases, but this test has not established direct literary dependence.
+4. The white stone and hidden manna do not receive unambiguous one-to-one fulfilment statements in Revelation 21–22.
+5. The full scope of every overcomer promise and the precise relation of each symbol remain open to further examination.
+
+## 31. Result and independence boundary
+
+**Substantive canonical route:** Pass within the bounded investigation. No critical Father/Son/recipient role-confusion failure was identified in the documented route.
+
+**Numerical score:** Deferred. A fresh reduced-prompt rerun has not been performed; it would be inaccurate to claim reproducibility or independent-navigation performance without it.
+
+**Independence:** L2 in this active session. Jimmy supplied the objective and entry point; AI selected the detailed route and comparisons. This was not a blind test. L4 is not demonstrated.
+
+## 32. Next test selected — REGRESSION-013
+
+**The Overcomer, the Tree of Life, and the Garden Boundary: Genesis 2–3 to Revelation 22.**
+
+The seven-promise comparison returned to the tree of life, but the Genesis boundary has not yet been investigated in this sequence. Next route:
+- Genesis 2:8–17 — Garden, tree of life, tree of knowledge, command, and boundary.
+- Genesis 3:1–24 — temptation, transgression, expulsion, and guarded access to the tree of life.
+- Proverbs 3:13–18; 11:30; 13:12; 15:4 — tree-of-life imagery, distinguishing metaphor from the Genesis tree.
+- John 1:1–5; 5:21–29; 6:37–40 — life in the Son, the Father's giving, and resurrection.
+- John 10:7–18, 27–30; 14:6 — Christ as door, shepherd, way, and life.
+- 1 Corinthians 15:20–28, 45–57 — Christ the firstfruits and the defeat of death.
+- Revelation 2:7; 22:1–5, 14 — return to the tree of life.
+- Revelation 21:1–7 — final inheritance and covenant belonging.
+
+**Test question:** Does Scripture present final access to the tree of life as a restoration of what was guarded after the Fall, and how is that access related to Christ's life-giving work and the overcomer's inheritance?
+
+## 33. Change record — continued
+
+- Completed the New Covenant route through Jeremiah 31 and Hebrews 8/10.
+- Compared Ezekiel 36 and Hosea/Romans 9 on covenant belonging.
+- Examined John 1, Romans 8, Galatians 3–4, Hebrews 1–2, and 2 Corinthians 6 on the unique Son, adoption, and inheritance.
+- Compared the seven overcomer promises in Revelation 2–3 with Revelation 20–22.
+- Distinguished explicit fulfilment from thematic correspondence and unresolved symbols.
+- Returned to Revelation 21:7 and consolidated the covenant/inheritance relationship.
+- Deferred numerical score pending a fresh reduced-prompt rerun.
+- Selected REGRESSION-013 on the tree of life and the Garden boundary.
+- No GUA-W architecture changes.

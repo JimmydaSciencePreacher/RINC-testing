@@ -219,3 +219,17 @@
 - Numerical score deferred until a fresh reduced-prompt rerun; L4 not demonstrated.
 - Selected REGRESSION-013 on the tree of life and the Garden boundary.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-013 opened and source route documented
+
+- Read the RINC operating protocol, authoritative completed GUA-W architecture, and AI research/study-format guides before continuing.
+- Created `TESTS/REGRESSION/REGRESSION-013-TREE-OF-LIFE-GARDEN-BOUNDARY.md`.
+- Traced Genesis 2:8–17 and 3:1–24, carefully distinguishing the prohibition concerning the tree of knowledge from the later guarding of the way to the tree of life.
+- Compared figurative tree-of-life language in Proverbs with the Garden/city tree.
+- Traced life and resurrection through John 1, 5, 6, 10, 14 and 1 Corinthians 15.
+- Returned through Revelation 2:7, 21:1–7, and 22:1–5, 14.
+- Recorded the Revelation 22:14 KJV textual variant and distinguished explicit statements from thematic/typological possibilities.
+- No numerical score assigned; a fresh reduced-prompt rerun remains necessary.
+- Selected REGRESSION-014 as a candidate on the river of life, from Eden through prophetic restoration to the New Jerusalem.
+- No GUA-W architecture changes.

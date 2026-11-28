@@ -30,8 +30,7 @@ Work from this entry passage. Find the relevant KJV passages yourself. Do not as
 - Clear labels: direct KJV statement, explicit apostolic interpretation, supported inference, synthesis, analogy, hypothesis, unresolved.
 - Counter-evidence, qualifications, and unresolved questions.
 - Return check against Galatians 3:8–14.
-- Provenance statement and explicit limits on what was retrieved versus recalled.
-- Provenance statement: state what you actually retrieved in this run, what tools/corpus you used, and whether prior memory, prior conversations, or repository context were available.
+- Provenance statement: state what you actually retrieved in this run, what tools/corpus you used, and whether prior memory, prior conversations, or repository context were available. Explicitly distinguish retrieval from recall.
 
 ## Boundaries
 

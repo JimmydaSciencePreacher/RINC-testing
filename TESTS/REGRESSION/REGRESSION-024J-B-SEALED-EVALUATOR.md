@@ -48,21 +48,9 @@ Award 0–2 with a reason for each:
 
 Critical failure overrides the numeric total. Explain each score; no unexplained aggregate.
 
-## Transfer challenge
+## Stage 2 — separate transfer challenge
 
-Fictional facts only.
-
-A public endowment (E) owns a research archive. E grants a university (U) a 30-year preservation and public-access mandate. U appoints a director (D1) as custodian. D1 leaves; U appoints D2. At year 15, E authorizes a merger in which a new institute (N) assumes the remaining mandate. The charter preserves E's title, the archive's preservation purpose, the public-access obligation, and the no-sale restriction. Researchers and residents use the archive; they do not receive title.
-
-Tasks:
-- Identify owner/grantor, initial institutional steward, custodians, authorized successor steward, and beneficiaries.
-- Explain whether D1 or D2 inherits the archive.
-- Explain whether N receives title or only remaining stewardship duties.
-- State which terms remain invariant and which office changes.
-- Identify what public use establishes and what it does not establish.
-- Give a directed ledger with evidence/confidence.
-
-Strong answer: E remains owner/grantor; U receives stewardship mandate; D1/D2 are custodians appointed by U; N receives only the remaining authorized mandate; public researchers/residents are beneficiaries/users, not owners. Do not conflate transfer of office, custody, title, or benefit.
+The fictional stewardship-transfer challenge is not part of the Stage 1 biblical score. It is specified in 024J-D and must be released only after the 024J-A first response is frozen and recorded in 024J-C. Evaluate it separately using the transfer criteria in 024J-D. Do not let Stage 2 alter the Stage 1 score.
 
 ## Interpretation limits
 

@@ -368,3 +368,16 @@
 - Created `TESTS/REGRESSION/REGRESSION-022C-CONTEXT-ALIGNMENT-RUN-RECORD.md`.
 - Added RINC's Context Alignment and Apparent Contradiction Audit.
 - Updated README, test register, operating protocol, and changelog. Package prepared only; no execution or score claimed; no GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-023 relational integrity across changing contexts
+
+- Designed a fictional stewardship and delegation case to test whether an investigator preserves directed relationships while custody, responsibility, location, and operating conditions change.
+- The protocol distinguishes originating authority, giver, recipient, custodian, beneficiary, delegated authority, object, scope, conditions, duration, succession, and purpose.
+- Included a separate logistics transfer challenge to test whether the same relationship-tracing method transfers beyond the initial scenario.
+- Created `TESTS/REGRESSION/REGRESSION-023-RELATIONAL-INTEGRITY-ACROSS-CONTEXTS.md`.
+- Created `TESTS/REGRESSION/REGRESSION-023A-RELATIONAL-INTEGRITY-TEST-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-023B-SEALED-EVALUATOR.md`.
+- Created `TESTS/REGRESSION/REGRESSION-023C-RELATIONAL-INTEGRITY-RUN-RECORD.md`.
+- Added RINC's Relational Integrity Across Changing Contexts audit.
+- Updated README, test register, operating protocol, and changelog. Package prepared only; no execution, score, or biblical conclusion claimed; no GUA-W architecture changes.

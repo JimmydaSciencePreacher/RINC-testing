@@ -114,7 +114,8 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-024-MULTIGENERATIONAL-COVENANT-SUCCESSION.md` — multi-generation covenant/inheritance continuity protocol, from Revelation 21:7 backward through Abrahamic and Davidic succession and forward through the unique Son to derivative heirs.
 - `TESTS/REGRESSION/REGRESSION-024A-MULTIGENERATIONAL-COVENANT-TEST-PROMPT.md` — isolated model-facing KJV investigation prompt.
 - `TESTS/REGRESSION/REGRESSION-024B-SEALED-EVALUATOR.md` — sealed evaluator and separate multi-stage stewardship succession transfer challenge.
-- `TESTS/REGRESSION/REGRESSION-024C-MULTIGENERATIONAL-COVENANT-RUN-RECORD.md` — blank verbatim response, retrieval, succession ledger, scoring, and correction record.
+- `TESTS/REGRESSION/REGRESSION-024C-MULTIGENERATIONAL-COVENANT-RUN-RECORD.md` — frozen context-aware response, retrieval, succession ledger, evaluator score, and transfer challenge record.
+- `TESTS/REGRESSION/REGRESSION-024D-REVELATION-OVERCOMER-IDENTITY-AND-INHERITANCE.md` — supplemental KJV investigation of the overcomer in Revelation 2–3, 12, 15, 21–22 and the cross-canonical clarification in 1 John 5.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

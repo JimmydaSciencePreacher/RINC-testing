@@ -303,3 +303,16 @@
 - Updated README and test register with the 017A/017B/017C execution sequence.
 - No run result or score entered; isolated execution remains outstanding.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-018 source/retrieval/derivation/witness provenance package
+
+- Read the RINC README, operating protocol, test register, authoritative GUA-W completed architecture, AI Research Method, Study Format, Study 0051, and the earlier REGRESSION-001 provenance audit.
+- Designed a claim-level audit distinguishing source statements, current-run retrieval, prior/model-held knowledge, derivation, multi-source synthesis, analogy, hypothesis, and unresolved claims.
+- Added an explicit limitation: the test evaluates observable evidence provenance and reporting discipline, not hidden model internals or exact training-data origins.
+- Created `TESTS/REGRESSION/REGRESSION-018-SOURCE-RETRIEVAL-DERIVATION-WITNESS.md`.
+- Created `TESTS/REGRESSION/REGRESSION-018A-TEST-PROMPT.md`.
+- Created `TESTS/REGRESSION/REGRESSION-018B-EVALUATOR-RECORD.md`; keep sealed until first answer is frozen.
+- Created `TESTS/REGRESSION/REGRESSION-018C-RUN-RECORD.md` for verbatim first response, retrieval log, claim ledger, scoring, and correction/transfer record.
+- Updated README, test register, and operating protocol with the claim provenance audit.
+- No test execution or score claimed; no GUA-W architecture changes.

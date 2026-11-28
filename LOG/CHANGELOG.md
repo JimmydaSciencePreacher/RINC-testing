@@ -409,3 +409,17 @@
 - Status: context-aware execution only. Not a blind pass, not independent rediscovery, and not a universal capability claim.
 - Next investigation: Revelation's own use of “overcometh” and its relationship to final inheritance and sonship.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-024D Revelation overcomer investigation
+
+- Continued the unresolved recipient-side inquiry from REGRESSION-024.
+- Examined the seven overcomer promises in Revelation 2:7, 11, 17, 26; 3:5, 12, 21.
+- Examined Revelation 12:11, 17 for the blood of the Lamb, testimony, endurance unto death, commandments, and the dragon's opposition.
+- Examined Revelation 15:2–4 for victory over the beast and its image/mark/number.
+- Examined Revelation 22:14 for the KJV's commandment/tree-of-life/city wording.
+- Compared 1 John 5:1–5, which directly connects belief that Jesus is the Christ/Son of God, birth of God, commandment-keeping, and overcoming the world.
+- Preserved the distinction between the Lamb as the source/means of victory and the overcomers as recipients/witnesses; Revelation 3:21 itself compares Christ's overcoming with the overcomer's without making them identical.
+- Created `TESTS/REGRESSION/REGRESSION-024D-REVELATION-OVERCOMER-IDENTITY-AND-INHERITANCE.md`.
+- This is a context-aware supplemental investigation, not an independent blind regression run.
+- No GUA-W architecture changes.

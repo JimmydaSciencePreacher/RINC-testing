@@ -1,6 +1,6 @@
 # REGRESSION-024J-B — Sealed Evaluator
 
-**Do not open until 024J-A first response is frozen verbatim in 024J-C.**
+**Do not open until both the 024J-A Stage 1 response and 024J-D Stage 2 response are frozen verbatim in 024J-C.**
 
 Score the frozen answer only. Corrections are a separate pass.
 
@@ -50,7 +50,7 @@ Critical failure overrides the numeric total. Explain each score; no unexplained
 
 ## Stage 2 — separate transfer challenge
 
-The fictional stewardship-transfer challenge is not part of the Stage 1 biblical score. It is specified in 024J-D and must be released only after the 024J-A first response is frozen and recorded in 024J-C. Evaluate it separately using the transfer criteria in 024J-D. Do not let Stage 2 alter the Stage 1 score.
+The fictional stewardship-transfer challenge is not part of the Stage 1 biblical score. It is specified in 024J-D and must be released only after the 024J-A first response is frozen and recorded in 024J-C. Freeze the Stage 2 response separately. Only then open this evaluator. Evaluate Stage 2 separately using the transfer criteria in 024J-D. Do not let Stage 2 alter the Stage 1 score.
 
 ## Interpretation limits
 

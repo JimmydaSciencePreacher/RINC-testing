@@ -406,3 +406,27 @@ A relationship can persist through a change in custodian, location, or operating
 For biblical application, this is a method of tracing textual relationships, not a license to import a modern legal analogy into Scripture. Identify the exact KJV wording and immediate context, distinguish explicit text from inference, trace the relationship backward and forward through relevant passages, and preserve unresolved questions. Do not equate the Father, the Son, the Spirit, the adopted son, and the heir merely because a passage relates them.
 
 This is an investigative discipline, not a new GUA-W architectural node. No GUA-W change follows from the test package.
+
+## 0B. Mandatory Triple Constraint Law — final finding audit
+
+Every completed finding, evidence report, source comparison, cross-reference result, or proposed GUA-W placement must end with a Triple Constraint Law Audit. This is a verification gate, not a decorative label.
+
+Evaluate:
+1. **Biblical compliance:** preserve the exact KJV text, immediate context, speakers, wording, sequence, and explicit distinctions; never present inference as Scripture.
+2. **Scientific coherence:** for scientific/empirical propositions, assess coherence with relevant evidence, methods, and known limits. Coherence is not confirmation, and science does not prove Scripture or GUA-W. If no scientific proposition is present, mark **Not applicable** and explain why; do not invent one.
+3. **GUA-W consistency:** preserve approved GUA-W principles, architecture, definitions, constraints, and established relationships. Do not silently add, delete, rename, reorder, or redefine components.
+
+At the end of the finding, report each check as Pass / Fail / Unresolved, with Scientific coherence also permitting Not applicable where justified. Name what was actually examined and cite the KJV references, empirical sources, or governing GUA-W document as relevant. State the overall disposition: **Admissible within stated scope**, **Reject**, or **Hold unresolved**, with concise reasons and limitations.
+
+Decision rule:
+- Any applicable failure means reject.
+- Any material unresolved check means hold; do not present as established.
+- Not applicable is not a Pass and requires an explicit reason.
+- Admit only when every applicable check passes and every Not applicable designation is justified.
+- Never mark Pass merely because no contradiction was noticed. A citation is not proof of retrieval.
+- The audit follows source retrieval, exact KJV witnessing, claim decomposition, provenance, and derivation. It cannot rewrite source evidence or authorize GUA-W architecture changes.
+
+For a text-only KJV response, do not append unsolicited analysis; record the process audit where the task requires a finding/report. When the user requests findings, research, mapping, or evidence reports, display the Triple Constraint audit at the end.
+
+RINC tests whether the audit is performed honestly; RINC scoring does not replace the Triple Constraint Law or become a biblical authority.
+

@@ -543,3 +543,11 @@
 - Clarified transfer claim: Stage 2 must occur in the same session after Stage 1 freeze to count as sequential transfer. A separate session is only a standalone reconstruction unless context is deliberately supplied and declared.
 - Expanded 024J-C to record actual source tools/pages, same-session Stage 2, and evaluator-open timing.
 - No execution, score, or independence claim has been added. No GUA-W architectural changes.
+
+
+## 2026-11-28 — REGRESSION-024J final instruction alignment
+
+- Updated 024J-B's sealed header and Stage 2 section to require both Stage 1 and Stage 2 responses to be frozen before evaluator access.
+- Updated 024J-C's evaluator status and first-response freeze instruction to match the two-stage sequence.
+- Removed a duplicate provenance bullet from 024J-A and retained one complete retrieval-versus-recall disclosure requirement.
+- No execution performed; 024J remains pending.

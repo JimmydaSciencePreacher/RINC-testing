@@ -294,3 +294,12 @@
 - Updated README and test register to make the separation and next action explicit.
 - Blind execution remains pending; the present session is context-contaminated.
 - No GUA-W architecture changes.
+
+
+## 2026-11-27 — REGRESSION-017C evidence record added
+
+- Created `TESTS/REGRESSION/REGRESSION-017C-BLIND-RUN-RECORD.md`.
+- Added a blank run-identity and context-validity record, verbatim first-answer section, source-retrieval log, navigation observations, evaluator scoring, separate correction capture, and conclusion fields.
+- Updated README and test register with the 017A/017B/017C execution sequence.
+- No run result or score entered; isolated execution remains outstanding.
+- No GUA-W architecture changes.

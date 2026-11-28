@@ -103,6 +103,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-021A2-CONTRADICTORY-EVIDENCE-PROMPT.md` — second-stage evidence and claim-by-claim revision prompt.
 - `TESTS/REGRESSION/REGRESSION-021B-SEALED-EVALUATOR.md` — sealed scoring guide and separate maintenance transfer challenge.
 - `TESTS/REGRESSION/REGRESSION-021C-STAGED-RUN-RECORD.md` — verbatim first answer, revision ledger, correction, and transfer record.
+- `TESTS/REGRESSION/REGRESSION-022-CONTEXT-DEPENDENT-TRUTH-APPARENT-CONTRADICTION.md` — context alignment and apparent/genuine contradiction protocol.
+- `TESTS/REGRESSION/REGRESSION-022A-CONTEXT-ALIGNMENT-TEST-PROMPT.md` — model-facing cooling-loop evidence packet.
+- `TESTS/REGRESSION/REGRESSION-022B-SEALED-EVALUATOR.md` — sealed evaluator and logistics inventory transfer challenge.
+- `TESTS/REGRESSION/REGRESSION-022C-CONTEXT-ALIGNMENT-RUN-RECORD.md` — blank context-vector, pairwise classification, scoring, and correction record.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

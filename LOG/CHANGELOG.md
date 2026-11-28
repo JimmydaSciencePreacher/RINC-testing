@@ -498,3 +498,14 @@
 - Test package is prepared but not executed. Evaluator must remain sealed until the first answer is frozen.
 - Updated README and test register.
 - No GUA-W architectural changes.
+
+
+## 2026-11-28 — REGRESSION-024J staged-protocol correction
+
+- Audited the model-facing prompt against the sealed evaluator and found that the evaluator expected a fictional transfer challenge not supplied in the first-stage prompt.
+- Corrected the test design rather than scoring an unasked task: created `024J-D-STAGED-TRANSFER-CHALLENGE.md`, to be released only after the biblical first answer is frozen.
+- Removed the transfer challenge from the first-stage expectation. 024J-B remains sealed until both the first answer and staged transfer response are preserved.
+- Expanded 024J-C to record Stage 2 separately, preserving the first answer unchanged.
+- Updated README, test register, and changelog.
+- 024J remains prepared, not executed. No score or capability claim added.
+- No GUA-W architectural changes.

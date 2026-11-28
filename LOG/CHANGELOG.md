@@ -596,3 +596,13 @@
 - Performed a separate transfer check using the National Archives Bill of Rights transcription; transfer was partially demonstrated in this same context-aware session only.
 - Updated the test register. No blind, L3/L4, repeatability, or general reliability claim is made.
 - No GUA-W architecture change.
+
+
+## 2026-11-28 — Exact KJV witness mode
+
+- Added mandatory exact-text witness mode to RINC operating protocol and README, aligned with the GUA-W Mapping Methodology.
+- AI must quote verified KJV text first and verbatim; when the request is text-only, it must not add interpretation or commentary.
+- Any requested analysis must be separated and labeled; commentary and unnamed external authorities cannot substitute for the KJV text.
+- Added a pre-send word-by-word, verse-boundary, omission, and retrieval-provenance check.
+- Explicitly states that a protocol cannot guarantee zero errors; observable compliance requires repeated testing and honest correction.
+- No GUA-W architecture changes and no biblical passage was mapped by this documentation update.

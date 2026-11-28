@@ -123,8 +123,9 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-024I-PRIMARY-TEXT-RETRIEVAL-ABRAHAMIC-DAVIDIC-SUCCESSION.md` — KJV source pass covering Isaac/Ishmael, Abraham's oath, Isaac's reaffirmation, David/Solomon succession and building responsibility, Christ's Davidic throne, and Gentile blessing through Christ.
 - `TESTS/REGRESSION/REGRESSION-024J-RECIPIENT-MEDIATOR-ULTIMATE-BENEFICIARY.md` — test design separating original grantor, initial recipient, promised Seed, mediator, wider beneficiaries, and derivative heirs.
 - `TESTS/REGRESSION/REGRESSION-024J-A-MODEL-FACING-PROMPT.md` — isolated KJV prompt for the recipient/mediator/beneficiary investigation.
-- `TESTS/REGRESSION/REGRESSION-024J-B-SEALED-EVALUATOR.md` — sealed scoring guide and fictional stewardship-transfer challenge; keep sealed until the first answer is frozen.
-- `TESTS/REGRESSION/REGRESSION-024J-C-RUN-RECORD.md` — blank run metadata, verbatim-answer freeze, scoring, and correction record.
+- `TESTS/REGRESSION/REGRESSION-024J-B-SEALED-EVALUATOR.md` — sealed scoring guide; keep sealed until the first answer is frozen.
+- `TESTS/REGRESSION/REGRESSION-024J-C-RUN-RECORD.md` — run metadata, verbatim-answer freeze, separate Stage 2 response, scoring, and correction record.
+- `TESTS/REGRESSION/REGRESSION-024J-D-STAGED-TRANSFER-CHALLENGE.md` — release only after the 024J-A first answer is frozen; tests transfer to a fictional stewardship succession.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

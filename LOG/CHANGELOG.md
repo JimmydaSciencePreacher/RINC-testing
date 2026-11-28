@@ -626,3 +626,16 @@
 - Created `TESTS/REGRESSION/REGRESSION-025-RUN-001-CONTEXT-AWARE.md` and updated the test register.
 - Classified the run as context-aware, not blind, isolated, or independent. A fresh controlled repeat remains necessary; no “without fail” or general reliability claim is made.
 - No GUA-W architecture or governing law was changed.
+
+
+## 2026-11-28 — REGRESSION-026 Run 001 Triple Constraint audit pilot
+
+- Applied the required final audit to three distinct findings: a KJV textual observation (Genesis 1:1), a bounded scientific claim about water's approximate boiling temperature and pressure dependence, and a constructed conflicting-measurement packet.
+- Inspected the KJV source result and authoritative IAPWS/NIST technical references; explicitly labeled the conflicting measurement packet as synthetic.
+- Applied Biblical compliance, Scientific coherence, and GUA-W consistency separately at the end of each finding.
+- Correctly used Scientific coherence = Not applicable for the text-only finding, Pass for the sourced and qualified thermodynamic claim, and Unresolved for the conflicting synthetic measurements.
+- Overall dispositions: Admissible within stated scope (Findings A and B); Hold unresolved (Finding C).
+- Provisional self-evaluation: 18/20. Correction/reproducibility scored 0 because there was no independent evaluator or fresh-context repeat.
+- Created `TESTS/REGRESSION/REGRESSION-026-RUN-001-CONTEXT-AWARE-PILOT.md` and updated the test register.
+- Classified as context-aware pilot only; no blind, independent, repeatability, or universal reliability claim.
+- No GUA-W architecture or governing law was changed.

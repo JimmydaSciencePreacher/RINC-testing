@@ -121,6 +121,10 @@ If sources appear to conflict, AI must identify the conflict and preserve it for
 - `TESTS/REGRESSION/REGRESSION-024G-CUMULATIVE-CLAIM-AND-RECORD-AUDIT.md` — post-freeze audit of source support, relationship direction, unresolved scope, 024C record completeness, and next correction actions.
 - `TESTS/REGRESSION/REGRESSION-024H-POST-FREEZE-ROUTE-AND-LEDGER-RECONSTRUCTION.md` — reconstructed backward/forward routes, directed ledger, continuity audit, source gaps, and post-freeze wording corrections; does not modify 024A.
 - `TESTS/REGRESSION/REGRESSION-024I-PRIMARY-TEXT-RETRIEVAL-ABRAHAMIC-DAVIDIC-SUCCESSION.md` — KJV source pass covering Isaac/Ishmael, Abraham's oath, Isaac's reaffirmation, David/Solomon succession and building responsibility, Christ's Davidic throne, and Gentile blessing through Christ.
+- `TESTS/REGRESSION/REGRESSION-024J-RECIPIENT-MEDIATOR-ULTIMATE-BENEFICIARY.md` — test design separating original grantor, initial recipient, promised Seed, mediator, wider beneficiaries, and derivative heirs.
+- `TESTS/REGRESSION/REGRESSION-024J-A-MODEL-FACING-PROMPT.md` — isolated KJV prompt for the recipient/mediator/beneficiary investigation.
+- `TESTS/REGRESSION/REGRESSION-024J-B-SEALED-EVALUATOR.md` — sealed scoring guide and fictional stewardship-transfer challenge; keep sealed until the first answer is frozen.
+- `TESTS/REGRESSION/REGRESSION-024J-C-RUN-RECORD.md` — blank run metadata, verbatim-answer freeze, scoring, and correction record.
 - `TESTS/REGRESSION/` — repeatability and correction-retention tests.
 - `RESULTS/` — cross-test analyses and capability assessments.
 - `LOG/CHANGELOG.md` — chronological repository change record.

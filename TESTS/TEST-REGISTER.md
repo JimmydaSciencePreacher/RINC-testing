@@ -30,6 +30,8 @@ This register is the source of truth for test status in this repository.
 
 | REGRESSION-014 | The river, the water of life, and the throne: Eden to the New Jerusalem | L2 | Source route documented — reduced-prompt rerun pending | Compared Eden's river, Ezekiel's temple river, Zechariah's living waters, Jesus' living-water promise and John's Spirit interpretation, and Revelation's river from the throne of God and the Lamb; preserved genre, source, and recipient distinctions; no score until fresh rerun; L4 not demonstrated |
 
+| REGRESSION-015 | The throne, the Lamb, and the Giver of the Spirit: source, authority, sending, and reception | L2 | Source route documented — reduced-prompt rerun pending | Separated Father, Son, Spirit, and recipients across John 7, 14–16, Acts 2, 1 Corinthians 12, Romans 8, and Galatians 4; Acts 2:33 links the Father's promise, exalted Son, and outpouring; returned to Rev. 22:1 without inserting the Spirit into its wording; no score until rerun; L3/L4 not established |
+
 ## Test result vocabulary
 
 - **Demonstrated:** all essential operations were performed and source-verified within the test scope.
@@ -40,4 +42,4 @@ This register is the source of truth for test status in this repository.
 
 ## Current priority
 
-Run REGRESSION-014: “The River, the Water of Life, and the Throne: Eden to the New Jerusalem.” Compare Genesis 2:10–14, Ezekiel 47:1–12, Zechariah 14:8, John 7:37–39, Revelation 21:1–7, and Revelation 22:1–5. Distinguish the different river settings, sources, functions, prophetic/Gospel/apocalyptic genres, and the Spirit interpretation. Do not assume physical identity of the rivers. Preserve God/Lamb/Spirit/recipient distinctions.
+Run REGRESSION-015: “The Throne, the Lamb, and the Giver of the Spirit: Source, Authority, Sending, and Reception.” Examine John 7:37–39; 14:16–26; 15:18–27; 16:1–15; Acts 2:22–36; 1 Corinthians 12:1–13; Romans 8:9–17; Galatians 4:1–7; then return to Revelation 22:1–5. Separate Father, Son, Spirit, and recipients, and distinguish giving, sending, proceeding, receiving, indwelling, testimony, and inheritance. Do not claim Rev. 22:1 explicitly names the Spirit.

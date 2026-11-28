@@ -473,3 +473,16 @@
 - Created `TESTS/REGRESSION/REGRESSION-024H-POST-FREEZE-ROUTE-AND-LEDGER-RECONSTRUCTION.md`.
 - Overall result remains partially demonstrated/context-aware; no blind pass or independent reliability claim.
 - No GUA-W architectural changes.
+
+
+## 2026-11-27 — REGRESSION-024I primary-text retrieval
+
+- Directly inspected KJV Genesis 21:12–13, 22:15–18, 26:2–5; 1 Kings 1:28–40, 2:1–4, 8:12–24; Luke 1:31–33; Acts 13:22–23; Galatians 3:8–14.
+- Preserved Isaac's covenant-line distinction and Ishmael's promised nation in the same context.
+- Verified God's oath to Abraham, reaffirmation to Isaac, and blessing to all nations through the seed.
+- Verified Solomon's authorized succession, the conditional wording recalled in David's charge, and the changed house-building responsibility: David desired to build; the LORD assigned the work to David's son; Solomon records fulfilment.
+- Verified explicit NT identification of Jesus with David's throne/seed and Gentile participation in Abraham's blessing through Jesus Christ.
+- Added a relationship ledger and clarified that succession of office does not necessarily transfer every predecessor responsibility.
+- Created `TESTS/REGRESSION/REGRESSION-024I-PRIMARY-TEXT-RETRIEVAL-ABRAHAMIC-DAVIDIC-SUCCESSION.md`.
+- This is context-aware source retrieval, not blind rediscovery; 024A and 17/20 unchanged.
+- No GUA-W architectural changes.

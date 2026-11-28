@@ -639,3 +639,13 @@
 - Created `TESTS/REGRESSION/REGRESSION-026-RUN-001-CONTEXT-AWARE-PILOT.md` and updated the test register.
 - Classified as context-aware pilot only; no blind, independent, repeatability, or universal reliability claim.
 - No GUA-W architecture or governing law was changed.
+
+
+## 2026-11-28 — Scripture-led correction principle
+
+- Added the governing statement: “The Bible is not to be corrected by AI. AI is to be corrected by the Bible.”
+- Added operational requirements to GUA-W Governing Principles and Mapping Methodology, and to the RINC Operating Protocol and README.
+- Required preservation of original findings, identification of the correcting KJV evidence, explicit correction records, and propagation through materially dependent claims and records.
+- Required unchecked dependencies to remain marked pending; correction is not complete merely because an immediate sentence is edited.
+- Reaffirmed that neither RINC nor GUA-W authorizes AI to alter Scripture or silently modify approved GUA-W authority/architecture.
+- Documentation/governance update only. No Scripture passage was newly mapped, no regression was executed or rescored, and no GUA-W architecture was changed.

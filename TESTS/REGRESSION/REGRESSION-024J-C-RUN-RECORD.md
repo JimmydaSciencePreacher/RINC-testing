@@ -13,6 +13,8 @@
 - Fresh isolated session?:
 - Prior memory/context available?:
 - Repository access available during first response?:
+- Public KJV retrieval tools/corpus enabled?:
+- Exact retrieval tools/corpus and pages actually opened?:
 - Prompt hash/commit:
 - Operator:
 - Notes:
@@ -35,7 +37,10 @@
 
 ## Evaluation
 
-[Complete only after freeze.]
+[Complete only after both Stage 1 and Stage 2 are frozen. Open 024J-B only now.]
+
+- Evaluator opened at:
+- Confirm both responses were frozen before evaluator access?:
 
 | Dimension | Score (0–2) | Evidence / reason |
 |---|---:|---|
@@ -62,6 +67,8 @@
 
 - Released only after Stage 1 freeze?:
 - Released at:
+- Same session as Stage 1?:
+- If not same session, transfer classification downgraded?:
 - Exact challenge version/commit:
 - Complete second-stage response (verbatim):
 

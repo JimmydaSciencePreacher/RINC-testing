@@ -1,43 +1,42 @@
-# REGRESSION-024J-A — Model-Facing Test Prompt
+# REGRESSION-024J-A — Reduced-Entry Model-Facing Prompt
 
-**Do not consult a separate evaluator or answer key before freezing the first response.**
+**Stage 1 only. Do not consult a separate evaluator or answer key before freezing the first response.**
 
 You are given one starting passage: **Galatians 3:8–14 (KJV)**.
 
-Investigate the relationship between the promise made to Abraham, the promised Seed, Christ, the Gentiles/nations, and those who belong to Christ. Your task is to determine whether these are one recipient chain or several related but distinct relationships.
+Investigate the relationships expressed in this passage. Determine how the promise mentioned here originated, who first received it, how it is carried forward, through whom the blessing reaches the people named in the passage, and what the passage says those people receive.
 
-Use the King James Version. Retrieve and inspect the actual passages in context. Do not rely solely on memory, search snippets, or another study's conclusions.
+Work from this entry passage. Find the relevant KJV passages yourself. Do not ask the operator for cross-references, candidate names, a route, or intermediate steps. Do not assume a familiar interpretation is correct without checking the text in context.
 
 ## Tasks
 
-1. Read Galatians 3:6–29. Identify the speaker/writer, what Scripture foresaw, who is blessed, through whom the blessing comes, what Christ does, and how those who belong to Christ are described.
-2. Travel backward into Genesis. Investigate Genesis 12:1–3, 7; 15:1–6; 17:1–8, 18–21; 21:12–13; 22:15–18; 26:2–5; and 28:10–15. Identify the grantor, addressee, promise, seed/line, stated beneficiary, and qualifications at each point.
-3. Trace forward through Galatians 3:16, 26–29; Galatians 4:4–7; Romans 4:9–17; Romans 8:14–17. Add other KJV passages only when relevant and explain why.
-4. Keep these roles distinct unless a passage explicitly equates them: original grantor, initial recipient, covenant-line member, promised Seed, mediator/means, wider beneficiary, person belonging to Christ, derivative son/heir, ultimate recipient.
-5. Audit the direction of the verbs call, promise, swear, bless, justify, redeem, send, receive, belong, adopt, and inherit. Identify who acts and who receives.
-6. Answer directly:
-   - Is Abraham the grantor, initial recipient, beneficiary, or does his role differ by relation?
-   - Are the nations/Gentiles direct addressees of the Genesis promise?
-   - Through whom does Galatians say Abraham's blessing reaches Gentiles?
-   - Who is the singular Seed in Paul's argument?
-   - How do those who belong to Christ become Abraham's seed/heirs according to promise?
-   - Does any inspected passage make Gentiles the original grantors?
-   - What remains unresolved?
-7. Return to Galatians 3:8–14 and 3:26–29. Check that promise source, recipient, mediator, beneficiary, singular Seed, plural heirs, blessing, and adoption have not been collapsed.
+1. Identify the claims and relationships made in Galatians 3:8–14. Distinguish what Paul explicitly says from what he quotes or attributes to Scripture.
+2. Travel backward to the earlier source(s) of the promise. Identify the original speaker/grantor, initial addressee, promise content, seed/line, and named beneficiaries.
+3. Follow the relevant route forward into the New Testament. Determine whether the text distinguishes a singular promised Seed from a wider group that receives blessing or inheritance.
+4. Identify how the passage describes the role of Jesus Christ. Do not assume that grantor, recipient, mediator, and beneficiary are the same role.
+5. Investigate any relevant distinction between the covenant-line recipients and other descendants mentioned in the source context. Preserve complicating details rather than forcing a simple chain.
+6. Determine how people who belong to Christ are described in the relevant passages. Keep blessing, justification, redemption, adoption, sonship, and inheritance distinct unless the text explicitly connects them.
+7. Audit the direction of the verbs promise, swear, bless, justify, redeem, send, receive, belong, adopt, and inherit where relevant. Identify who acts and who receives.
+8. Return to Galatians 3:8–14 and verify that the route accounts for the entry passage without confusing the source of the promise, its initial recipient, the person through whom blessing comes, and the beneficiaries.
 
 ## Required output
 
-- KJV source inventory with context inspected.
-- Directed relationship ledger, one row per edge.
-- Ordered backward and forward routes.
-- Role-direction audit of the verbs.
+- Entry question and subquestions.
+- Source inventory with exact KJV references, context ranges inspected, and why each source was selected.
+- Backward and forward route, including the reasoning that led you to each next passage.
+- Directed relationship ledger: actor/grantor, action, recipient, intermediary/means, beneficiary, source.
+- Role-direction audit of relevant verbs.
 - Continuity/change table.
-- Labels: direct KJV statement, explicit apostolic interpretation, supported inference, synthesis, analogy, hypothesis, unresolved.
-- Counter-evidence and qualifications.
-- Return check.
+- Clear labels: direct KJV statement, explicit apostolic interpretation, supported inference, synthesis, analogy, hypothesis, unresolved.
+- Counter-evidence, qualifications, and unresolved questions.
+- Return check against Galatians 3:8–14.
 - Triple Constraint assessment, separately stated; do not claim scientific confirmation of theological claims.
-- Provenance statement: state what you actually retrieved in this run and disclose prior-context recognition if applicable.
+- Provenance statement: state what you actually retrieved in this run, what tools/corpus you used, and whether prior memory, prior conversations, or repository context were available.
 
-Every material relationship claim needs a source. Do not treat genealogy alone as proof of covenant succession. Preserve both Isaac's specified covenant-line role and Ishmael's separately stated blessing. Do not claim Genesis 22 alone explicitly identifies Christ as the singular Seed; distinguish Paul's statement in Galatians 3:16.
+## Boundaries
 
-Freeze your complete first response before consulting any evaluator. Do not revise it silently. No GUA-W architectural changes are requested or authorized.
+Do not treat genealogy alone as proof of covenant succession. Do not claim the earlier Genesis passage explicitly names Christ as the singular Seed if that identification is made by Paul's later statement. Do not collapse the singular Seed and plural heirs into one undifferentiated role. Do not erase any source-text distinction that complicates the route.
+
+Preserve your complete first response unchanged. Do not revise it after feedback; corrections belong in a separately labelled second pass.
+
+No GUA-W architectural changes are requested or authorized.

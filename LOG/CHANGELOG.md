@@ -606,3 +606,12 @@
 - Added a pre-send word-by-word, verse-boundary, omission, and retrieval-provenance check.
 - Explicitly states that a protocol cannot guarantee zero errors; observable compliance requires repeated testing and honest correction.
 - No GUA-W architecture changes and no biblical passage was mapped by this documentation update.
+
+
+## 2026-11-28 — Mandatory Triple Constraint Law final audit
+
+- Added a mandatory end-of-finding Triple Constraint Law audit to RINC Operating Protocol.
+- Required separate Biblical compliance, Scientific coherence, and GUA-W consistency checks, with evidence and scope stated.
+- Any applicable failure rejects; material unresolved checks hold; justified Not applicable is not a Pass.
+- Clarified scientific coherence versus confirmation, source integrity, and that RINC evaluates process without replacing GUA-W authority.
+- Added REGRESSION-026 to test application and reporting of the final audit.
